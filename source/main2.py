@@ -37,7 +37,7 @@ with open("./source/xsj.txt", encoding="u8") as f:
 char_to_code_list = defaultdict(list)
 for code, words in original_code.items():
     for word in words:
-        if all(c in gb2312_char_set for c in word):
+        if all(c in final_char_set for c in word):
             char_to_code_list[word].append(code)
 
 # %%

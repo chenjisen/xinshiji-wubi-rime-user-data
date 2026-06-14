@@ -52,6 +52,7 @@ version: "0.1"
 戒毒	aagx	18
 芽	aah	200
 芽	aaht	200
+茝	aahh	200
 工具	aahw	18
 工龄	aahw	18
 卧薪尝胆	aaie	16
@@ -75,6 +76,7 @@ version: "0.1"
 戒烟	aaol	18
 工农	aape	18
 切切实实	aapp	16
+苉	aaqb	200
 工钱	aaqf	18
 匿名	aaqk	18
 工贸	aaqy	18
@@ -168,6 +170,7 @@ version: "0.1"
 萨	abut	200
 节前	abue	18
 茁壮	abuf	18
+匜	abv	200
 节余	abwg	18
 节俭	abww	18
 节约	abxq	18
@@ -265,6 +268,7 @@ version: "0.1"
 葳	adgy	200
 基础理论	adgy	16
 英雄事迹	adgy	16
+葴	adgy	200
 荐	adh	200
 荐	adhb	200
 英雄辈出	adhb	16
@@ -276,6 +280,7 @@ version: "0.1"
 项目	adhh	18
 基点	adhk	18
 苦战	adhk	18
+芣	adhu	200
 期盼	adhw	18
 藉此	adhx	18
 藉	adi	200
@@ -294,6 +299,7 @@ version: "0.1"
 苦果	adjs	18
 若	adk	200
 若	adkf	200
+鄀	adkb	200
 其中	adkh	18
 期中	adkh	18
 藏品	adkk	18
@@ -316,6 +322,7 @@ version: "0.1"
 甚广	adoy	18
 茂密	adpn	18
 其实	adpu	18
+荙	adpu	200
 勘察	adpw	18
 其它	adpx	18
 茂名	adqk	18
@@ -339,6 +346,7 @@ version: "0.1"
 勘查	adsj	18
 切不可	adsk	17
 东奔西跑	adsk	16
+䓫	adsk	200
 甚么	adtc	18
 期待	adtf	18
 基础科学	adti	16
@@ -371,6 +379,7 @@ version: "0.1"
 綦	adwi	200
 苦大仇深	adwi	16
 甚	adwn	200
+惎	adwn	200
 工矿企业	adwo	16
 斯	adwr	200
 其父	adwr	18
@@ -563,11 +572,13 @@ version: "0.1"
 劳动日	afjj	17
 劳动时间	afju	16
 薹	afkf	200
+薳	afkp	200
 蕾	afl	200
 蕾	aflf	200
 七十四	aflh	17
 贰	afm	200
 贰	afmy	200
+萳	afmf	200
 区域网	afmr	17
 黄埔同学会	afmw	15
 苇	afn	200
@@ -611,6 +622,7 @@ version: "0.1"
 著称	aftq	18
 劳动和社会保障部	aftu	12
 劳动条件	aftw	16
+荖	aftx	200
 劳动生产率	afty	15
 蔷	afu	200
 蔷	afuk	200
@@ -637,6 +649,7 @@ version: "0.1"
 劳动合同	afwm	16
 劳动人民	afwn	16
 荒无人烟	afwo	16
+爇	afwo	200
 恭喜你	afwq	17
 劳动保护	afwr	16
 菱	afwt	200
@@ -690,6 +703,7 @@ version: "0.1"
 蕙	agj	200
 蕙	agjn	200
 甚至是	agjg	17
+荁	agjg	200
 巧遇	agjm	18
 某一时期的	agjr	15
 苹果	agjs	18
@@ -701,6 +715,7 @@ version: "0.1"
 共青团中央	aglm	15
 共青团组织	aglx	15
 芾	agmh	200
+莿	agmj	200
 颟	agmm	200
 匚	agn	200
 戈壁	agnk	18
@@ -765,6 +780,7 @@ version: "0.1"
 欺上瞒下	ahhg	16
 牙齿	ahhw	18
 芷江	ahia	18
+䓬	ahjf	200
 熙	ahk	200
 熙	ahko	200
 苫	ahkf	200
@@ -862,6 +878,7 @@ version: "0.1"
 东明	aije	18
 落日	aijj	18
 欧洲盟国	aijl	16
+蕰	aijl	200
 节省时间	aiju	16
 藻	aik	200
 藻	aiks	200
@@ -891,6 +908,7 @@ version: "0.1"
 菏	ais	200
 菏	aisk	200
 东西	aisg	18
+薸	aisi	200
 东游西逛	aisq	16
 薄板	aisr	18
 萍水相逢	aist	16
@@ -946,6 +964,7 @@ version: "0.1"
 划出	ajbm	18
 莫	ajd	200
 莫	ajdu	200
+鄚	ajdb	200
 莫大	ajdd	18
 募	ajde	200
 墓	ajdf	200
@@ -1048,26 +1067,40 @@ version: "0.1"
 革	akfj	200
 鞯	akfb	200
 靶	akfc	200
+鞁	akfc	200
 鞅	akfd	200
 勒	akfe	200
 鞘	akfe	200
+靿	akfe	200
 鞋	akff	200
 鞲	akff	200
+靬	akff	200
 靼	akfg	200
+靽	akfg	200
+鞧	akfg	200
 鞴	akfh	200
+鞮	akfh	200
 鞒	akfj	200
+鞳	akfk	200
 靶场	akfn	18
+鞨	akfn	200
 鞠	akfo	200
 鞑	akfp	200
 勒索	akfp	18
+鞬	akfp	200
 鞔	akfq	200
+靰	akfq	200
 鞭	akfr	200
 靳	akfr	200
 鞣	akfs	200
+靺	akfs	200
 或者	akft	18
+鞡	akfu	200
 鞍	akfv	200
 靴	akfx	200
 鞫	akfy	200
+靸	akfy	200
+韂	akfy	200
 勤	akg	200
 勤	akge	200
 鄞	akgb	200
@@ -1077,6 +1110,7 @@ version: "0.1"
 惑	akgn	200
 觐	akgq	200
 燕麦	akgt	18
+蕗	akhk	200
 匮	akhm	200
 蒉	akhm	200
 甚嚣尘上	akih	16
@@ -1149,6 +1183,7 @@ version: "0.1"
 花园口	alkk	17
 英国路透社	alkp	15
 苗圃	allg	18
+藟	alll	200
 范围内	almw	17
 欺软怕硬	alnd	16
 世界屋脊	alni	16
@@ -1221,8 +1256,10 @@ version: "0.1"
 共同奋斗	amdu	16
 黄龙	amdx	18
 共同愿望	amdy	16
+蓇	amef	200
 苒	amff	200
 黄土	amff	18
+斠	amff	200
 英寸	amfg	18
 黄埔	amfg	18
 共同进步	amfh	16
@@ -1299,6 +1336,7 @@ version: "0.1"
 英灵	amvo	18
 英俊	amwc	18
 共同促进	amwf	16
+黇	amwk	200
 共同体	amws	17
 芮	amwu	200
 英华	amwx	18
@@ -1320,6 +1358,7 @@ version: "0.1"
 基层工作	anaw	16
 艺	anb	200
 芑	anb	200
+䓛	anbm	200
 苦心孤诣	anby	16
 巨	and	200
 巨大	andd	18
@@ -1349,6 +1388,7 @@ version: "0.1"
 巨响	ankt	18
 世界	anlw	18
 巨轮	anlw	18
+勚	anme	200
 巨幅	anmh	18
 贳	anmu	200
 蕊	ann	200
@@ -1365,6 +1405,7 @@ version: "0.1"
 艺术	ansy	18
 恐怖行动	antf	16
 芯片	anth	18
+苾	antr	200
 劳改释放	anty	16
 苏尼特左旗	anty	15
 苏尼特右旗	anty	15
@@ -1411,6 +1452,7 @@ version: "0.1"
 工业城市	aofy	16
 工业战线	aohx	16
 工业污染	aoii	16
+蔊	aojf	200
 营业时间	aoju	16
 工业品	aokk	17
 营业员	aokm	17
@@ -1419,9 +1461,11 @@ version: "0.1"
 工业国家	aolp	16
 工业界	aolw	17
 工业局	aonn	17
+藨	aono	200
 工业废水	aooi	16
 敬业精神	aoop	16
 惹火烧身	aoot	16
+菼	aoou	200
 营业室	aopg	17
 营业额	aopt	17
 营业执照	aorj	16
@@ -1429,6 +1473,7 @@ version: "0.1"
 蘑	aos	200
 蘑	aosd	200
 蘼	aosd	200
+藦	aosr	200
 荒唐可笑	aost	16
 工业生产	aotu	16
 营业税	aotu	17
@@ -1477,6 +1522,8 @@ version: "0.1"
 营运	apfc	18
 蒙城	apfd	18
 茔	apff	200
+蒄	apff	200
+鹲	apfg	200
 莞	apfq	200
 劳教	apft	18
 荣幸	apfu	18
@@ -1488,6 +1535,7 @@ version: "0.1"
 落实下去	apgf	16
 萱	apgg	200
 茅塞顿开	apgg	16
+萣	apgh	200
 营救	apgi	18
 落实政策	apgt	16
 工农一体化	apgw	15
@@ -1501,6 +1549,7 @@ version: "0.1"
 萤	apj	200
 萤	apju	200
 荣昌	apjj	18
+蓂	apjw	200
 营	apk	200
 营	apkk	200
 营口	apkk	18
@@ -1533,11 +1582,13 @@ version: "0.1"
 营销	apqi	18
 切实解决	apqu	16
 工农兵	aprg	17
+䓨	aprm	200
 切实抓好	aprv	16
 荣	aps	200
 荣	apsu	200
 劳模	apsa	18
 其它相关问题	apsj	14
+苧	apsj	200
 黄鹤楼	apso	17
 切实可行	apst	16
 营长	apta	18
@@ -1556,12 +1607,15 @@ version: "0.1"
 蓉	apw	200
 蓉	apwk	200
 切实保障	apwb	16
+䓖	apwe	200
 切实做到	apwg	16
 蓿	apwj	200
 劳保	apwk	18
 劳作	apwt	18
+茓	apwu	200
 切实做好	apwv	16
 荣华	apwx	18
+葖	apwy	200
 萦	apxi	200
 营房	apyn	18
 获	aq	3000
@@ -1573,6 +1627,7 @@ version: "0.1"
 葡萄	aqaq	18
 莫名其妙	aqav	16
 菊花	aqaw	18
+茋	aqay	200
 苑	aqb	200
 苑	aqbb	200
 获取	aqbc	18
@@ -1583,6 +1638,7 @@ version: "0.1"
 蔚然成风	aqdw	16
 萏	aqef	200
 蓟县	aqeg	18
+薢	aqeg	200
 警用	aqeh	18
 警力	aqen	18
 敬爱	aqep	18
@@ -1692,6 +1748,8 @@ version: "0.1"
 区划	araj	18
 区区	arar	18
 葩	arcb	200
+萚	arcg	200
+蓏	arcy	200
 落后面貌	arde	16
 菝	ardy	200
 区县	areg	18
@@ -1702,6 +1760,7 @@ version: "0.1"
 瓯	argy	200
 欧亚	argo	18
 甘拜下风	argw	16
+蒱	argy	200
 瓯海	arit	18
 茱	ariu	200
 欧洲	ariy	18
@@ -1716,10 +1775,13 @@ version: "0.1"
 世乒赛	arpa	17
 欧	arq	200
 欧	arqw	200
+蒐	arqc	200
 鸥	arqg	200
 蔸	arqq	200
+菂	arqy	200
 幕后指挥者	arrf	15
 落后的	arrq	17
+藠	arrr	200
 殴打	arrs	18
 幕后操纵	arrx	16
 东拉西扯	arsr	16
@@ -1759,6 +1821,7 @@ version: "0.1"
 莫可奈何	asdw	16
 基本力量	asej	16
 茜	asf	200
+蔈	asfi	200
 艺术境界	asfl	16
 基本规律	asft	16
 基本教育	asfy	16
@@ -1858,6 +1921,7 @@ version: "0.1"
 医大	atdd	18
 攻破	atdh	18
 医科大学	atdi	16
+繄	atdi	200
 荞	atdj	200
 某种原因	atdl	16
 翳	atdn	200
@@ -1867,6 +1931,7 @@ version: "0.1"
 翘起	atfh	18
 芊	atfj	200
 功德无量	atfj	16
+芼	atfn	200
 工程进度	atfo	16
 莛	atfp	200
 蓬勃	atfp	18
@@ -1908,12 +1973,14 @@ version: "0.1"
 共和国	atlg	17
 薇	atm	200
 薇	atmt	200
+薁	atmd	200
 医书	atnn	18
 鞠躬尽瘁死而后已	atnn	12
 鞠躬尽瘁	atnu	16
 警备司令部	atnu	15
 蕃	ato	200
 蕃	atol	200
+萩	atou	200
 攻守	atpf	18
 医务室	atpg	17
 菲律宾	atpr	17
@@ -1950,6 +2017,7 @@ version: "0.1"
 某种意义	atuy	16
 萎	atv	200
 萎	atvf	200
+葎	atvg	200
 工程建设	atvy	16
 医务人员	atwk	16
 医保	atwk	18
@@ -1970,6 +2038,7 @@ version: "0.1"
 菩萨	auab	18
 攻关项目	auah	16
 获益匪浅	auai	16
+荓	auaj	200
 蒴	aube	200
 医疗卫生	aubt	16
 医疗队	aubw	17
@@ -1996,6 +2065,7 @@ version: "0.1"
 薏	aujn	200
 菩	auk	200
 菩	aukf	200
+蔀	aukb	200
 营养品	aukk	17
 东道国	aulg	17
 蕲	aulr	200
@@ -2010,6 +2080,7 @@ version: "0.1"
 茨	auqw	200
 东北角	auqe	17
 巧立名目	auqh	16
+蒟	auqk	200
 薪金	auqq	18
 工资外收入	auqt	15
 工资制	aurm	17
@@ -2058,6 +2129,7 @@ version: "0.1"
 萧	avij	200
 切削	avie	18
 甘肃省	avit	17
+菉	aviu	200
 茹	avk	200
 茹	avkf	200
 苕	avkf	200
@@ -2067,6 +2139,7 @@ version: "0.1"
 切割	avpd	18
 切实	avpu	18
 切勿	avqr	18
+莙	avtk	200
 切身	avtm	18
 萧条	avts	18
 切分	avwv	18
@@ -2092,6 +2165,7 @@ version: "0.1"
 苍	awbb	200
 共聚	awbc	18
 工作职责	awbg	16
+䢼	awbh	200
 工作队	awbw	17
 革命队伍	awbw	16
 工人阶级	awbx	16
@@ -2100,6 +2174,7 @@ version: "0.1"
 共通	awce	18
 革命圣地	awcf	16
 蓊	awcn	200
+葰	awct	200
 芟	awcu	200
 茯	awd	200
 茯	awdy	200
@@ -2145,11 +2220,13 @@ version: "0.1"
 苍天	awgd	18
 花环	awgd	18
 工伤事故	awgd	16
+蒨	awge	200
 荃	awgf	200
 革命烈士	awgf	16
 莶	awgg	200
 共事	awgk	18
 花束	awgk	18
+匼	awgk	200
 革命事业	awgo	16
 荼	awgs	200
 革命理想	awgs	16
@@ -2177,6 +2254,7 @@ version: "0.1"
 工作时间	awju	16
 茶叶	awkf	18
 恐吓	awkg	18
+茽	awkh	200
 共鸣	awkq	18
 革命史	awkr	17
 葆	awks	200
@@ -2201,6 +2279,7 @@ version: "0.1"
 薛	awnf	200
 共收	awnh	18
 恐惧	awnh	18
+糵	awno	200
 恐怕	awnr	18
 蘖	awns	200
 共性	awnt	18
@@ -2292,11 +2371,14 @@ version: "0.1"
 芬	awvr	200
 共建	awvg	18
 勤俭建国	awvl	16
+棻	awvs	200
 巫	aww	200
 巫	awwi	200
 共创	awwb	18
 花会	awwf	18
+莝	awwf	200
 花剑	awwg	18
+鹀	awwg	200
 恭候	awwh	18
 工作人员	awwk	16
 革命领袖	awwp	16
@@ -2343,12 +2425,14 @@ version: "0.1"
 共识	awyk	18
 花市	awym	18
 芩	awyn	200
+菍	awyn	200
 蕉	awyo	200
 工人文化宫	awyp	15
 銎	awyq	200
 巩义	awyr	18
 其他方面的	awyr	15
 共商	awyu	18
+芃	awyu	200
 巩	awyy	200
 工作效率	awyy	16
 药	ax	3000
@@ -2375,6 +2459,8 @@ version: "0.1"
 药水	axii	18
 蕴	axj	200
 蕴	axjl	200
+茀	axjj	200
+蔃	axkj	200
 药品	axkk	18
 世纪中叶	axkk	16
 药店	axoh	18
@@ -2382,8 +2468,10 @@ version: "0.1"
 世纪之交	axpy	16
 药材	axsf	18
 东张西望	axsy	16
+薿	axth	200
 药物	axtq	18
 芗	axtr	200
+蒻	axuu	200
 节约人力物力	axwe	14
 芘	axxb	200
 荜	axxf	200
@@ -2423,6 +2511,7 @@ version: "0.1"
 芒果	ayjs	18
 蓑	ayk	200
 蓑	ayke	200
+蘘	ayke	200
 蒿	aykk	200
 藁	ayks	200
 葶	ayks	200
@@ -2433,10 +2522,12 @@ version: "0.1"
 荒	ayn	200
 荒	aynk	200
 匾	ayna	200
+萹	ayna	200
 芒	aynb	200
 工商局	aynn	17
 蓄谋已久	aynq	16
 芦	aynr	200
+荄	aynw	200
 工商业	ayog	17
 荒废	ayon	18
 荒唐	ayov	18
@@ -2465,12 +2556,14 @@ version: "0.1"
 敬请垂询	ayty	16
 蒂	ayu	200
 蒂	ayuh	200
+芠	ayu	200
 敬请关注	ayui	16
 蓄意	ayuj	18
 工商部门	ayuu	16
 蒡	ayuy	200
 荒凉	ayuy	18
 莨	ayve	200
+蓢	ayve	200
 萃	ayw	200
 萃	aywf	200
 茶话会	aywf	17
@@ -2533,6 +2626,7 @@ version: "0.1"
 防卫厅	bbds	17
 孜孜不倦	bbdw	16
 孕	bbf	200
+孖	bbg	200
 耿耿于怀	bbgn	16
 耶	bbh	200
 耳聪目明	bbhj	16
@@ -2638,6 +2732,7 @@ version: "0.1"
 随时	bdjf	18
 随口	bdkk	18
 随同	bdmg	18
+陑	bdmj	200
 随军	bdpl	18
 承包	bdqn	18
 出奇制胜	bdre	16
@@ -2843,6 +2938,7 @@ version: "0.1"
 卺	bigb	200
 逊于	bigf	18
 随波逐流	bigi	16
+烝	bigo	200
 孤注一掷	bigr	16
 耳濡目染	bihi	16
 隙	bij	200
@@ -2960,6 +3056,7 @@ version: "0.1"
 出勤	bmak	18
 出苗	bmal	18
 出世	bman	18
+䢺	bmbh	200
 出院	bmbp	18
 出马	bmcg	18
 出台	bmck	18
@@ -3227,6 +3324,7 @@ version: "0.1"
 承担责任	brgw	16
 函授学院	brib	16
 函授学校	bris	16
+陎	briy	200
 限制性	brnt	17
 孤寂	brph	18
 孤军	brpl	18
@@ -3260,6 +3358,7 @@ version: "0.1"
 降	bt	3000
 降	bta	1
 降	btah	1
+陞	btaf	200
 降落	btai	18
 职务工资	btau	16
 降职	btbk	18
@@ -3305,6 +3404,7 @@ version: "0.1"
 陷入困境	btlf	16
 出租车	btlg	17
 出版界	btlw	17
+隩	btmd	200
 出自内心	btmn	16
 卫生局	btnn	17
 出版发行	btnt	16
@@ -3473,6 +3573,7 @@ version: "0.1"
 除开	bwga	18
 附表	bwge	18
 险	bwgg	200
+隃	bwgj	200
 附带	bwgk	18
 取信于民	bwgn	16
 险恶	bwgo	18
@@ -3557,6 +3658,7 @@ version: "0.1"
 阶级友爱	bxde	16
 聪颖过人	bxfw	16
 陛下	bxgh	18
+乸	bxi	200
 阶级觉悟	bxin	16
 联络小组	bxix	16
 联络员	bxkm	17
@@ -3686,8 +3788,10 @@ version: "0.1"
 艰难险阻	ccbb	16
 参观了	ccbn	17
 又及	ccby	18
+叕	cccc	200
 垒	cccf	200
 叠	cccg	200
+剟	cccj	200
 颡	cccm	200
 桑	cccs	200
 又巴劲头私马依	cccw	13
@@ -3996,6 +4100,7 @@ version: "0.1"
 驰骋	cgcg	18
 骑马	cgcg	18
 骏马	cgcg	18
+骉	cgcg	200
 骀	cgck	200
 骏	cgct	200
 驭	cgcy	200
@@ -4013,6 +4118,7 @@ version: "0.1"
 骚动	cgfc	18
 欢天喜地	cgff	16
 驱赶	cgfh	18
+骦	cgfh	200
 参与者	cgft	17
 骊	cgg	200
 骊	cggy	200
@@ -4022,6 +4128,7 @@ version: "0.1"
 马上	cghg	18
 验光	cgig	18
 马里	cgjf	18
+驲	cgjg	200
 骒	cgjs	200
 驶	cgk	200
 驶	cgkr	200
@@ -4029,6 +4136,7 @@ version: "0.1"
 马路	cgkh	18
 骡	cgl	200
 骡	cgli	200
+骃	cgld	200
 驷	cglg	200
 驱车	cglg	18
 骑车	cglg	18
@@ -4082,10 +4190,14 @@ version: "0.1"
 骈	cgua	200
 马关	cgud	18
 驯养	cguf	18
+骍	cguf	200
 又一次	cguq	17
 验资	cguq	18
+骎	cgvc	200
+骕	cgvj	200
 验	cgw	200
 验	cgwg	200
+骙	cgwd	200
 驸	cgwf	200
 骅	cgwf	200
 骄傲	cgwg	18
@@ -4173,6 +4285,7 @@ version: "0.1"
 台安	ckpv	18
 台独	ckqt	18
 鸡鸣狗盗	ckqu	16
+枲	cksu	200
 欢蹦乱跳	cktk	16
 台币	cktm	18
 对号入座	ckto	16
@@ -4194,6 +4307,7 @@ version: "0.1"
 观光	cmig	18
 观测	cmim	18
 观赏	cmip	18
+岊	cmj	200
 预见性	cmnt	17
 能见度	cmoa	17
 观摩	cmos	18
@@ -4237,7 +4351,9 @@ version: "0.1"
 予	cnhj	200
 蟊	cnhj	200
 蝥	cnhj	200
+矞	cnhk	200
 矜	cnhn	200
+遹	cnhp	200
 鍪	cnhq	200
 柔	cnhs	200
 矛	cnht	200
@@ -4403,6 +4519,7 @@ version: "0.1"
 难辞其咎	ctat	16
 牟取	ctbc	18
 预备队	ctbw	17
+欸	ctdw	200
 通行无阻	ctfb	16
 对得起	ctfh	17
 通盘考虑	ctfh	16
@@ -4579,6 +4696,7 @@ version: "0.1"
 厮	dad	200
 厮	dadr	200
 不劳而获	dada	16
+磡	dade	200
 百花盛开	dadg	16
 不期而遇	dadj	16
 左右	dadk	18
@@ -4591,6 +4709,7 @@ version: "0.1"
 不共戴天	dafg	16
 硬功夫	dafw	17
 不甘示弱	dafx	16
+矼	dag	200
 在某些方面	dahd	15
 在某些特殊情况下	dahg	12
 胡萝卜	dahh	17
@@ -4600,6 +4719,7 @@ version: "0.1"
 左派	dair	18
 厝	dajd	200
 尤其是	dajg	17
+碏	dajg	200
 百花园	dalf	17
 在世界上	dalh	16
 在世界范围内	dalm	14
@@ -4646,6 +4766,7 @@ version: "0.1"
 有功人员	dawk	16
 左侧	dawm	18
 丰功伟绩	dawx	16
+硔	dawy	200
 成功经验	daxc	16
 硭	dayn	200
 成功率	dayx	17
@@ -4695,6 +4816,7 @@ version: "0.1"
 不承认	dbyw	17
 友	dc	3000
 友	dcu	1
+硁	dcag	200
 磉	dccs	200
 不欢而散	dcda	16
 碜	dcde	200
@@ -4707,8 +4829,11 @@ version: "0.1"
 鬃	dce	200
 鬃	dcei	200
 鬈	dceb	200
+髢	dceb	200
+鬘	dcec	200
 鬟	dcee	200
 髯	dcef	200
+髽	dcef	200
 髫	dcek	200
 髻	dcek	200
 髦	dcen	200
@@ -4719,6 +4844,7 @@ version: "0.1"
 髹	dces	200
 髟	dcet	200
 鬓	dcew	200
+鬒	dcew	200
 髭	dcex	200
 友协	dcfe	18
 不能超过	dcff	16
@@ -4738,6 +4864,7 @@ version: "0.1"
 不予置评	dcly	16
 不能同意	dcmu	16
 友情	dcng	18
+翃	dcng	200
 雄性	dcnt	18
 雄心	dcny	18
 雄鹰	dcow	18
@@ -4884,6 +5011,7 @@ version: "0.1"
 大班	ddgy	18
 厦	ddh	200
 厦	ddht	200
+碶	ddhd	200
 顾不上	ddhg	17
 大卡	ddhg	18
 大叔	ddhg	18
@@ -4917,6 +5045,7 @@ version: "0.1"
 大旱	ddjf	18
 大量	ddjg	18
 大师	ddjg	18
+奭	ddjj	200
 硕果	ddjs	18
 大号	ddkg	18
 大中	ddkh	18
@@ -4944,6 +5073,7 @@ version: "0.1"
 面不改色	ddnq	16
 碱性	ddnt	18
 大忙	ddny	18
+厖	ddny	200
 大度	ddoa	18
 大庆	ddod	18
 不耐烦	ddod	17
@@ -4980,6 +5110,7 @@ version: "0.1"
 大名	ddqk	18
 大锅	ddqk	18
 大多	ddqq	18
+䃎	ddqq	200
 大肆挥霍	ddrf	16
 大兵	ddrg	18
 大年	ddrh	18
@@ -5108,6 +5239,7 @@ version: "0.1"
 大市	ddym	18
 大户	ddyn	18
 套房	ddyn	18
+黡	ddyo	200
 大而言之	ddyp	16
 大义	ddyr	18
 大为	ddyt	18
@@ -5158,6 +5290,7 @@ version: "0.1"
 有形	dega	18
 感受到	degc	17
 有助于	degf	17
+砠	degg	200
 有理	degj	18
 有事	degk	18
 大力开展	degn	16
@@ -5343,6 +5476,7 @@ version: "0.1"
 奔走呼号	dfkk	16
 大地回春	dfld	16
 大无畏	dflg	17
+礌	dflg	200
 三十四	dflh	17
 夺回	dflk	18
 不堪回首	dflu	16
@@ -5374,6 +5508,7 @@ version: "0.1"
 奋起反抗	dfrr	16
 大规模	dfsa	17
 夺标	dfsf	18
+礵	dfsh	200
 大规模集成电路	dfsk	13
 压榨	dfsp	18
 大规模的	dfsr	16
@@ -5415,6 +5550,7 @@ version: "0.1"
 硅谷	dfww	18
 压价	dfww	18
 奢华	dfwx	18
+砆	dfwy	200
 压缩	dfxp	18
 夸张	dfxt	18
 春雨绵绵	dfxx	16
@@ -5476,6 +5612,7 @@ version: "0.1"
 成事不足败事有余	dgdw	12
 威胁	dgee	18
 三月	dgee	18
+碃	dgeg	200
 威力	dgen	18
 感受	dgep	18
 感动	dgfc	18
@@ -5544,6 +5681,7 @@ version: "0.1"
 感	dgkn	200
 感叹	dgkc	18
 厨	dgkf	200
+觱	dgkh	200
 三品	dgkk	18
 感到遗憾	dgkn	16
 咸	dgky	200
@@ -5752,6 +5890,7 @@ version: "0.1"
 不在	dhdh	18
 还在	dhdh	18
 丰厚	dhdj	18
+奡	dhdj	200
 有眼不识泰山	dhdm	14
 不成	dhdn	18
 丰盛	dhdn	18
@@ -5994,11 +6133,14 @@ version: "0.1"
 不好	dhvb	18
 还好	dhvb	18
 在即	dhvc	18
+䂮	dhvd	200
 不妙	dhvi	18
+絜	dhvi	200
 不如	dhvk	18
 恝	dhvn	200
 不灵	dhvo	18
 挈	dhvr	200
+㛃	dhvv	200
 不妨	dhvy	18
 不忍	dhvy	18
 不仅	dhwc	18
@@ -6063,6 +6205,7 @@ version: "0.1"
 耗	ditn	1
 耢	diae	200
 耩	diaf	200
+耤	diaj	200
 石油工业	diao	16
 石油勘探	diar	16
 磲	dias	200
@@ -6084,6 +6227,7 @@ version: "0.1"
 牵涉面	didm	17
 不温不火	dido	16
 大小不等	didt	16
+耰	didt	200
 有法不依	didw	16
 硝	die	200
 硝	dieg	200
@@ -6180,6 +6324,7 @@ version: "0.1"
 大是大非	djdh	16
 胡里胡涂	djdi	16
 不早不晚	djdj	16
+皕	djdj	200
 不紧不慢	djdn	16
 不明不白	djdr	16
 大显威风	djdw	16
@@ -6373,6 +6518,7 @@ version: "0.1"
 奋起	dlfh	18
 奋进	dlfj	18
 感恩戴德	dlft	16
+碨	dlge	200
 砗	dlh	200
 奋战	dlhk	18
 大国沙文主义	dliy	14
@@ -6438,6 +6584,8 @@ version: "0.1"
 而	dmj	200
 而	dmjj	200
 不同时期	dmja	16
+勔	dmje	200
+耏	dmje	200
 耐	dmjf	200
 鸸	dmjg	200
 而是	dmjg	18
@@ -6453,6 +6601,7 @@ version: "0.1"
 布展	dmna	18
 布局	dmnn	18
 而已	dmnn	18
+硙	dmnn	200
 不同性质	dmnr	16
 原则性	dmnt	17
 不同层次	dmnu	16
@@ -6562,6 +6711,7 @@ version: "0.1"
 丰收在望	dndy	16
 感情用事	dneg	16
 威慑力量	dnej	16
+尨	dney	200
 有恃无恐	dnfa	16
 奋发进取	dnfb	16
 有惊无险	dnfb	16
@@ -6580,6 +6730,7 @@ version: "0.1"
 盛开	dnga	18
 成天	dngd	18
 不屑一顾	dngd	16
+尪	dngd	200
 不属于	dngf	17
 不尽一致	dngg	16
 盛事	dngk	18
@@ -6662,6 +6813,7 @@ version: "0.1"
 成人	dnww	18
 有心人	dnww	17
 大忙人	dnww	17
+砄	dnwy	200
 盛	dnx	200
 盛	dnxl	200
 厅局级	dnxb	17
@@ -6843,6 +6995,7 @@ version: "0.1"
 牵头	dpud	18
 研究部署	dpul	16
 成家立业	dpuo	16
+硿	dpwa	200
 研究会	dpwf	17
 在社会上	dpwh	16
 研究人员	dpwk	16
@@ -6859,6 +7012,7 @@ version: "0.1"
 克	dqb	1
 砥	dqa	200
 砥	dqay	200
+碈	dqaj	200
 磔	dqas	200
 三金工程	dqat	16
 不解其意	dqau	16
@@ -6867,6 +7021,7 @@ version: "0.1"
 兢	dqd	200
 兢	dqdq	200
 古尔邦节	dqda	16
+硊	dqdb	200
 磁铁矿	dqdo	17
 成名成家	dqdp	16
 大包大揽	dqdr	16
@@ -6887,6 +7042,7 @@ version: "0.1"
 春色满园	dqil	16
 三角洲	dqiy	17
 胡锦涛总书记	dqiy	14
+剋	dqjk	200
 克星	dqjt	18
 面包车	dqlg	17
 顾名思义	dqly	16
@@ -6908,6 +7064,7 @@ version: "0.1"
 不锈钢	dqqm	17
 有色金属	dqqn	16
 大锅饭	dqqn	17
+奓	dqqu	200
 砍掉	dqrh	18
 克扣	dqrk	18
 克制	dqrm	18
@@ -7119,6 +7276,7 @@ version: "0.1"
 不可一世	dsga	16
 不可救药	dsga	16
 克林顿	dsgb	17
+砵	dsgg	200
 盛极一时	dsgj	16
 不可开交	dsgy	16
 厢	dsh	200
@@ -7134,6 +7292,7 @@ version: "0.1"
 碴	dsj	200
 碴	dsjg	200
 不要紧	dsjc	17
+磹	dsjf	200
 奇遇	dsjm	18
 奇景	dsjy	18
 奇	dskf	200
@@ -7218,6 +7377,7 @@ version: "0.1"
 不得不	dtdh	17
 在很大程度上	dtdh	14
 不知不觉	dtdi	16
+硚	dtdj	200
 不辞而别	dtdk	16
 故而	dtdm	18
 有血有肉	dtdm	16
@@ -7279,9 +7439,11 @@ version: "0.1"
 在我心中	dtnk	16
 矿务局	dtnn	17
 不得已	dtnn	17
+矻	dtnn	200
 帮忙	dtny	18
 三季度	dtoa	17
 不适应	dtoi	17
+磻	dtol	200
 砭	dtp	200
 砭	dtpy	200
 不毛之地	dtpf	16
@@ -7404,6 +7566,7 @@ version: "0.1"
 碚	duk	200
 碚	dukg	200
 矿产品	dukk	17
+䃅	dulh	200
 有意思	duln	17
 有关国家	dulp	16
 破关斩将	dulu	16
@@ -7456,6 +7619,7 @@ version: "0.1"
 有关资料	duuo	16
 有关部门	duuu	16
 有关单位	duuw	16
+磏	duvo	200
 大部分地区	duwa	15
 有奖储蓄	duwa	16
 有关人士	duwf	16
@@ -7488,6 +7652,7 @@ version: "0.1"
 不妨碍	dvdj	17
 有始有终	dvdx	16
 感召力	dven	17
+硍	dvey	200
 不好过	dvfp	17
 友好城市	dvfy	16
 大好事	dvgk	17
@@ -7561,6 +7726,7 @@ version: "0.1"
 大伤脑筋	dwet	16
 春运	dwfc	18
 春雨	dwfg	18
+磜	dwfi	200
 春雷	dwfl	18
 奉献	dwfm	18
 百亿元	dwfq	17
@@ -7794,10 +7960,12 @@ version: "0.1"
 袭	dxye	200
 聋	dxyb	200
 砻	dxyd	200
+䶮	dxyd	200
 垄	dxyf	200
 大张旗鼓	dxyf	16
 戊	dxyi	200
 龚	dxyw	200
+詟	dxyy	200
 太	dy	3000
 太	dyi	1
 有计划有步骤	dyac	14
@@ -7837,6 +8005,7 @@ version: "0.1"
 丈夫	dyfw	18
 三讲教育	dyfy	16
 在京开幕	dyga	16
+砫	dygg	200
 不良现象	dygq	16
 太平	dygu	18
 大义灭亲	dygu	16
@@ -7963,6 +8132,7 @@ version: "0.1"
 朦	eap	200
 朦	eape	200
 用其所长	eart	16
+䝙	eary	200
 毁林	eass	18
 月工资	eauq	17
 加工订货	eayw	16
@@ -7984,6 +8154,7 @@ version: "0.1"
 乳汁	ebif	18
 乳品	ebkk	18
 边防哨所	ebkr	16
+朏	ebmh	200
 乳山	ebmm	18
 乳	ebn	200
 乳	ebnn	200
@@ -8030,6 +8201,7 @@ version: "0.1"
 肱	edc	200
 肱	edcy	200
 胜不骄败不馁	edcq	14
+胈	edcy	200
 办不成	eddn	17
 胸有成竹	eddt	16
 脍不厌细	eddx	16
@@ -8047,6 +8219,7 @@ version: "0.1"
 貊	edjg	200
 腌	edjn	200
 腼	edmd	200
+媭	edmv	200
 胆大心细	ednx	16
 采矿业	edog	17
 胆大包天	edqg	16
@@ -8083,6 +8256,7 @@ version: "0.1"
 月坛	eeff	18
 月刊	eefj	18
 胆力过人	eefw	16
+脟	eefy	200
 朋	eeg	200
 月球	eegg	18
 月末	eegs	18
@@ -8118,7 +8292,9 @@ version: "0.1"
 脖子	efbb	18
 肢	efc	200
 肢	efcy	200
+胠	efcy	200
 胸无大志	efdf	16
+臑	efdj	200
 腾云驾雾	efef	16
 边干边学	efei	16
 肝胆	efej	18
@@ -8135,6 +8311,7 @@ version: "0.1"
 悬壶济世	efia	16
 肤浅	efif	18
 脚注	efiy	18
+䏡	efiy	200
 肼	efjh	200
 膨	efk	200
 膨	efke	200
@@ -8143,6 +8320,7 @@ version: "0.1"
 脚踏	efkh	18
 腩	efmf	200
 肟	efnn	200
+䏝	efny	200
 肝炎	efoo	18
 脖	efp	200
 脖	efpb	200
@@ -8185,6 +8363,7 @@ version: "0.1"
 肺腑	egeo	18
 脯	egey	200
 豚	egey	200
+脿	egey	200
 县城	egfd	18
 县直	egfh	18
 县志	egfn	18
@@ -8197,6 +8376,7 @@ version: "0.1"
 悬浮	egie	18
 助兴	egig	18
 悬赏	egip	18
+貆	egjg	200
 受到影响	egjk	16
 膈	egk	200
 膈	egkh	200
@@ -8421,6 +8601,7 @@ version: "0.1"
 爱国者	elft	17
 舆	elg	200
 舆	elgw	200
+腘	elgy	200
 胛	elh	200
 爱国激情	elin	16
 腮	eln	200
@@ -8431,6 +8612,7 @@ version: "0.1"
 爱国热情	elrn	16
 胆固醇	elsg	17
 脾胃相投	elsr	16
+䐃	elty	200
 边界冲突	elup	16
 爵	elv	200
 爵	elvf	200
@@ -8453,6 +8635,7 @@ version: "0.1"
 悬崖勒马	emac	16
 爱岗敬业	emao	16
 胜败乃兵家常事	embg	13
+腨	emdj	200
 胴	emgk	200
 爨	emgo	200
 璺	emgy	200
@@ -8469,6 +8652,7 @@ version: "0.1"
 力	ent	1
 爱屋及乌	enbq	16
 胸怀大志	endf	16
+腒	endg	200
 胸怀大局	endn	16
 力克	endq	18
 甩卖	enfn	18
@@ -8497,7 +8681,10 @@ version: "0.1"
 鼠	enu	200
 鼠	enun	200
 鼷	enud	200
+鼫	enud	200
+鼱	enue	200
 鼯	enuk	200
+鼩	enuk	200
 鼬	enum	200
 鼹	enuv	200
 鼢	enuv	200
@@ -8616,6 +8803,7 @@ version: "0.1"
 彩色胶卷	eqeu	16
 胰岛素	eqgx	17
 力争上游	eqhi	16
+朓	eqiy	200
 彩色电视	eqjp	16
 加急电报	eqjr	16
 彩色电视机	eqjs	15
@@ -8649,6 +8837,7 @@ version: "0.1"
 脚手架	erek	17
 肺气肿	erek	17
 遥遥	erer	18
+腯	erfh	200
 遥远	erfq	18
 腺	eri	200
 腺	eriy	200
@@ -8744,6 +8933,7 @@ version: "0.1"
 服务工作	etaw	16
 加入世贸组织	etax	14
 胜出	etbm	18
+胣	etbn	200
 服务队	etbw	17
 服务台	etck	17
 服务态度	etdo	16
@@ -8753,6 +8943,7 @@ version: "0.1"
 腹地	etfb	18
 胜地	etfb	18
 乳臭未干	etff	16
+臜	etfm	200
 胜过	etfp	18
 胜者	etft	18
 胜利者	etft	17
@@ -8826,8 +9017,11 @@ version: "0.1"
 腾	eudg	200
 塍	eudf	200
 服装厂	eudg	17
+䲢	eudg	200
 滕	eudi	200
 受益不浅	eudi	16
+縢	eudi	200
+螣	eudj	200
 媵	eudv	200
 朕	eudy	200
 脱硫	eudy	18
@@ -8863,6 +9057,7 @@ version: "0.1"
 脱俗	euww	18
 爱立信	euwy	17
 膳食	euwy	18
+䏲	euxt	200
 脱盲	euyn	18
 腾讯	euyn	18
 脱离	euyr	18
@@ -8898,6 +9093,7 @@ version: "0.1"
 胗	ewet	200
 办妥	ewev	18
 脍	ewfc	200
+肸	ewfh	200
 服从需要	ewfs	16
 受伤者	ewft	17
 脸	ewg	200
@@ -8965,6 +9161,7 @@ version: "0.1"
 奚	exd	200
 奚	exdu	200
 脱颖而出	exdb	16
+谿	exdk	200
 脸红脖子粗	exeo	15
 脂肪	exey	18
 边疆地区	exfa	16
@@ -8972,6 +9169,7 @@ version: "0.1"
 腰缠万贯	exgx	16
 边缘学科	exit	16
 加强监督	exjh	16
+膙	exkj	200
 加强团结	exlx	16
 加强民族团结	exnx	14
 脱缰之马	expc	16
@@ -9059,6 +9257,7 @@ version: "0.1"
 堪	fad	200
 堪	fadn	200
 去芜存菁	fada	16
+墈	fade	200
 喜获丰收	fadn	16
 地区布局	fadn	16
 无巧不成书	fadn	15
@@ -9085,6 +9284,7 @@ version: "0.1"
 堰	fajv	200
 霸	fak	200
 霸	fake	200
+墐	fakg	200
 贲	famu	200
 土著居民	fann	16
 堞	fans	200
@@ -9222,6 +9422,7 @@ version: "0.1"
 去	fcu	1
 动工	fcaa	18
 动荡	fcai	18
+弆	fcaj	200
 去世	fcan	18
 运营	fcap	18
 却	fcb	200
@@ -9232,6 +9433,7 @@ version: "0.1"
 支队	fcbw	18
 埃及	fcby	18
 走马观花	fcca	16
+㙍	fccc	200
 动能	fcce	18
 劫难	fccw	18
 才能有效地	fcdf	15
@@ -9240,8 +9442,10 @@ version: "0.1"
 动态	fcdy	18
 动	fce	200
 动	fcet	200
+叆	fcec	200
 运用	fceh	18
 动用	fceh	18
+埇	fceh	200
 支架	fcek	18
 动力	fcen	18
 运力	fcen	18
@@ -9343,6 +9547,7 @@ version: "0.1"
 干劲冲天	fcug	16
 支部	fcuk	18
 未能如愿	fcvd	16
+叇	fcvp	200
 支付	fcwf	18
 老骥伏枥	fcws	16
 运作	fcwt	18
@@ -9388,6 +9593,7 @@ version: "0.1"
 过不去	fdfc	17
 进不去	fdfc	17
 城墙	fdff	18
+堐	fdff	200
 垮	fdfn	200
 志大才疏	fdfn	16
 无牵无挂	fdfr	16
@@ -9420,6 +9626,7 @@ version: "0.1"
 需	fdm	200
 需	fdmj	200
 协奏曲	fdma	17
+堧	fdmd	200
 无原则	fdmj	17
 颥	fdmm	200
 顸	fdmy	200
@@ -9430,6 +9637,7 @@ version: "0.1"
 教研室	fdpg	17
 真不容易	fdpj	16
 志愿军	fdpl	17
+垯	fdpy	200
 城镇	fdqf	18
 过不多久	fdqq	16
 震撼	fdrd	18
@@ -9445,6 +9653,7 @@ version: "0.1"
 老有所为	fdry	16
 都不可能	fdsc	16
 老大哥	fdsk	17
+埼	fdsk	200
 城楼	fdso	18
 需要	fdsv	18
 过硬本领	fdsw	16
@@ -9465,6 +9674,7 @@ version: "0.1"
 老百姓	fdvt	17
 无辜群众	fdvw	16
 老大娘	fdvy	17
+堾	fdwj	200
 城堡	fdwk	18
 志愿人员	fdwk	16
 朝不保夕	fdwq	16
@@ -9487,6 +9697,7 @@ version: "0.1"
 协	few	1
 协	fewy	1
 十月革命	feaw	16
+垺	febg	200
 增加了	febn	17
 才貌双全	fecw	16
 老朋友	fedc	17
@@ -9499,6 +9710,7 @@ version: "0.1"
 埒	fefy	200
 运用于	fegf	17
 无助于	fegf	17
+坥	fegg	200
 赤膊上阵	fehb	16
 动力学	feip	17
 霾	fejf	200
@@ -9549,6 +9761,8 @@ version: "0.1"
 二十世纪	ffax	16
 坛子	ffbb	18
 进进出出	ffbb	16
+邽	ffbh	200
+邿	ffbh	200
 直截了当	ffbi	16
 走进了	ffbn	17
 寺院	ffbp	18
@@ -9578,6 +9792,8 @@ version: "0.1"
 土地	fffb	18
 专款专用	fffe	16
 土士二干十寸雨	ffff	13
+垚	ffff	200
+堼	ffff	200
 二十二	fffg	17
 越走越	fffh	17
 运动场	fffn	17
@@ -9616,6 +9832,7 @@ version: "0.1"
 博士学位	ffiw	16
 运动量	ffjg	17
 零零星星	ffjj	16
+墘	ffjn	200
 封口	ffkk	18
 运动员	ffkm	17
 违者罚款	fflf	16
@@ -9628,6 +9845,7 @@ version: "0.1"
 恚	ffnu	200
 土地改革	ffna	16
 雩	ffnb	200
+鄠	ffnb	200
 土层	ffnf	18
 二者必居其一	ffng	14
 墙壁	ffnk	18
@@ -9690,6 +9908,7 @@ version: "0.1"
 城运会	ffwf	17
 十进位制	ffwr	16
 二十八	ffwt	17
+堎	ffwt	200
 十二分	ffwv	17
 志士仁人	ffww	16
 增进合作	ffww	16
@@ -9714,6 +9933,7 @@ version: "0.1"
 十五期间	fgau	16
 支吾其词	fgay	16
 起到了	fgbn	17
+坉	fgbn	200
 干劲	fgca	18
 垤	fgcf	200
 干预	fgcn	18
@@ -9782,6 +10002,7 @@ version: "0.1"
 进一步指明	fghj	15
 雨点	fghk	18
 十点	fghk	18
+墕	fgho	200
 进一步落实	fghp	15
 进一步把	fghr	16
 截至目前	fghu	16
@@ -10000,6 +10221,7 @@ version: "0.1"
 赶上	fhhg	18
 起步	fhhh	18
 起点	fhhk	18
+埗	fhht	200
 趟	fhi	200
 趟	fhik	200
 无上光荣	fhia	16
@@ -10057,6 +10279,7 @@ version: "0.1"
 喜上心头	fhnu	16
 真心	fhny	18
 赶忙	fhny	18
+趯	fhny	200
 坡度	fhoa	18
 过眼烟云	fhof	16
 盐业	fhog	18
@@ -10216,6 +10439,7 @@ version: "0.1"
 未来	figo	18
 过渡政府	figo	16
 远水救不了近火	figo	13
+垙	figq	200
 超水平	figu	17
 土法上马	fihc	16
 未	fii	200
@@ -10241,6 +10465,7 @@ version: "0.1"
 远洋轮船	filt	16
 云游四方	fily	16
 干涉内政	fimg	16
+埫	fimk	200
 未见	fimq	18
 教学改革	fina	16
 违法必究	finp	16
@@ -10264,8 +10489,10 @@ version: "0.1"
 教学楼	fiso	17
 教学相长	fist	16
 未知	fitd	18
+釐	fitf	200
 远涉重洋	fiti	16
 远渡重洋	fiti	16
+漦	fiti	200
 远洋航行	fitt	16
 嫠	fitv	200
 违法乱纪	fitx	16
@@ -10275,6 +10502,7 @@ version: "0.1"
 未竟	fiuj	18
 未曾	fiul	18
 老当益壮	fiuu	16
+垱	fivg	200
 未婚	fivq	18
 南沙群岛	fivq	16
 墚	fivs	200
@@ -10330,6 +10558,7 @@ version: "0.1"
 斡	fjff	200
 埋	fjfg	200
 韩	fjfh	200
+垾	fjfh	200
 乾坤	fjfj	18
 无影无踪	fjfk	16
 刊载	fjfl	18
@@ -10388,6 +10617,7 @@ version: "0.1"
 坦然	fjqd	18
 朝鲜	fjqg	18
 朝外	fjqh	18
+堨	fjqn	200
 朝夕	fjqt	18
 进犯	fjqt	18
 朝拜	fjrd	18
@@ -10450,12 +10680,14 @@ version: "0.1"
 袁	fke	200
 袁	fkeu	200
 喜爱	fkep	18
+劼	fket	200
 声嘶力竭	fkeu	16
 露脸	fkew	18
 吉	fkf	200
 鼓动	fkfc	18
 鼓足干劲	fkfc	16
 鼓起	fkfh	18
+喆	fkfk	200
 露天	fkgd	18
 老中青	fkge	17
 埕	fkgg	200
@@ -10508,7 +10740,9 @@ version: "0.1"
 嘉善	fkug	18
 瞽	fkuh	200
 嘉	fkuk	200
+嚭	fkuk	200
 雪中送炭	fkum	16
+憙	fkun	200
 熹	fkuo	200
 吉普	fkuo	18
 嘉奖	fkuq	18
@@ -10543,6 +10777,7 @@ version: "0.1"
 载荷	flaw	18
 十四大	fldd	17
 载有	flde	18
+堌	fldg	200
 雷达	fldp	18
 顽固不化	fldw	16
 雷	flf	200
@@ -10551,6 +10786,7 @@ version: "0.1"
 雷声	flfn	18
 卖国求荣	flga	16
 雷击	flgb	18
+堽	flgh	200
 戴上	flhg	18
 载波	flih	18
 顽固派	flir	17
@@ -10617,6 +10853,7 @@ version: "0.1"
 南洋	fmiu	18
 南漳	fmiu	18
 南昌	fmjj	18
+坰	fmkg	200
 南国	fmlg	18
 井冈山	fmmm	17
 南丹	fmmy	18
@@ -10673,6 +10910,7 @@ version: "0.1"
 无情地	fnfb	17
 霹雳	fnfd	18
 专款	fnff	18
+霨	fnff	200
 志士	fnfg	18
 无忧无虑	fnfh	16
 志趣	fnfh	18
@@ -10695,6 +10933,7 @@ version: "0.1"
 韫	fnhl	200
 违	fnhp	200
 韧	fnhy	200
+韨	fnhy	200
 卖淫	fnie	18
 违法	fnif	18
 墀	fnig	200
@@ -10819,12 +11058,15 @@ version: "0.1"
 赧	fobc	200
 去粗取精	fobo	16
 趋炎附势	fobr	16
+垿	foch	200
 专业对口	fock	16
 赤脚	foef	18
 赫	fof	200
 赫	fofo	200
 赭	fofj	200
 进度表	foge	17
+墣	fogw	200
+赪	fohm	200
 塘沽	foid	18
 赤水	foii	18
 无底洞	foim	17
@@ -10895,7 +11137,10 @@ version: "0.1"
 壹	fpgu	200
 彀	fpgc	200
 觳	fpgc	200
+榖	fpgc	200
+縠	fpgc	200
 过于	fpgf	18
+壸	fpgg	200
 无官一身轻	fpgl	15
 懿	fpgn	200
 过来	fpgo	18
@@ -10917,6 +11162,7 @@ version: "0.1"
 十字路口	fpkk	16
 毂	fplc	200
 考察团	fplf	17
+疐	fplh	200
 填补国内空白	fplr	14
 索贿	fpmd	18
 索赔	fpmu	18
@@ -10947,6 +11193,7 @@ version: "0.1"
 无家可归	fpsj	16
 索要	fpsv	18
 过长	fpta	18
+垞	fpta	200
 过重	fptg	18
 过秤	fptg	18
 幸福生活	fpti	16
@@ -10968,9 +11215,11 @@ version: "0.1"
 过奖	fpuq	18
 索道	fput	18
 过道	fput	18
+垵	fpvg	200
 吉祥如意	fpvu	16
 壳	fpw	200
 壳	fpwb	200
+埪	fpwa	200
 埃塞俄比亚	fpwg	15
 悫	fpwn	200
 过低	fpwq	18
@@ -11035,6 +11284,7 @@ version: "0.1"
 无须	fqed	18
 元月	fqee	18
 无用	fqeh	18
+埆	fqeh	200
 无力	fqen	18
 无边	fqep	18
 吉尔吉斯	fqfa	16
@@ -11143,6 +11393,7 @@ version: "0.1"
 无意	fquj	18
 无端	fqum	18
 朝鲜半岛	fquq	16
+鋆	fquq	200
 元首	fqut	18
 远道	fqut	18
 无益	fquw	18
@@ -11187,6 +11438,7 @@ version: "0.1"
 直接参与	frcg	16
 坂	frcy	200
 直接对话	frcy	16
+坬	frcy	200
 无所不在	frdd	16
 颠扑不破	frdd	16
 无所不有	frdd	16
@@ -11287,6 +11539,8 @@ version: "0.1"
 栽培	fsfu	18
 无权过问	fsfu	16
 南柯一梦	fsgs	16
+圢	fsh	200
+鹴	fshg	200
 无可非议	fshy	16
 吉林省	fsit	17
 需要注意	fsiu	16
@@ -11316,6 +11570,7 @@ version: "0.1"
 霜冻	fsua	18
 无可辩驳	fsuc	16
 超标准	fsuw	17
+㙘	fsvg	200
 土木建筑	fsvt	16
 老板娘	fsvy	17
 栽倒	fswg	18
@@ -11335,6 +11590,7 @@ version: "0.1"
 二等功	ftae	17
 考勤	ftak	18
 走向世界	ftal	16
+圫	ftan	200
 孝敬	ftaq	18
 老区	ftar	18
 远程医疗	ftau	16
@@ -11375,6 +11631,8 @@ version: "0.1"
 老城	ftfd	18
 都城	ftfd	18
 才干	ftfg	18
+埵	ftfg	200
+圲	ftfh	200
 赶先进	ftfj	17
 无私无畏	ftfl	16
 考场	ftfn	18
@@ -11397,6 +11655,8 @@ version: "0.1"
 考虑	ftha	18
 老虎	ftha	18
 考上	fthg	18
+垍	fthg	200
+鼒	fthn	200
 埏	fthp	200
 老龄	fthw	18
 教具	fthw	18
@@ -11433,6 +11693,7 @@ version: "0.1"
 专利申请	ftjy	16
 走街串巷	ftka	16
 孝顺	ftkd	18
+垎	ftkg	200
 过程中	ftkh	17
 教员	ftkm	18
 载入史册	ftkm	16
@@ -11459,6 +11720,7 @@ version: "0.1"
 地委书记	ftny	16
 孝心	ftny	18
 二季度	ftoa	17
+墦	ftol	200
 真知灼见	ftom	16
 献身精神	ftop	16
 霉烂	ftou	18
@@ -11479,6 +11741,7 @@ version: "0.1"
 无稽之谈	ftpy	16
 走私犯罪分子	ftqb	14
 老外	ftqh	18
+耇	ftqk	200
 博物馆	ftqn	17
 走私犯	ftqt	17
 教授	ftre	18
@@ -11630,9 +11893,11 @@ version: "0.1"
 增开	fuga	18
 增至	fugc	18
 南半球	fugg	17
+垟	fugh	200
 超音速	fugk	17
 丧事	fugk	18
 幸事	fugk	18
+墡	fugk	200
 二次开发	fugn	16
 增殖	fugq	18
 干部素质	fugr	16
@@ -11757,6 +12022,7 @@ version: "0.1"
 喜怒无常	fvfi	16
 真刀真枪	fvfs	16
 进退两难	fvgc	16
+垏	fvgh	200
 未婚妻	fvgv	17
 雪水	fvii	18
 埭	fviy	200
@@ -11799,6 +12065,7 @@ version: "0.1"
 真假难辨	fwcu	16
 堆砌	fwda	18
 无伤大雅	fwda	16
+塅	fwdc	200
 去伪存真	fwdf	16
 无风三尺浪	fwdi	15
 无风不起浪	fwdi	15
@@ -11849,6 +12116,7 @@ version: "0.1"
 颠倒黑白	fwlr	16
 规	fwm	200
 规	fwmq	200
+鬶	fwmh	200
 规则	fwmj	18
 埠	fwn	200
 埠	fwnf	200
@@ -11917,6 +12185,7 @@ version: "0.1"
 协作关系	fwut	16
 协作单位	fwuw	16
 十拿九稳	fwvt	16
+坋	fwvt	200
 夫妇	fwvv	18
 赍	fww	200
 赍	fwwm	200
@@ -11933,6 +12202,7 @@ version: "0.1"
 十分费解	fwxq	16
 零	fwy	200
 零	fwyc	200
+坽	fwyc	200
 霍	fwyf	200
 无从谈起	fwyf	16
 无从说起	fwyf	16
@@ -11945,6 +12215,7 @@ version: "0.1"
 盏	fxyl	1
 无线通信	fxcw	16
 无比骄傲	fxcw	16
+毐	fxdf	200
 超级大国	fxdl	16
 动弹不得	fxdt	16
 坳	fxet	200
@@ -11979,6 +12250,7 @@ version: "0.1"
 超级市场	fxyf	16
 二级市场	fxyf	16
 戋	fxyi	200
+刬	fxyj	200
 喜结良缘	fxyx	16
 裁	fy	3000
 裁	fye	1
@@ -11995,6 +12267,7 @@ version: "0.1"
 教育革命	fyaw	16
 教育子女	fybv	16
 地方戏	fyca	17
+堉	fyce	200
 无言对答	fyct	16
 支离破碎	fydd	16
 城市面貌	fyde	16
@@ -12005,6 +12278,7 @@ version: "0.1"
 直言不讳	fydy	16
 二话不说	fydy	16
 无话不谈	fydy	16
+霅	fyf	200
 城市规划	fyfa	16
 真诚地	fyfb	17
 十六进制	fyfr	16
@@ -12057,6 +12331,7 @@ version: "0.1"
 地方性	fynt	17
 协调性	fynt	17
 垓	fynw	200
+塆	fyox	200
 坑害	fypd	18
 裁定	fypg	18
 教育家	fypg	17
@@ -12064,6 +12339,7 @@ version: "0.1"
 地方色彩	fyqe	16
 协议金额	fyqp	16
 无记名投票	fyqs	15
+雱	fyr	200
 远交近攻	fyra	16
 垴	fyrb	200
 教育质量	fyrj	16
@@ -12095,6 +12371,8 @@ version: "0.1"
 起诉意见书	fyun	15
 坑道	fyut	18
 教育部门	fyuu	16
+塝	fyuy	200
+埌	fyve	200
 无效婚姻	fyvv	16
 无论如何	fyvw	16
 教育群众	fyvw	16
@@ -12171,6 +12449,7 @@ version: "0.1"
 开场	gafn	18
 与世无争	gafq	16
 政工干部	gafu	16
+玒	gag	200
 互敬互爱	gage	16
 刑事	gagk	18
 开来	gago	18
@@ -12182,6 +12461,7 @@ version: "0.1"
 琊	gahb	200
 形式上	gahg	17
 开战	gahk	18
+玡	gaht	200
 开眼	gahv	18
 开源	gaid	18
 刑法	gaif	18
@@ -12197,6 +12477,7 @@ version: "0.1"
 型号	gakg	18
 开路	gakh	18
 开口	gakk	18
+瓘	gaky	200
 开恩	gald	18
 开胃	gale	18
 开车	galg	18
@@ -12234,6 +12515,7 @@ version: "0.1"
 开馆	gaqn	18
 开饭	gaqn	18
 形式多样	gaqs	16
+璥	gaqt	200
 开拓	gard	18
 一切后果	garj	16
 开掘	garn	18
@@ -12319,6 +12601,7 @@ version: "0.1"
 击败	gbmt	18
 顿	gbn	200
 顿	gbnm	200
+邨	gbnb	200
 严阵以待	gbnt	16
 屯	gbnv	200
 珠联璧合	gbnw	16
@@ -12437,6 +12720,7 @@ version: "0.1"
 一成不变	gddy	16
 瑚	gde	200
 瑚	gdeg	200
+珛	gdeg	200
 天边	gdep	18
 下大力气	gder	16
 互不服气	gder	16
@@ -12478,6 +12762,7 @@ version: "0.1"
 一大步	gdhh	17
 画龙点睛	gdhh	16
 死不瞑目	gdhh	16
+玤	gdhh	200
 形而上学	gdhi	16
 万古流芳	gdia	16
 天池	gdib	18
@@ -12530,6 +12815,7 @@ version: "0.1"
 正确性	gdnt	17
 天性	gdnt	18
 忝	gdnu	200
+珹	gdny	200
 天麻	gdos	18
 天府	gdow	18
 副研究员	gdpk	16
@@ -12592,6 +12878,8 @@ version: "0.1"
 死有余辜	gdwd	16
 天使	gdwg	18
 天全	gdwg	18
+琫	gdwg	200
+瑃	gdwj	200
 环保	gdwk	18
 现有人口	gdwk	16
 王码集团	gdwl	16
@@ -12602,6 +12890,7 @@ version: "0.1"
 天体	gdws	18
 玉石俱焚	gdws	16
 正面人物	gdwt	16
+瑧	gdwt	200
 天分	gdwv	18
 天价	gdww	18
 表面化	gdwx	17
@@ -12636,6 +12925,7 @@ version: "0.1"
 青菜	geae	18
 青草	geaj	18
 一肚子	gebb	17
+琈	gebg	200
 逐出	gebm	18
 一肚子气	gebr	16
 青联	gebu	18
@@ -12648,19 +12938,23 @@ version: "0.1"
 静态	gedy	18
 表态	gedy	18
 逐月	geee	18
+珕	geee	200
 青县	geeg	18
 静脉	geey	18
 青	gef	200
 表土	geff	18
 表示	gefi	18
 表露	gefk	18
+豮	gefm	200
 瑗	geg	200
 瑗	gegc	200
+玥	geg	200
 青天	gegd	18
 静静	gege	18
 致力于	gegf	17
 求助于	gegf	17
 逐一	gegg	18
+珇	gegg	200
 表现	gegm	18
 燹	gego	200
 更胜一筹	gegt	16
@@ -12709,6 +13003,7 @@ version: "0.1"
 静安	gepv	18
 静	geq	200
 静	geqh	200
+䴖	geqg	200
 表象	geqk	18
 青铜	geqm	18
 青岛	geqy	18
@@ -12716,6 +13011,7 @@ version: "0.1"
 瑶	germ	200
 青年	gerh	18
 逐年	gerh	18
+豨	gerh	200
 表扬	gern	18
 表白	gerr	18
 一脉相承	gesb	16
@@ -12762,6 +13058,7 @@ version: "0.1"
 现场勘查	gfas	16
 平均工资	gfau	16
 表示敬意	gfau	16
+邘	gfbh	200
 烈士陵园	gfbl	16
 带动了	gfbn	17
 迈进了	gfbn	17
@@ -12773,6 +13070,7 @@ version: "0.1"
 环境破坏	gfdf	16
 一动不动	gfdf	16
 五十三	gfdg	17
+瓀	gfdj	200
 一声不吭	gfdk	16
 一声不响	gfdk	16
 玩耍	gfdm	18
@@ -12785,8 +13083,10 @@ version: "0.1"
 天真无邪	gffa	16
 天塌地陷	gffb	16
 五十二	gffg	17
+珪	gffg	200
 青云直上	gffh	16
 下地干活	gffi	16
+㻬	gffn	200
 平均增长速度	gffo	14
 表示支持	gffr	16
 现场直播	gffr	16
@@ -12809,9 +13109,12 @@ version: "0.1"
 一夫一妻制	gfgr	15
 平起平坐	gfgw	16
 青霉素	gfgx	17
+玕	gfh	200
 一起上	gfhg	17
 五十步笑百步	gfhh	14
 玩具	gfhw	18
+瑱	gfhw	200
+珷	gfhy	200
 平均水平	gfig	16
 环境治理	gfig	16
 死去活来	gfig	16
@@ -12821,6 +13124,7 @@ version: "0.1"
 天南海北	gfiu	16
 于是	gfjg	18
 平均日产量	gfjj	15
+琎	gfjp	200
 一无是处	gfjt	16
 玩味	gfkf	18
 下坡路	gfkh	17
@@ -12899,6 +13203,7 @@ version: "0.1"
 正规化	gfwx	17
 一元化	gfwx	17
 现场会议	gfwy	16
+玞	gfwy	200
 天无绝人之路	gfxk	14
 再教育	gfyc	17
 表示衷心祝贺	gfye	14
@@ -13005,6 +13310,7 @@ version: "0.1"
 互惠互利	gggt	16
 副理事长	gggt	16
 万事万物	gggt	16
+璱	gggt	200
 刑事责任	gggw	16
 一瞬	gghe	18
 一步	gghh	18
@@ -13041,6 +13347,7 @@ version: "0.1"
 玲珑剔透	ggjt	16
 一味	ggkf	18
 一号	ggkg	18
+珸	ggkg	200
 一路	ggkh	18
 一口	ggkk	18
 吞吞吐吐	ggkk	16
@@ -13053,6 +13360,7 @@ version: "0.1"
 王国	gglg	18
 末班车	gglg	17
 一辆	gglg	18
+瑓	ggli	200
 一回	gglk	18
 一连	gglp	18
 一轮	gglw	18
@@ -13065,11 +13373,13 @@ version: "0.1"
 瑟	ggnt	200
 一展	ggna	18
 开天辟地	ggnf	16
+玙	ggng	200
 一致性	ggnt	17
 一心	ggny	18
 一度	ggoa	18
 一类	ggod	18
 球类	ggod	18
+瑨	ggoj	200
 球迷	ggop	18
 琢磨	ggos	18
 现政府	ggow	17
@@ -13097,6 +13407,7 @@ version: "0.1"
 五金	ggqq	18
 形形色色	ggqq	16
 形形色色的	ggqr	15
+璈	ggqt	200
 至理名言	ggqy	16
 一两句话	ggqy	16
 五岳	ggrg	18
@@ -13149,6 +13460,7 @@ version: "0.1"
 球状	ggud	18
 平型关	ggud	17
 严正立场	gguf	16
+玶	gguf	200
 一半	ggug	18
 一端	ggum	18
 一致意见	ggum	16
@@ -13243,6 +13555,7 @@ version: "0.1"
 正	ghd	200
 正大	ghdd	18
 画虎不成反类犬	ghdd	13
+琲	ghdd	200
 更具有	ghde	17
 下厂	ghdg	18
 正在	ghdh	18
@@ -13274,6 +13587,7 @@ version: "0.1"
 焉	ghgo	200
 鄢	ghgb	200
 下至	ghgc	18
+琡	ghgc	200
 逐步形成	ghgd	16
 死皮赖脸	ghge	16
 平步青云	ghgf	16
@@ -13326,6 +13640,7 @@ version: "0.1"
 两眼发黑	ghnl	16
 下届	ghnm	18
 政局	ghnn	18
+丏	ghnn	200
 下属	ghnt	18
 下发	ghnt	18
 忑	ghnu	200
@@ -13400,6 +13715,7 @@ version: "0.1"
 政经	ghxc	18
 政绩	ghxg	18
 政纪	ghxn	18
+玼	ghxn	200
 下乡	ghxt	18
 正比	ghxx	18
 正统	ghxy	18
@@ -13466,6 +13782,7 @@ version: "0.1"
 正当理由	gigm	16
 政治责任心	gign	15
 正常现象	gigq	16
+珖	gigq	200
 政治素质	gigr	16
 一举两得	gigt	16
 政治责任	gigw	16
@@ -13569,6 +13886,7 @@ version: "0.1"
 正常关系	giut	16
 下水道	giut	17
 政法部门	giuu	16
+珰	givg	200
 求婚	givq	18
 政治体制改革	giwa	14
 残渣余孽	giwa	16
@@ -13623,6 +13941,7 @@ version: "0.1"
 一时一事	gjgg	16
 表里一致	gjgg	16
 更正	gjgh	18
+瑅	gjgh	200
 理事	gjgk	18
 素昧平生	gjgt	16
 王照璐先生	gjgt	15
@@ -13631,6 +13950,7 @@ version: "0.1"
 惠	gjhn	200
 理睬	gjhe	18
 瑁	gjhg	200
+珅	gjhh	200
 更小	gjih	18
 画蛇添足	gjik	16
 更深	gjip	18
@@ -13659,6 +13979,7 @@ version: "0.1"
 死里逃生	gjqt	16
 更	gjr	200
 更	gjri	200
+甦	gjrg	200
 更换	gjrq	18
 更迭	gjrw	18
 平易近人	gjrw	16
@@ -13670,6 +13991,7 @@ version: "0.1"
 更短	gjtd	18
 万里长城	gjtf	16
 更生	gjtg	18
+瑆	gjtg	200
 一日千里	gjtj	16
 更稳	gjtq	18
 万里长征	gjtt	16
@@ -13693,6 +14015,7 @@ version: "0.1"
 琨	gjx	200
 琨	gjxx	200
 五星红旗	gjxy	16
+璟	gjyi	200
 更高	gjyk	18
 更是这样	gjys	16
 更为	gjyt	18
@@ -13708,6 +14031,7 @@ version: "0.1"
 豆子	gkbb	18
 开口子	gkbb	17
 事隔	gkbg	18
+郚	gkbh	200
 副职	gkbk	18
 带队	gkbw	18
 融通	gkce	18
@@ -13725,6 +14049,7 @@ version: "0.1"
 事故	gkdt	18
 事态	gkdy	18
 一蹴而就	gkdy	16
+琄	gkeg	200
 吾	gkf	200
 整地	gkfb	18
 带动	gkfc	18
@@ -13738,6 +14063,7 @@ version: "0.1"
 整顿	gkgb	18
 带到	gkgc	18
 整天	gkgd	18
+珵	gkgg	200
 整理	gkgj	18
 整整	gkgk	18
 豇豆	gkgk	18
@@ -13746,6 +14072,7 @@ version: "0.1"
 一路平安	gkgp	16
 死路一条	gkgt	16
 一唱一和	gkgt	16
+彧	gkgy	200
 囊	gkh	200
 囊	gkhe	200
 一路上	gkhg	17
@@ -13772,6 +14099,7 @@ version: "0.1"
 逗号	gkkg	18
 带路	gkkh	18
 噩	gkkk	200
+璪	gkks	200
 一路顺风	gkkw	16
 副	gkl	200
 副	gklj	200
@@ -13779,9 +14107,11 @@ version: "0.1"
 逼	gklp	200
 融	gkm	200
 融	gkmj	200
+鹝	gkmg	200
 鬲	gkmh	200
 事由	gkmh	18
 翮	gkmn	200
+鬷	gkmt	200
 事情	gkng	18
 整改	gknt	18
 事发	gknt	18
@@ -13819,6 +14149,7 @@ version: "0.1"
 开路先锋	gktq	16
 带入	gkty	18
 一味迁就	gkty	16
+敔	gkty	200
 豆	gku	200
 豆	gkuf	200
 豇	gkua	200
@@ -13832,6 +14163,7 @@ version: "0.1"
 带着	gkug	18
 带病	gkug	18
 囊中羞涩	gkui	16
+剅	gkuj	200
 副总	gkuk	18
 事端	gkum	18
 逗	gkup	200
@@ -13964,6 +14296,7 @@ version: "0.1"
 再现	gmgm	18
 瑞丽	gmgm	18
 遭殃	gmgq	18
+䴓	gmhg	200
 两眼	gmhv	18
 刺眼	gmhv	18
 形同虚设	gmhy	16
@@ -13977,6 +14310,7 @@ version: "0.1"
 两党	gmip	18
 刺激	gmir	18
 枣	gmiu	200
+僰	gmiw	200
 现时	gmjf	18
 遭遇	gmjm	18
 下岗员工	gmka	16
@@ -14112,6 +14446,7 @@ version: "0.1"
 殖民地	gnfb	17
 死心塌地	gnff	16
 更快地发展	gnfn	15
+珝	gng	200
 事发现场	gngf	16
 事已至此	gngh	16
 平心静气	gngr	16
@@ -14120,6 +14455,7 @@ version: "0.1"
 瑕	gnh	200
 瑕	gnhc	200
 下情上达	gnhd	16
+瑂	gnhg	200
 致以最热烈的祝贺	gnje	12
 到那时	gnjf	17
 开怀畅饮	gnjq	16
@@ -14127,11 +14463,13 @@ version: "0.1"
 致以崇高的敬意	gnmu	13
 瓦	gnn	200
 瓦	gnny	200
+玘	gnn	200
 静悄悄	gnni	17
 开发性	gnnt	17
 一臂之力	gnpe	16
 恶性案件	gnpw	16
 瓦解	gnqe	18
+玚	gnrt	200
 整改措施	gnry	16
 副局长	gnta	17
 副司长	gnta	17
@@ -14139,15 +14477,18 @@ version: "0.1"
 瓦特	gntf	18
 恶性循环	gntg	16
 严以律己	gntn	16
+珌	gntt	200
 事必躬亲	gntu	16
 开发资源	gnui	16
 开发部	gnuk	17
 恶性竞争	gnuq	16
+璆	gnwe	200
 与会	gnwf	18
 副司令员	gnwk	16
 开发公司	gnwn	16
 于心何忍	gnwv	16
 开展合作	gnww	16
+玦	gnwy	200
 殖民统治	gnxi	16
 开发费	gnxj	17
 开发试验区	gnya	15
@@ -14184,6 +14525,7 @@ version: "0.1"
 亚	gog	200
 亚	gogd	200
 戬	goga	200
+鄑	gogb	200
 来到	gogc	18
 垩	gogf	200
 严于	gogf	18
@@ -14233,6 +14575,7 @@ version: "0.1"
 来客	gopt	18
 来安	gopv	18
 残废军人	gopw	16
+璘	goqh	200
 来看	gorh	18
 来年	gorh	18
 一炮打响	gork	16
@@ -14309,9 +14652,12 @@ version: "0.1"
 一穷二白	gpfr	16
 事实真相	gpfs	16
 现实表现	gpgg	16
+瑄	gpgg	200
+琔	gpgh	200
 事实表明	gpgj	16
 逐字逐句	gpgq	16
 事实上	gphg	17
+琯	gphn	200
 事实清楚	gpis	16
 两袖清风	gpiw	16
 一定是	gpjg	17
@@ -14346,6 +14692,7 @@ version: "0.1"
 琛	gpw	200
 琛	gpws	200
 一定会	gpwf	17
+瑢	gpwk	200
 天灾人祸	gpwp	16
 现实任务	gpwt	16
 一家人	gpww	17
@@ -14360,6 +14707,7 @@ version: "0.1"
 万	gq	3000
 万	gqe	1
 殡葬	gqag	18
+殣	gqag	200
 殊荣	gqap	18
 万荣	gqap	18
 殛	gqbg	200
@@ -14430,6 +14778,8 @@ version: "0.1"
 列	gqjh	200
 残暴	gqja	18
 裂	gqje	200
+珣	gqjg	200
+䴕	gqjg	200
 虺	gqji	200
 烈日	gqjj	18
 烈	gqjo	200
@@ -14475,6 +14825,7 @@ version: "0.1"
 裂解	gqqe	18
 死角	gqqe	18
 万象	gqqk	18
+麹	gqqo	200
 残留	gqqy	18
 列岛	gqqy	18
 殊	gqr	200
@@ -14496,6 +14847,7 @@ version: "0.1"
 副外长	gqta	17
 副馆长	gqta	17
 聱	gqtb	200
+珋	gqtb	200
 歼敌	gqtd	18
 歼	gqtf	200
 万千	gqtf	18
@@ -14505,6 +14857,7 @@ version: "0.1"
 螯	gqtj	200
 赘	gqtm	200
 迈向	gqtm	18
+嶅	gqtm	200
 遨	gqtp	200
 鏊	gqtq	200
 万物	gqtq	18
@@ -14518,6 +14871,7 @@ version: "0.1"
 残疾	gqut	18
 裂痕	gquv	18
 兀	gqv	200
+琤	gqvh	200
 一触即发	gqvn	16
 残忍	gqvy	18
 殓	gqw	200
@@ -14555,6 +14909,7 @@ version: "0.1"
 一句话	gqyt	17
 熬夜	gqyw	18
 万方	gqyy	18
+玓	gqyy	200
 珠	gr	3000
 珠	gri	1
 珠	griy	1
@@ -14586,6 +14941,7 @@ version: "0.1"
 再接再厉	grgd	16
 正反两方面	grgd	15
 束手束脚	grge	16
+瑝	grgg	200
 亚热带	grgk	17
 瑰丽	grgm	18
 一年来	grgo	17
@@ -14606,6 +14962,7 @@ version: "0.1"
 珠海	grit	18
 青年学生	grit	16
 碧海	grit	18
+瑔	griy	200
 一气呵成	grkd	16
 豆制品	grkk	17
 一失足成千古恨	grkn	13
@@ -14650,6 +15007,7 @@ version: "0.1"
 五年计划	grya	16
 一捅就破	gryd	16
 束手就擒	gryr	16
+璬	gryt	200
 事后诸葛亮	gryy	15
 末	gs	3000
 末	gsi	1
@@ -14725,6 +15083,7 @@ version: "0.1"
 政务院	gtbp	17
 严重阻挠	gtbr	16
 一物降一物	gtbt	15
+琇	gtbt	200
 来得及	gtby	17
 再生能源	gtci	16
 一箭双雕	gtcm	16
@@ -14742,6 +15101,7 @@ version: "0.1"
 玩物丧志	gtff	16
 平稳过渡	gtfi	16
 政策规定	gtfp	16
+珽	gtfp	200
 天长地久	gtfq	16
 严重违反	gtfr	16
 天翻地覆	gtfs	16
@@ -14780,11 +15140,13 @@ version: "0.1"
 一等品	gtkk	17
 副委员长	gtkt	16
 两条路线	gtkx	16
+瑀	gtky	200
 璁	gtl	200
 璁	gtln	200
 政策界限	gtlb	16
 麦田	gtll	18
 一笑置之	gtlp	16
+珦	gtmk	200
 一番周折	gtmr	16
 严重曲折	gtmr	16
 一般见识	gtmy	16
@@ -14799,6 +15161,7 @@ version: "0.1"
 一条心	gtny	17
 一季度	gtoa	17
 五笔数码	gtod	16
+璠	gtol	200
 严惩腐败	gtom	16
 五笔字型	gtpg	16
 敷衍塞责	gtpg	16
@@ -14887,6 +15250,7 @@ version: "0.1"
 开卷有益	gudu	16
 表彰大会	gudw	16
 开门办学	guei	16
+璲	guep	200
 平遥	guer	18
 平地	gufb	18
 开阔地	gufb	17
@@ -14898,6 +15262,7 @@ version: "0.1"
 副总裁	gufy	17
 平壤	gufy	18
 开卷考试	gufy	16
+瑳	guga	200
 夹击	gugb	18
 平静	guge	18
 副总理	gugj	17
@@ -14944,6 +15309,7 @@ version: "0.1"
 青壮年	gurh	17
 更新换代	gurw	16
 表决权	gusc	17
+慭	gusn	200
 平板	gusr	18
 副部长	guta	17
 副站长	guta	17
@@ -14995,10 +15361,15 @@ version: "0.1"
 妻子	gvbb	18
 开始了	gvbn	17
 再好不过	gvdf	16
+珢	gvey	200
 更好地	gvfb	17
 开始进行	gvft	16
 惠灵顿	gvgb	17
+珒	gvgh	200
 一刀两断	gvgo	16
+郪	gvhb	200
+琭	gviy	200
+玿	gvkg	200
 严肃性	gvnt	17
 一怒之下	gvpg	16
 开始实行	gvpt	16
@@ -15007,6 +15378,7 @@ version: "0.1"
 瑙	gvt	200
 瑙	gvtr	200
 严肃处理	gvtg	16
+珺	gvtk	200
 一九九八年	gvvr	15
 一如既往	gvvt	16
 开始建立	gvvu	16
@@ -15030,11 +15402,13 @@ version: "0.1"
 两全其美	gwau	16
 下个世纪	gwax	16
 开创了	gwbn	17
+玱	gwbn	200
 现代戏	gwca	17
 一个劲儿	gwcq	16
 一个又一个	gwcw	15
 现代通信	gwcw	16
 整体观念	gwcw	16
+瑖	gwdc	200
 弄假成真	gwdf	16
 责任感	gwdg	17
 一件大事	gwdg	16
@@ -15066,6 +15440,7 @@ version: "0.1"
 整体素质	gwgr	16
 珍珠	gwgr	18
 求全责备	gwgt	16
+璒	gwgu	200
 来信来访	gwgy	16
 致人死亡	gwgy	16
 整体上	gwhg	17
@@ -15076,6 +15451,7 @@ version: "0.1"
 现代汉语	gwiy	16
 下个星期	gwja	16
 一个时期以来	gwjg	14
+玠	gwjh	200
 一个时期的	gwjr	15
 珍贵	gwkh	18
 一个中心两个基本点	gwkh	11
@@ -15165,8 +15541,10 @@ version: "0.1"
 玲	gwy	200
 玲	gwyc	200
 一分为二	gwyf	16
+琟	gwyg	200
 现代文明	gwyj	16
 两个文明	gwyj	16
+琀	gwyk	200
 五保户	gwyn	17
 来华访问	gwyu	16
 整体效益	gwyu	16
@@ -15193,6 +15571,7 @@ version: "0.1"
 再经过	gxfp	17
 一贯支持	gxfr	16
 天经地义	gxfy	16
+瑑	gxge	200
 副经理	gxgj	17
 互惠	gxgj	18
 素来	gxgo	18
@@ -15248,6 +15627,7 @@ version: "0.1"
 毒化	gxwx	18
 互信	gxwy	18
 素食	gxwy	18
+玭	gxxn	200
 毒剂	gxyj	18
 一贯方针	gxyq	16
 互为	gxyt	18
@@ -15270,6 +15650,7 @@ version: "0.1"
 斑驳	gycg	18
 天文台	gyck	17
 一言难尽	gycn	16
+珫	gycq	200
 玉石	gydg	18
 正义感	gydg	17
 一方面	gydm	17
@@ -15317,11 +15698,13 @@ version: "0.1"
 再就是	gyjg	17
 琼	gyk	200
 琼	gyki	200
+瓖	gyke	200
 玉器	gykk	18
 恶语中伤	gykw	16
 救亡图存	gyld	16
 五讲四美三热爱	gyle	13
 班车	gylg	18
+璮	gylg	200
 玉田	gyll	18
 五讲四美	gylu	16
 理论界	gylw	17
@@ -15389,6 +15772,7 @@ version: "0.1"
 理论创新	gywu	16
 班级	gyxb	18
 班组	gyxe	18
+玹	gyxy	200
 玟	gyy	200
 开放市场	gyyf	16
 互诉衷情	gyyn	16
@@ -15412,6 +15796,7 @@ version: "0.1"
 瞒	hagw	200
 眶	hagg	200
 遽	hagp	200
+甗	hagy	200
 虞	hak	200
 虞	hakd	200
 虎口	hakk	18
@@ -15439,6 +15824,7 @@ version: "0.1"
 虎	hawv	200
 彪	hawe	200
 虚假	hawn	18
+虤	haww	200
 虚伪	hawy	18
 虚线	haxf	18
 虚幻	haxn	18
@@ -15507,8 +15893,10 @@ version: "0.1"
 韭	hdhg	200
 睁大眼睛	hdhh	16
 蜚	hdhj	200
+剕	hdhj	200
 悲	hdhn	200
 翡	hdhn	200
+棐	hdhs	200
 斐	hdhy	200
 非法	hdif	18
 颇感兴趣	hdif	16
@@ -15535,6 +15923,7 @@ version: "0.1"
 具有特别重要的意义	hdty	11
 悲痛	hduc	18
 悲壮	hduf	18
+瞭	hdui	200
 具有决定性的	hdur	14
 悲凉	hduy	18
 目不忍睹	hdvh	16
@@ -15542,6 +15931,8 @@ version: "0.1"
 悲伤	hdwt	18
 非凡	hdwy	18
 点面结合	hdxw	16
+眬	hdxy	200
+䴗	hdyg	200
 悲哀	hdyk	18
 目不识丁	hdys	16
 非议	hdyy	18
@@ -15568,6 +15959,7 @@ version: "0.1"
 战无不胜	hfde	16
 眭	hffg	200
 瞌睡	hfht	18
+瞋	hfhw	200
 目无法纪	hfix	16
 上进心	hfny	17
 歧视	hfpy	18
@@ -15799,6 +16191,7 @@ version: "0.1"
 非常感谢	hidy	16
 上当受骗	hiec	16
 非常遥远	hief	16
+睄	hieg	200
 非常严格	higs	16
 非常严重	higt	16
 雌激素	higx	17
@@ -15858,6 +16251,7 @@ version: "0.1"
 卓	hjfj	200
 卓越	hjfh	18
 旧址	hjfh	18
+逴	hjfp	200
 旧事	hjgk	18
 此时此刻	hjhy	16
 旧时	hjjf	18
@@ -16015,6 +16409,7 @@ version: "0.1"
 柴米油盐	hoif	16
 瞵	hoqh	200
 虚度年华	horw	16
+䁖	hovg	200
 瞎	hp	3000
 瞎	hpd	1
 瞎	hpdk	1
@@ -16057,12 +16452,14 @@ version: "0.1"
 战争年代	hqrw	16
 战争状态	hqud	16
 餐前	hque	18
+盷	hqug	200
 睁	hqv	200
 睁	hqvh	200
 皮包公司	hqwn	16
 瞻仰	hqwq	18
 紫外线	hqxf	17
 眺望	hqyn	18
+睎	hrdh	200
 上气不接下气	hrdr	14
 目的地	hrfb	17
 上年增加	hrfe	16
@@ -16084,6 +16481,7 @@ version: "0.1"
 非机动车	hsfl	16
 目标责任制	hsgr	15
 战术上	hshg	17
+瞫	hsjf	200
 战术导弹	hsnx	16
 桌椅板凳	hssw	16
 目标管理	hstg	16
@@ -16095,6 +16493,7 @@ version: "0.1"
 睡	htfg	1
 具备了	htbn	17
 频繁地	htfb	17
+眊	htfn	200
 上升到	htgc	17
 步入正轨	htgl	16
 瞬息万变	htgy	16
@@ -16173,6 +16572,8 @@ version: "0.1"
 龉	hwbk	200
 龆	hwbk	200
 龅	hwbn	200
+龁	hwbn	200
+龂	hwbr	200
 龇	hwbx	200
 龀	hwbx	200
 龋	hwby	200
@@ -16317,6 +16718,7 @@ version: "0.1"
 淇县	iaeg	18
 满腔	iaep	18
 江边	iaep	18
+潵	iaet	200
 满脸	iaew	18
 深切地	iafb	17
 满地	iafb	18
@@ -16332,6 +16734,7 @@ version: "0.1"
 江都	iaft	18
 满天	iagd	18
 小巧玲珑	iagg	16
+洭	iagg	200
 懑	iagn	200
 满	iagw	200
 港督	iahg	18
@@ -16404,6 +16807,7 @@ version: "0.1"
 洪灾	iapo	18
 涝灾	iapo	18
 江宁	iaps	18
+溁	iaps	200
 滢	iapy	200
 洪福	iapy	18
 漠视	iapy	18
@@ -16448,8 +16852,10 @@ version: "0.1"
 港九	iavt	18
 洪	iaw	200
 洪	iawy	200
+濩	iawc	200
 海基会	iawf	17
 汇合	iawg	18
+溚	iawk	200
 港	iawn	200
 污七八糟	iawo	16
 光荣任务	iawt	16
@@ -16481,6 +16887,7 @@ version: "0.1"
 池塘	ibfo	18
 洱	ibg	200
 涉及到	ibgc	17
+滍	ibhj	200
 涵	ibi	200
 涵	ibib	200
 浮出水面	ibid	16
@@ -16491,9 +16898,11 @@ version: "0.1"
 演出团	iblf	17
 消防车	iblg	17
 渎职罪	iblh	17
+氾	ibn	200
 海陆空	ibpw	17
 派出所	ibrn	17
 派出机构	ibss	16
+漋	ibtg	200
 涵养	ibuf	18
 涵盖	ibug	18
 滁	ibw	200
@@ -16546,16 +16955,20 @@ version: "0.1"
 治国	iclg	18
 海参崴	icmd	17
 治山	icmm	18
+潏	icnk	200
+滪	icnm	200
 汉字	icpb	18
 治家	icpg	18
 治军	icpl	18
 治安	icpv	18
+沇	icqn	200
 流通手段	icrw	16
 治标	icsf	18
 治本	icsg	18
 常驻机构	icss	16
 游戏机	icsw	17
 渗透	ictb	18
+涘	ictd	200
 涌向	ictm	18
 沟通管道	ictu	16
 涌入	icty	18
@@ -16573,6 +16986,7 @@ version: "0.1"
 汉人	icww	18
 汉化	icwx	18
 汉语	icyg	18
+溞	icyj	200
 汉族	icyt	18
 汊	icyy	200
 尖	id	3000
@@ -16606,6 +17020,7 @@ version: "0.1"
 兴奋地	idfb	17
 溽	idff	200
 湖南	idfm	18
+洿	idfn	200
 没有过	idfp	17
 兴奋地说	idfy	16
 沽	idg	200
@@ -16668,6 +17083,7 @@ version: "0.1"
 尖端	idum	18
 漠不关心	idun	16
 没有资格	idus	16
+㵐	iduw	200
 湖北	idux	18
 没有意义	iduy	16
 尖刀	idvn	18
@@ -16687,6 +17103,7 @@ version: "0.1"
 汰	idyy	200
 兴奋剂	idyj	17
 湖州	idyt	18
+㳚	idyy	200
 肖	ie	3000
 肖	ief	1
 深加工	ieaa	17
@@ -16703,6 +17120,7 @@ version: "0.1"
 光彩夺目	iedh	16
 滔	iee	200
 滔	ieeg	200
+淜	ieeg	200
 浮肿	ieek	18
 浮力	ieen	18
 逍遥	ieer	18
@@ -16712,6 +17130,7 @@ version: "0.1"
 沮丧	iefu	18
 沮	ieg	200
 沮	iegg	200
+湲	iegc	200
 滔天	iegd	18
 学用一致	iegg	16
 浮现	iegm	18
@@ -16727,6 +17146,7 @@ version: "0.1"
 削	iej	200
 削	iejh	200
 光彩照人	iejw	16
+泇	iekg	200
 浮躁	iekh	18
 浮雕	iemf	18
 没脸见人	iemw	16
@@ -16735,6 +17155,7 @@ version: "0.1"
 逍	iepd	200
 常用字	iepb	17
 满腹牢骚	iepc	16
+潟	ieqo	200
 溜须拍马	ierc	16
 满腔热情	iern	16
 满腔热忱	iern	16
@@ -16777,6 +17198,7 @@ version: "0.1"
 潜能	ifce	18
 活动能力	ifce	16
 溘	ifcl	200
+沄	ifcy	200
 水土不服	ifde	16
 潜在	ifdh	18
 濡	ifdj	200
@@ -16837,6 +17259,7 @@ version: "0.1"
 潮	ifj	200
 潮	ifje	200
 法师	ifjg	18
+汫	ifjh	200
 活动日	ifjj	17
 瀚	ifjn	200
 浅显	ifjo	18
@@ -16863,10 +17286,13 @@ version: "0.1"
 渤	ifp	200
 渤	ifpe	200
 常规赛	ifpa	17
+浡	ifpb	200
+瀔	ifpc	200
 法定	ifpg	18
 法宝	ifpg	18
 活动家	ifpg	17
 法官	ifph	18
+溹	ifpi	200
 法案	ifpv	18
 潜逃	ifqi	18
 沅	ifqn	200
@@ -16881,10 +17307,13 @@ version: "0.1"
 省直机关	ifsu	16
 渚	ift	200
 渚	iftj	200
+涍	iftb	200
 潜艇	ifte	18
 污秽	iftm	18
+洘	iftn	200
 常规科技	iftr	16
 常规科学技术	ifts	14
+漖	iftt	200
 法律	iftv	18
 潜入	ifty	18
 水土资源	ifui	16
@@ -16901,6 +17330,7 @@ version: "0.1"
 潜	ifwj	200
 激进分子	ifwb	16
 活动分子	ifwb	16
+澪	ifwc	200
 潜伏	ifwd	18
 海协会	ifwf	17
 满城风雨	ifwf	16
@@ -16931,6 +17361,7 @@ version: "0.1"
 光	igqb	1
 清苦	igad	18
 举荐	igad	18
+汧	igah	200
 举世	igan	18
 光荣	igap	18
 清茶	igaw	18
@@ -16986,6 +17417,7 @@ version: "0.1"
 汪	igg	200
 流于形式	igga	16
 兴致	iggc	18
+潖	iggc	200
 光环	iggd	18
 清静	igge	18
 治理环境	iggf	16
@@ -17001,6 +17433,7 @@ version: "0.1"
 举目	ighh	18
 游击战	ighk	17
 清点	ighk	18
+漹	igho	200
 游击战术	ighs	16
 耀眼	ighv	18
 浦江	igia	18
@@ -17036,6 +17469,7 @@ version: "0.1"
 辉映	igjm	18
 光电	igjn	18
 光晕	igjp	18
+浭	igjr	200
 清晰	igjs	18
 光临	igjt	18
 光照	igjv	18
@@ -17044,6 +17478,7 @@ version: "0.1"
 滞	igkh	200
 兴叹	igkc	18
 浯	igkg	200
+滆	igkh	200
 涑	igki	200
 濑	igkm	200
 深表遗憾	igkn	16
@@ -17055,6 +17490,7 @@ version: "0.1"
 滔天罪行	iglt	16
 沛	igm	200
 沛	igmh	200
+洓	igmi	200
 漕	igmj	200
 兴山	igmm	18
 光山	igmm	18
@@ -17066,6 +17502,7 @@ version: "0.1"
 涞	igoy	200
 兴业	igog	18
 清正廉洁	igoi	16
+溍	igoj	200
 涿鹿	igon	18
 辉煌	igor	18
 清廉	igou	18
@@ -17113,6 +17550,7 @@ version: "0.1"
 尝到甜头	igtu	16
 浃	igu	200
 浃	igud	200
+泙	iguf	200
 清单	igul	18
 清净	iguq	18
 清新	igus	18
@@ -17174,6 +17612,7 @@ version: "0.1"
 小工	ihaa	18
 小节	ihab	18
 波斯	ihad	18
+澽	ihae	200
 滹	ihaf	200
 小巧	ihag	18
 渺茫	ihai	18
@@ -17201,6 +17640,7 @@ version: "0.1"
 举目无亲	ihfu	16
 小雪	ihfv	18
 泪	ihg	200
+沚	ihg	200
 小型	ihga	18
 波形	ihga	18
 淑	ihgc	200
@@ -17212,6 +17652,7 @@ version: "0.1"
 涉	ihh	200
 涉	ihht	200
 濒	ihhm	200
+灈	ihhy	200
 渺	ihi	200
 渺	ihit	200
 波涛	ihid	18
@@ -17292,6 +17733,7 @@ version: "0.1"
 小组	ihxe	18
 小结	ihxf	18
 小费	ihxj	18
+泚	ihxn	200
 小计	ihyf	18
 小调	ihym	18
 泸州	ihyt	18
@@ -17382,6 +17824,7 @@ version: "0.1"
 消融	iigk	18
 消灭	iigo	18
 澄清事实	iigp	16
+洸	iigq	200
 沆瀣一气	iigr	16
 沧海一粟	iigs	16
 水平	iigu	18
@@ -17582,6 +18025,7 @@ version: "0.1"
 涅	ijfg	200
 清晰地看到	ijfg	15
 光明未来	ijfg	16
+浬	ijfg	200
 温馨	ijfn	18
 兴师动众	ijfw	16
 汨	ijg	200
@@ -17589,6 +18033,9 @@ version: "0.1"
 漫天	ijgd	18
 光明正大	ijgd	16
 光临惠顾	ijgd	16
+淏	ijgd	200
+浉	ijgh	200
+湜	ijgh	200
 渴求	ijgi	18
 温带	ijgk	18
 漫画	ijgl	18
@@ -17600,6 +18047,7 @@ version: "0.1"
 混浊	ijij	18
 混混	ijij	18
 沙里淘金	ijiq	16
+滉	ijiq	200
 混淆	ijir	18
 湿润	ijiu	18
 漫游	ijiy	18
@@ -17669,8 +18117,10 @@ version: "0.1"
 溃	ikhm	1
 涉足其间	ikau	16
 泥足巨人	ikaw	16
+浥	ikcn	200
 涓	ike	200
 涓	ikeg	200
+呇	ikf	200
 党员干部	ikfu	16
 港口城市	ikfy	16
 满足于	ikgf	17
@@ -17688,6 +18138,7 @@ version: "0.1"
 党中央领导下	ikmg	14
 涨跌幅	ikmh	17
 党中央周围	ikml	15
+涢	ikmy	200
 溃烂	ikou	18
 酒足饭饱	ikqq	16
 水中捞月	ikre	16
@@ -17703,10 +18154,12 @@ version: "0.1"
 渐	ilr	1
 渐	ilrh	1
 法轮功	ilae	17
+潩	ilaw	200
 小圈子	ilbb	17
 举国欢腾	ilce	16
 涸	ild	200
 涸	ildg	200
+瀱	ildj	200
 满园春色	ildq	16
 洇	ildy	200
 沉默不语	ildy	16
@@ -17717,7 +18170,9 @@ version: "0.1"
 渐进	ilfj	18
 渭南	ilfm	18
 泗	ilg	200
+沺	ilg	200
 溷	ilge	200
+澴	ilge	200
 淠	ilgj	200
 漆黑一团	ilgl	16
 举国上下	ilhg	16
@@ -17754,6 +18209,7 @@ version: "0.1"
 澧	imau	200
 油菜	imae	18
 滑落	imai	18
+淟	imaw	200
 小册子	imbb	17
 测验	imcg	18
 尚难	imcw	18
@@ -17788,6 +18244,9 @@ version: "0.1"
 洞	imgk	200
 测速	imgk	18
 海峡两岸	imgm	16
+涄	imgn	200
+溦	imgt	200
+澂	imgt	200
 海峡两岸关系协会	imgw	12
 汕	imh	200
 油污	imif	18
@@ -17798,6 +18257,7 @@ version: "0.1"
 江山易帜	imjm	16
 尚	imk	200
 尚	imkf	200
+泂	imkg	200
 测距	imkh	18
 洞口	imkk	18
 氅	imkn	200
@@ -17813,6 +18273,7 @@ version: "0.1"
 油库	imol	18
 油料	imou	18
 测定	impg	18
+漴	impi	200
 洞察	impw	18
 洞穴	impw	18
 海内外	imqh	17
@@ -17842,6 +18303,8 @@ version: "0.1"
 党同伐异	imwn	16
 油价	imww	18
 注册登记	imwy	16
+汭	imwy	200
+漼	imwy	200
 海岸线	imxf	17
 测绘	imxw	18
 测试	imya	18
@@ -17877,9 +18340,11 @@ version: "0.1"
 渥	ingf	200
 学以致用	inge	16
 潜心于	ingf	17
+汈	ingg	200
 学习班	ingy	17
 湄	inh	200
 湄	inhg	200
+湑	inhe	200
 学习活动	inif	16
 泥沙	inii	18
 漏水	inii	18
@@ -17888,6 +18353,7 @@ version: "0.1"
 泥泞	inip	18
 泥潭	inis	18
 漏电	injn	18
+澼	inkf	200
 泼墨	inlf	18
 涮	inm	200
 涮	inmj	200
@@ -17895,6 +18361,7 @@ version: "0.1"
 汜	inn	200
 汛情	inng	18
 赏心悦目	innh	16
+湣	innj	200
 小心翼翼	innn	16
 汤	inr	200
 汤	inrt	200
@@ -17905,6 +18372,7 @@ version: "0.1"
 泼	int	200
 泼	inty	200
 深居简出	intb	16
+湉	intd	200
 学习先进	intf	16
 觉悟程度	into	16
 泌	intt	200
@@ -17914,12 +18382,14 @@ version: "0.1"
 漏斗	inuf	18
 深层次	inuq	17
 泥浆	inuq	18
+漻	inwe	200
 满怀信心	inwn	16
 学习体会	inww	16
 濯	inwy	200
 沁	iny	200
 小心谨慎	inyn	16
 满怀豪情	inyn	16
+浕	inyu	200
 淡	io	3000
 淡	ioo	1
 淡	iooy	1
@@ -17940,17 +18410,20 @@ version: "0.1"
 淡水	ioii	18
 淡淡	ioio	18
 淡泊	ioir	18
+瀍	iojf	200
 消磨时光	ioji	16
 渡口	iokk	18
 瀵	iolw	200
 漉	ion	200
 漉	ionx	200
 少数民族地区	iona	14
+瀌	iono	200
 少数民族	iony	16
 辉煌灿烂	iooo	16
 法庭审理	iopg	16
 小康社会	iopw	16
 淡然	ioqd	18
+潾	ioqh	200
 没精打采	iore	16
 海底捞月	iore	16
 没精打彩	iore	16
@@ -17963,9 +18436,11 @@ version: "0.1"
 濂	iouo	200
 溏	iov	200
 溏	iovk	200
+溇	iovg	200
 油料作物	iowt	16
 少数人	ioww	17
 淡化	iowx	18
+洣	ioy	200
 淡忘	ioyn	18
 法庭调查	ioys	16
 学	ip	3000
@@ -17987,6 +18462,7 @@ version: "0.1"
 学院	ipbp	18
 深陷	ipbq	18
 沉降	ipbt	18
+敩	ipbt	200
 学联	ipbu	18
 常驻	ipcg	18
 深宅大院	ipdb	16
@@ -18073,6 +18549,7 @@ version: "0.1"
 渖	ipjh	200
 党	ipk	200
 党	ipkq	200
+䣘	ipkb	200
 裳	ipke	200
 堂	ipkf	200
 学号	ipkg	18
@@ -18085,6 +18562,7 @@ version: "0.1"
 掌	ipkr	200
 党史	ipkr	18
 棠	ipks	200
+牚	ipkt	200
 浑	ipl	200
 浑	iplh	200
 沉默	iplf	18
@@ -18097,6 +18575,7 @@ version: "0.1"
 学界	iplw	18
 觉	ipm	200
 觉	ipmq	200
+峃	ipmj	200
 深山	ipmm	18
 常见	ipmq	18
 淘宝网	ipmr	17
@@ -18127,6 +18606,7 @@ version: "0.1"
 深究	ippw	18
 沈	ipq	200
 沈	ipqn	200
+涴	ipqb	200
 溶解	ipqe	18
 鲎	ipqg	200
 党外	ipqh	18
@@ -18201,6 +18681,7 @@ version: "0.1"
 流窜作案的犯罪分子	ipwb	11
 学会	ipwf	18
 溶	ipwk	200
+滘	ipwk	200
 沉	ipwn	200
 法定人数	ipwo	16
 党风	ipwr	18
@@ -18253,16 +18734,20 @@ version: "0.1"
 涣散	iqae	18
 温饱工程	iqat	16
 满负荷	iqaw	17
+泜	iqay	200
 沟通	iqce	18
 澹	iqd	200
 澹	iqdy	200
+洈	iqdb	200
 油然而生	iqdt	16
+澥	iqeg	200
 渔场	iqfn	18
 兴犹未尽	iqfn	16
 濒危动物	iqft	16
 淦	iqg	200
 渔	iqgg	200
 海角天涯	iqgi	16
+澛	iqgj	200
 浩然正气	iqgr	16
 浑然一体	iqgw	16
 沟壑	iqhp	18
@@ -18275,6 +18760,8 @@ version: "0.1"
 洵	iqj	200
 洵	iqjg	200
 泡影	iqjy	18
+泃	iqkg	200
+洺	iqkg	200
 浼	iqkq	200
 漠然置之	iqlp	16
 渔轮	iqlw	18
@@ -18292,6 +18779,7 @@ version: "0.1"
 淘	iqr	200
 淘	iqrm	200
 淘气	iqrn	18
+淴	iqrn	200
 海外投资	iqru	16
 漪	iqt	200
 漪	iqtk	200
@@ -18302,6 +18790,7 @@ version: "0.1"
 淡然处之	iqtp	16
 海外关系	iqut	16
 涉外单位	iquw	16
+㴔	iqvn	200
 海外侨胞	iqwe	16
 党外人士	iqwf	16
 涉外企业	iqwo	16
@@ -18310,6 +18799,7 @@ version: "0.1"
 涉外经济	iqxi	16
 汐	iqy	200
 溜	iqyl	200
+汋	iqyy	200
 派	ir	3000
 派	ire	1
 派	irey	1
@@ -18401,6 +18891,7 @@ version: "0.1"
 派往	irty	18
 派头	irud	18
 法制意识	iruy	16
+溵	irvc	200
 游手好闲	irvu	16
 法制建设	irvy	16
 党的建设	irvy	16
@@ -18516,6 +19007,7 @@ version: "0.1"
 潸	isse	200
 河西	issg	18
 湘西	issg	18
+濋	issh	200
 酒楼	isso	18
 漤	issv	200
 溧	issy	200
@@ -18570,6 +19062,7 @@ version: "0.1"
 浩大	itdd	18
 少有	itde	18
 浴血奋战	itdh	16
+浲	itdh	200
 海面	itdm	18
 活页	itdm	18
 常备不懈	itdn	16
@@ -18658,6 +19151,7 @@ version: "0.1"
 省时	itjf	18
 少量	itjg	18
 海量	itjg	18
+浰	itjh	200
 流行时装	itju	16
 洛	itk	200
 洛	itkg	200
@@ -18746,6 +19240,7 @@ version: "0.1"
 法律手段	itrw	16
 举行报告会	itrw	15
 泛指	itrx	18
+涐	itry	200
 涤	its	200
 涤	itsy	200
 海西	itsg	18
@@ -18842,6 +19337,7 @@ version: "0.1"
 少说	ityu	18
 洋	iu	3000
 洋	iugh	1
+洴	iuah	200
 洋葱	iuaq	18
 当前工作	iuaw	16
 溯	iub	200
@@ -18858,8 +19354,10 @@ version: "0.1"
 学前教育	iufy	16
 泣	iug	200
 注意事项	iuga	16
+溠	iuga	200
 注意到	iugc	17
 沾亲带故	iugd	16
+渼	iugd	200
 润	iugg	200
 泮	iugh	200
 澜	iugi	200
@@ -18890,7 +19388,9 @@ version: "0.1"
 没意思	iuln	17
 水产局	iunn	17
 水产业	iuog	17
+湴	iuog	200
 沉着应战	iuoh	16
+潽	iuoj	200
 滋补	iupu	18
 法新社	iupy	17
 注意解决	iuqu	16
@@ -18908,6 +19408,7 @@ version: "0.1"
 学部委员	iutk	16
 澳门特区政府	iuto	14
 当前和今后	iutr	15
+浐	iutt	200
 没关系	iutx	17
 潼关	iuud	18
 滋养	iuuf	18
@@ -18970,6 +19471,7 @@ version: "0.1"
 淄	ivlg	200
 津贴	ivmh	18
 梁山	ivmm	18
+氿	ivn	200
 当局	ivnn	18
 当心	ivny	18
 浩如烟海	ivoi	16
@@ -19034,6 +19536,7 @@ version: "0.1"
 沦陷	iwbq	18
 小分队	iwbw	17
 沧桑	iwcc	18
+滃	iwcn	200
 没有	iwde	18
 党风不正	iwdg	16
 清华大学	iwdi	16
@@ -19041,23 +19544,28 @@ version: "0.1"
 沿袭	iwdx	18
 深信不疑	iwdx	16
 当仁不让	iwdy	16
+洑	iwdy	200
 脊	iwe	200
 脊	iwef	200
 当众受辱	iwed	16
+鹡	iweg	200
 沿用	iweh	18
 没用	iweh	18
 沿边	iwep	18
 浍	iwf	200
 浍	iwfc	200
+漈	iwfi	200
 淮南	iwfm	18
 沦丧	iwfu	18
 法人地位	iwfw	16
 涂	iwg	200
 涂	iwgs	200
 瀹	iwga	200
+渰	iwga	200
 溆	iwgc	200
 没几天	iwgd	17
 党代表	iwge	17
+㽏	iwgf	200
 渝	iwgj	200
 洽	iwgk	200
 没事	iwgk	18
@@ -19065,6 +19573,8 @@ version: "0.1"
 澄迈	iwgq	18
 潋	iwgt	200
 澄	iwgu	200
+滫	iwhe	200
+浟	iwht	200
 沿江	iwia	18
 澄江	iwia	18
 浴池	iwib	18
@@ -19109,6 +19619,8 @@ version: "0.1"
 活命哲学	iwri	16
 学分制	iwrm	17
 滏	iwru	200
+沨	iwry	200
+㳇	iwry	200
 脊椎	iwsw	18
 脊柱	iwsy	18
 没什么	iwtc	17
@@ -19127,6 +19639,7 @@ version: "0.1"
 汾	iwvt	200
 湓	iwvl	200
 党风好转	iwvl	16
+洢	iwvt	200
 党风建设	iwvy	16
 浴	iww	200
 浴	iwwk	200
@@ -19145,6 +19658,7 @@ version: "0.1"
 泠	iwyc	200
 雀	iwyf	200
 举例说明	iwyj	16
+浛	iwyk	200
 洽谈	iwyo	18
 沧州	iwyt	18
 沦为	iwyt	18
@@ -19187,6 +19701,8 @@ version: "0.1"
 消费合作社	ixwp	15
 涨价	ixww	18
 党组织	ixxk	17
+沘	ixxn	200
+湝	ixxr	200
 消费结构	ixxs	16
 消费市场	ixyf	16
 流	iy	3000
@@ -19207,8 +19723,11 @@ version: "0.1"
 浏阳	iybj	18
 游戏	iyca	18
 流通	iyce	18
+淯	iyce	200
 鎏	iycq	200
+㳘	iycq	200
 澈	iyct	200
+瑬	iycy	200
 游历	iyde	18
 流感	iydg	18
 水族三点兴头小	iydi	13
@@ -19272,9 +19791,12 @@ version: "0.1"
 游览	iyjt	18
 淳	iyk	200
 淳	iykb	200
+漷	iykb	200
 濠	iyke	200
 洋为中用	iyke	16
+瀼	iyke	200
 小商品	iykk	17
+渟	iyks	200
 汶川	iykt	18
 游园	iylf	18
 澶	iylg	200
@@ -19361,9 +19883,11 @@ version: "0.1"
 流传	iywf	18
 演讲会	iywf	17
 沆	iywn	200
+洨	iywr	200
 液体	iyws	18
 流体	iyws	18
 流遍全身	iywt	16
+滧	iywt	200
 淤	iywu	200
 游人	iyww	18
 深刻领会	iyww	16
@@ -19371,6 +19895,7 @@ version: "0.1"
 测试仪	iywy	17
 浪费	iyxj	18
 泫	iyxy	200
+澭	iyxy	200
 汶	iyy	200
 泳衣	iyye	18
 氵	iyyg	200
@@ -19424,9 +19949,11 @@ version: "0.1"
 蜡	jajg	200
 蟆	jajd	200
 星期日	jajj	17
+蝘	jajv	200
 蜮	jakg	200
 暴跌	jakh	18
 虹口	jakk	18
+暵	jakw	200
 星期四	jalh	17
 蠛	jaly	200
 蟥	jamw	200
@@ -19447,6 +19974,7 @@ version: "0.1"
 暴利	jatj	18
 蛲	jatq	200
 暴怒	javc	18
+蟏	javj	200
 蠖	jawc	200
 蛊惑人心	jawn	16
 日暮途穷	jawp	16
@@ -19469,6 +19997,7 @@ version: "0.1"
 师出无名	jbfq	16
 最远	jbfq	18
 电子元件	jbfw	16
+虸	jbg	200
 电子表	jbge	17
 电子琴	jbgg	17
 电子政府	jbgo	16
@@ -19522,6 +20051,7 @@ version: "0.1"
 紧	jc	3000
 紧	jcx	1
 紧	jcxi	1
+昪	jcaj	200
 坚硬	jcdg	18
 肾	jce	200
 肾	jcef	200
@@ -19542,6 +20072,7 @@ version: "0.1"
 坚固	jcld	18
 贤	jcm	200
 贤	jcmu	200
+蚆	jcn	200
 坚守	jcpf	18
 坚定	jcpg	18
 紧密	jcpn	18
@@ -19566,6 +20097,7 @@ version: "0.1"
 坚决	jcun	18
 竖立	jcuu	18
 紧俏	jcwi	18
+晙	jcwt	200
 坚信	jcwy	18
 紧邻	jcwy	18
 坚强	jcxk	18
@@ -19623,6 +20155,7 @@ version: "0.1"
 蝽	jdwj	200
 螓	jdwt	200
 昃	jdwu	200
+昽	jdxy	200
 明确方向	jdyt	16
 明	je	3000
 明	jeg	1
@@ -19638,6 +20171,7 @@ version: "0.1"
 量力而为	jedy	16
 明月	jeee	18
 暖	jegc	200
+㬊	jegc	200
 明天	jegd	18
 蛆	jegg	200
 明珠	jegr	18
@@ -19669,6 +20203,7 @@ version: "0.1"
 明灯	jeos	18
 暧	jep	200
 暧	jepc	200
+曌	jepa	200
 盟军	jepl	18
 明镜	jequ	18
 明年	jerh	18
@@ -19711,6 +20246,7 @@ version: "0.1"
 时限	jfbv	18
 野	jfc	200
 野	jfch	200
+蜐	jfce	200
 墅	jfcf	200
 昙	jfcu	200
 里	jfd	200
@@ -19740,6 +20276,7 @@ version: "0.1"
 时速	jfgk	18
 时事	jfgk	18
 旰	jfh	200
+虷	jfh	200
 早上	jfhg	18
 早点	jfhk	18
 野战	jfhk	18
@@ -19767,6 +20304,7 @@ version: "0.1"
 蟛	jfke	200
 野味	jfkf	18
 显示器	jfkk	17
+暿	jfkk	200
 旱田	jfll	18
 蝻	jfmf	200
 旱情	jfng	18
@@ -19829,6 +20367,7 @@ version: "0.1"
 师范	jgai	18
 量子	jgbb	18
 蛭	jgcf	200
+晊	jgcf	200
 昊	jgd	200
 昊	jgdu	200
 是否	jgdh	18
@@ -19840,6 +20379,7 @@ version: "0.1"
 晡	jgey	200
 旦	jgf	200
 晴天霹雳	jgff	16
+旴	jgfh	200
 时来运转	jgfl	16
 量刑过重	jgft	16
 旺	jgg	200
@@ -19859,16 +20399,22 @@ version: "0.1"
 匙	jghx	200
 虾	jghy	200
 早来晚走	jgjf	16
+晅	jgjg	200
 蟪	jgjn	200
 晤	jgk	200
 晤	jgkg	200
+䗖	jgkh	200
+蝲	jgkj	200
 蝠	jgkl	200
 遇到困难	jglc	16
 师团	jglf	18
+暕	jgli	200
 最惠国待遇	jglj	15
 师	jgm	200
 师	jgmh	200
 螬	jgmj	200
+昺	jgmw	200
+蛃	jgmw	200
 题库	jgol	18
 题字	jgpb	18
 题写	jgpg	18
@@ -19884,6 +20430,7 @@ version: "0.1"
 量刑适当	jgti	16
 最严重的	jgtr	16
 蛱	jgud	200
+蚲	jguf	200
 暗下决心	jgun	16
 师资	jguq	18
 是次	jguq	18
@@ -19920,6 +20467,7 @@ version: "0.1"
 畅游	jhiy	18
 申明	jhje	18
 早睡早起	jhjf	16
+晫	jhjf	200
 晚些时候	jhjw	16
 早些时候	jhjw	16
 监督员	jhkm	17
@@ -20095,10 +20643,12 @@ version: "0.1"
 蝇	jkj	1
 蝇	jkjn	1
 鉴别能力	jkce	16
+蜎	jkeg	200
 影响力	jken	17
 蜈	jkg	200
 蜈	jkgd	200
 曼哈顿	jkgb	17
+冔	jkgf	200
 暗中活动	jkif	16
 紧跟时代	jkjw	16
 蜗	jkm	200
@@ -20124,6 +20674,7 @@ version: "0.1"
 临界温度	jlio	16
 蛔	jlk	200
 蛔	jlkg	200
+蠋	jlqj	200
 星罗棋布	jlsd	16
 归国创业	jlwo	16
 曼谷	jlww	18
@@ -20137,6 +20688,7 @@ version: "0.1"
 遇	jm	3000
 遇	jmhp	1
 蛐	jmag	200
+晪	jmaw	200
 映出	jmbm	18
 遇险	jmbw	18
 遇难	jmcw	18
@@ -20155,7 +20707,9 @@ version: "0.1"
 愚	jmhn	200
 遇上	jmhg	18
 帅	jmhh	200
+颙	jmhm	200
 禺	jmhy	200
+旵	jmj	200
 愚昧	jmjf	18
 映照	jmjv	18
 遇见	jmmq	18
@@ -20188,6 +20742,7 @@ version: "0.1"
 电场	jnfn	18
 电教	jnft	18
 电表	jnge	18
+暅	jngg	200
 愚民政策	jngt	16
 暇	jnh	200
 暇	jnhc	200
@@ -20217,6 +20772,7 @@ version: "0.1"
 电镀	jnqo	18
 电报	jnrb	18
 电气	jnrn	18
+旸	jnrt	200
 电热	jnrv	18
 电极	jnsb	18
 电梯	jnsu	18
@@ -20257,6 +20813,7 @@ version: "0.1"
 易燃易爆	jojo	16
 时断时续	jojx	16
 电业局	jonn	17
+晱	jooy	200
 显然	joqd	18
 里应外合	joqw	16
 明火执仗	jorw	16
@@ -20378,6 +20935,7 @@ version: "0.1"
 明争暗斗	jqju	16
 暴饮暴食	jqjw	16
 蟓	jqke	200
+昫	jqkg	200
 昂贵	jqkh	18
 畅销品	jqkk	17
 煦	jqko	200
@@ -20401,6 +20959,7 @@ version: "0.1"
 遏制	jqrm	18
 昂扬	jqrn	18
 最多的	jqrq	17
+昒	jqrt	200
 紧急措施	jqry	16
 冒名顶替	jqsf	16
 昴	jqtb	200
@@ -20414,6 +20973,7 @@ version: "0.1"
 歇	jqw	200
 歇	jqww	200
 晚会	jqwf	18
+鹖	jqwg	200
 曷	jqwn	200
 野外作业	jqwo	16
 遏	jqwp	200
@@ -20424,11 +20984,13 @@ version: "0.1"
 蝗	jrg	1
 蝗	jrgg	1
 最后通牒	jrct	16
+昄	jrcy	200
 昂扬奋进	jrdf	16
 紧迫感	jrdg	17
 蜂拥而至	jrdg	16
 蜂拥而来	jrdg	16
 蜂拥而上	jrdh	16
+晞	jrdh	200
 坚持不渝	jrdi	16
 坚持原则	jrdm	16
 坚持不懈	jrdn	16
@@ -20458,6 +21020,7 @@ version: "0.1"
 监护人	jrww	17
 电气化	jrwx	17
 畅所欲言	jrwy	16
+昳	jrwy	200
 坚持统一	jrxg	16
 最后强调	jrxy	16
 果	js	3000
@@ -20473,6 +21036,7 @@ version: "0.1"
 归根到底	jsgo	16
 果汁	jsif	18
 果酒	jsis	18
+蟫	jsjf	200
 明枪暗箭	jsjt	16
 蚵	jskg	200
 果品	jskk	18
@@ -20502,6 +21066,7 @@ version: "0.1"
 昨	jthf	1
 星期	jtad	18
 临摹	jtaj	18
+昇	jtaj	200
 星际	jtbf	18
 暗箭难防	jtcb	16
 暗自欢喜	jtcf	16
@@ -20521,6 +21086,7 @@ version: "0.1"
 畅行无阻	jtfb	16
 星云	jtfc	18
 临走	jtfh	18
+旿	jtfh	200
 最先进	jtfj	17
 野生动物园	jtfl	15
 蚝	jtfn	200
@@ -20608,6 +21174,7 @@ version: "0.1"
 临行	jttg	18
 监利	jttj	18
 监管	jttp	18
+䗴	jttp	200
 监委	jttv	18
 星系	jttx	18
 蝌	jtuf	200
@@ -20663,6 +21230,8 @@ version: "0.1"
 日益昌盛	jujd	16
 蟑	jujf	200
 日益明显地	jujf	15
+暲	jujf	200
+曈	jujf	200
 日产量	jujg	17
 明辨是非	jujh	16
 日益明显	jujj	16
@@ -20701,6 +21270,7 @@ version: "0.1"
 竖立着	juug	17
 昂首阔步	juuh	16
 坚决斗争	juuq	16
+螠	juwl	200
 照单全收	juwn	16
 日益强大	juxd	16
 坚决纠正	juxg	16
@@ -20773,6 +21343,7 @@ version: "0.1"
 时代感	jwdg	17
 最伟大的	jwdr	16
 坚信不移	jwdt	16
+昣	jwet	200
 暴风雨	jwfg	17
 电化教学	jwfi	16
 暴风雪	jwfv	17
@@ -20782,6 +21353,7 @@ version: "0.1"
 蝓	jwgj	200
 最合理	jwgj	17
 蜍	jwgs	200
+䗛	jwhe	200
 最低点	jwhk	17
 最低水平	jwig	16
 时代潮流	jwii	16
@@ -20806,6 +21378,7 @@ version: "0.1"
 晗	jwy	200
 晗	jwyk	200
 蛉	jwyc	200
+昤	jwyc	200
 紧俏商品	jwyk	16
 电风扇	jwyn	17
 暹	jwyp	200
@@ -20842,7 +21415,9 @@ version: "0.1"
 紧张状况	jxuu	16
 坚强领导	jxwn	16
 昆仑	jxwx	18
+鹍	jxxg	200
 蚍	jxxn	200
+㬎	jxxo	200
 归结为	jxyt	17
 景	jy	3000
 景	jyki	1
@@ -20853,6 +21428,7 @@ version: "0.1"
 是为了使	jybw	16
 最高限价	jybw	16
 景观	jycm	18
+㬚	jyct	200
 影碟	jyda	18
 景泰	jydw	18
 蛟龙	jydx	18
@@ -20891,6 +21467,8 @@ version: "0.1"
 电话局	jynn	17
 申请书	jynn	17
 时效性	jynt	17
+昈	jynt	200
+晐	jynw	200
 影迷	jyop	18
 最为突出	jypb	16
 影视	jypy	18
@@ -20907,10 +21485,14 @@ version: "0.1"
 电话接线生	jyrt	15
 最高标准	jysu	16
 电话机	jysw	17
+昉	jyt	200
+蚄	jyt	200
 蝣	jytb	200
 影片	jyth	18
+暶	jyth	200
 景物	jytq	18
 电话垂询	jyty	16
+旻	jyu	200
 景况	jyuk	18
 最高奖	jyuq	17
 野蛮装卸	jyur	16
@@ -20918,6 +21500,7 @@ version: "0.1"
 日夜兼程	jyut	16
 螃	jyuy	200
 螂	jyvb	200
+㫰	jyve	200
 蛟	jyw	200
 蛟	jywr	200
 最高人民法院	jywb	14
@@ -20935,6 +21518,7 @@ version: "0.1"
 最为强烈	jyxg	16
 最高纪录	jyxv	16
 最高纲领	jyxw	16
+昡	jyxy	200
 蚊	jyy	200
 电话交换机	jyys	15
 中	k	4000
@@ -20976,6 +21560,7 @@ version: "0.1"
 喵	kalg	200
 叫苦连天	kalg	16
 咂	kamh	200
+唝	kamy	200
 呓	kan	200
 呓	kann	200
 喋	kans	200
@@ -20997,6 +21582,7 @@ version: "0.1"
 中共北京市委书记	kauy	12
 哄	kaw	200
 哄	kawy	200
+嚄	kawc	200
 嗬	kawk	200
 嗒	kawk	200
 跨世纪	kaxn	17
@@ -21011,6 +21597,7 @@ version: "0.1"
 嗫	kbc	200
 嗫	kbcc	200
 吸取教训	kbfy	16
+咡	kbg	200
 只限于	kbgf	17
 吸毒	kbgx	18
 叩	kbh	200
@@ -21052,6 +21639,7 @@ version: "0.1"
 患难与共	kcga	16
 串通一气	kcgr	16
 只能是	kcjg	17
+咍	kckg	200
 患难之交	kcpy	16
 吮	kcq	200
 吮	kcqn	200
@@ -21090,6 +21678,7 @@ version: "0.1"
 喱	kdj	200
 喱	kdjf	200
 顺畅	kdjh	18
+唵	kdjn	200
 顺口	kdkk	18
 喊叫	kdkn	18
 吴邦国	kdlg	17
@@ -21227,6 +21816,7 @@ version: "0.1"
 哧	kfoy	200
 嗦	kfp	200
 嗦	kfpi	200
+哱	kfpb	200
 嚏	kfph	200
 噎	kfpu	200
 鄙视	kfpy	18
@@ -21242,6 +21832,7 @@ version: "0.1"
 嘟	kftb	200
 哮	kftb	200
 叶片	kfth	18
+啫	kftj	200
 别无生路	kftk	16
 喷射	kftm	18
 别无选择	kftr	16
@@ -21257,6 +21848,7 @@ version: "0.1"
 号	kg	3000
 号	kgn	1
 号	kgnb	1
+哢	kgah	200
 吨	kgb	200
 吨	kgbn	200
 号子	kgbb	18
@@ -21265,6 +21857,7 @@ version: "0.1"
 忠于职守	kgbp	16
 喀麦隆	kgbt	17
 足球队	kgbw	17
+咥	kgcf	200
 唯一能够	kgcq	16
 吴	kgd	200
 吴	kgdu	200
@@ -21286,6 +21879,7 @@ version: "0.1"
 中下游	kgiy	17
 哽	kgj	200
 哽	kgjr	200
+咺	kgjg	200
 嗽	kgk	200
 嗽	kgkw	200
 囔	kgke	200
@@ -21303,6 +21897,7 @@ version: "0.1"
 听天由命	kgmw	16
 啧	kgmy	200
 饕	kgne	200
+鸮	kgng	200
 哑	kgo	200
 哑	kgog	200
 逞	kgp	200
@@ -21387,8 +21982,11 @@ version: "0.1"
 跌破	khdh	18
 中耕	khdi	18
 忠贞不渝	khdi	16
+蹽	khdi	200
 忠厚	khdj	18
+踦	khdk	200
 路面	khdm	18
+跶	khdp	200
 中原	khdr	18
 遗愿	khdr	18
 蹶	khdw	200
@@ -21406,8 +22004,10 @@ version: "0.1"
 践	khfy	200
 路霸	khfa	18
 跳动	khfc	18
+跂	khfc	200
 跬	khff	200
 足坛	khff	18
+跱	khff	200
 中雨	khfg	18
 跨越	khfh	18
 遗址	khfh	18
@@ -21457,11 +22057,14 @@ version: "0.1"
 蹲点	khhk	18
 忠贞	khhm	18
 中餐	khhq	18
+跐	khhx	200
 踏	khi	200
 踏	khij	200
 中江	khia	18
 贵溪	khie	18
+蹐	khie	200
 中法	khif	18
+蹚	khif	200
 跋涉	khih	18
 中波	khih	18
 跳水	khii	18
@@ -21477,6 +22080,7 @@ version: "0.1"
 中坚	khjc	18
 中暑	khjf	18
 嘴里	khjf	18
+踶	khjh	200
 中日	khjj	18
 蹋	khjn	200
 踝	khjs	200
@@ -21538,6 +22142,7 @@ version: "0.1"
 踪	khp	200
 踪	khpi	200
 蹿	khph	200
+蹜	khpj	200
 贵宾	khpr	18
 忠实	khpu	18
 踏实	khpu	18
@@ -21569,6 +22174,7 @@ version: "0.1"
 中西	khsg	18
 跳槽	khsg	18
 路西	khsg	18
+蹅	khsg	200
 中档	khsi	18
 跳楼	khso	18
 跳板	khsr	18
@@ -21602,6 +22208,7 @@ version: "0.1"
 遗物	khtq	18
 别具特色	khtq	16
 呈上升趋势	khtr	15
+踒	khtv	200
 踽	khty	200
 跨入	khty	18
 跳入	khty	18
@@ -21672,6 +22279,7 @@ version: "0.1"
 躞	khyc	200
 遗弃	khyc	18
 忠诚	khyd	18
+蹢	khyd	200
 踉	khye	200
 蹄	khyh	200
 跻	khyj	200
@@ -21685,6 +22293,7 @@ version: "0.1"
 距离	khyr	18
 贵州	khyt	18
 贵族	khyt	18
+蹾	khyt	200
 路旁	khyu	18
 忠良	khyv	18
 蹴	khyy	200
@@ -21718,6 +22327,7 @@ version: "0.1"
 唢呐	kikm	18
 唢	kim	200
 唢	kimy	200
+嘡	kipf	200
 哨兵	kirg	18
 哨所	kirn	18
 顺水推舟	kirt	16
@@ -21759,6 +22369,7 @@ version: "0.1"
 虽说	kjyu	18
 吕	kk	3000
 吕	kkf	1
+嚚	kkak	200
 口子	kkbb	18
 串联	kkbu	18
 骂	kkc	200
@@ -21832,6 +22443,7 @@ version: "0.1"
 品性	kknt	18
 品类	kkod	18
 口粮	kkoy	18
+斝	kkpf	200
 器官	kkph	18
 踏踏实实	kkpp	16
 口实	kkpu	18
@@ -21949,6 +22561,7 @@ version: "0.1"
 中国农业银行	klpt	14
 中国包装总公司	klqn	13
 中国银行	klqt	16
+啰	klqy	200
 中国的	klrq	17
 中国核工业总公司	klsn	12
 中国入世	klta	16
@@ -22000,6 +22613,7 @@ version: "0.1"
 中央对外联络部	kmcu	13
 喘	kmd	200
 喘	kmdj	200
+咉	kmdy	200
 勋	kme	200
 勋	kmet	200
 中央办公厅	kmed	15
@@ -22011,6 +22625,7 @@ version: "0.1"
 中央政治局委员	kmgk	13
 中央政治局常务委员	kmgk	11
 吊带	kmgk	18
+哃	kmgk	200
 中央政治局	kmgn	15
 中央政府	kmgo	16
 吊	kmh	200
@@ -22103,6 +22718,7 @@ version: "0.1"
 唰	knmj	200
 中心内容	knmp	16
 哪怕	knnr	18
+噀	knnw	200
 叫座	know	18
 哪儿	knqt	18
 吸收外资	knqu	16
@@ -22111,6 +22727,7 @@ version: "0.1"
 嘱	knt	200
 嘱	knty	200
 跃居第一	kntg	16
+咇	kntt	200
 跃居首位	knuw	16
 叫好	knvb	18
 叫做	knwd	18
@@ -22143,6 +22760,7 @@ version: "0.1"
 喧	kpgg	1
 噻	kpa	200
 噻	kpaf	200
+嗐	kpdk	200
 喧宾夺主	kpdy	16
 哝	kpe	200
 哝	kpey	200
@@ -22241,6 +22859,7 @@ version: "0.1"
 哌	krey	200
 品质超群	krfv	16
 听到	krgc	18
+喤	krgg	200
 史	kri	200
 史学	krip	18
 听觉	krip	18
@@ -22326,6 +22945,7 @@ version: "0.1"
 跻身于	ktgf	17
 踏入政坛	ktgf	16
 只身来到	ktgg	16
+吽	ktgh	200
 呼救	ktgi	18
 遗臭万年	ktgr	16
 吹毛求疵	ktgu	16
@@ -22342,6 +22962,7 @@ version: "0.1"
 唾液	ktiy	18
 中篇小说	ktiy	16
 吃紧	ktjc	18
+嘚	ktjf	200
 唯利是图	ktjl	16
 咯	ktk	200
 咯	ktkg	200
@@ -22418,14 +23039,18 @@ version: "0.1"
 中美洲	kuiy	17
 噫	kuj	200
 噫	kujn	200
+噇	kujf	200
 喑	kujg	200
+啴	kulh	200
 噌	kulj	200
 中立国家	kulp	16
 中间层	kunf	17
+㘎	kunt	200
 兄弟民族	kuny	16
 口头禅	kupy	17
 中关村科技园区	kusa	13
 中关村	kusf	17
+噂	kusf	200
 中资机构	kuss	16
 兄弟般	kute	17
 遗产税	kutu	17
@@ -22435,6 +23060,7 @@ version: "0.1"
 兄弟姐妹	kuvv	16
 嗌	kuwl	200
 中间人	kuww	17
+嗞	kuxx	200
 品头论足	kuyk	16
 啸	kv	3000
 啸	kvi	1
@@ -22506,6 +23132,7 @@ version: "0.1"
 嗲	kwr	200
 嗲	kwrq	200
 听人摆布	kwrd	16
+㕮	kwry	200
 咻	kws	200
 咻	kwsy	200
 中低档	kwsi	17
@@ -22576,6 +23203,7 @@ version: "0.1"
 吡	kxxn	200
 喈	kxxr	200
 吆	kxy	200
+呣	kxy	200
 咬	ky	3000
 咬	kywr	1
 咬牙	kyah	18
@@ -22788,6 +23416,7 @@ version: "0.1"
 四通八达	lcwd	16
 轻便	lcwg	18
 轻伤	lcwt	18
+畯	lcwt	200
 轻信	lcwy	18
 轻纺	lcxy	18
 困难户	lcyn	17
@@ -22837,6 +23466,7 @@ version: "0.1"
 恩情	ldng	18
 国泰民安	ldnp	16
 较大改善	ldnu	16
+罽	ldoj	200
 罪有应得	ldot	16
 固守	ldpf	18
 固定	ldpg	18
@@ -22868,6 +23498,7 @@ version: "0.1"
 四面八方	ldwy	16
 国有经济	ldxi	16
 略有结余	ldxw	16
+轪	ldy	200
 因为	ldyt	18
 恩施	ldyt	18
 畎	ldyy	200
@@ -22935,6 +23566,7 @@ version: "0.1"
 黔南	lffm	18
 转卖	lffn	18
 围场	lffn	18
+畤	lffy	200
 转型	lfga	18
 置于	lfgf	18
 四十五	lfgg	17
@@ -23124,6 +23756,8 @@ version: "0.1"
 辐	lgk	200
 辐	lgkl	200
 圄	lgkd	200
+鹮	lgkg	200
+翾	lgkn	200
 车辆	lglg	18
 国与国	lglg	17
 车轴	lglm	18
@@ -23265,6 +23899,7 @@ version: "0.1"
 辊	ljxx	1
 连日来	ljgo	17
 圆明园	ljlf	17
+辒	ljlg	200
 回归祖国	ljpl	16
 因果关系	ljut	16
 回	lk	3000
@@ -23361,6 +23996,7 @@ version: "0.1"
 田园	lllf	18
 团团转	lllf	17
 连轴转	lllf	17
+罍	lllm	200
 团团围住	lllw	16
 逻辑思维	lllx	16
 逻辑性	llnt	17
@@ -23374,10 +24010,12 @@ version: "0.1"
 田园风光	llwi	16
 车辆保养	llwu	16
 田甲方框四车力	llye	13
+圐	llye	200
 转轨变型	llyg	16
 轴	lm	3000
 轴	lmg	1
 轴承	lmbd	18
+圌	lmdj	200
 男同志	lmfn	17
 略见一斑	lmgg	16
 国内形势	lmgr	16
@@ -23407,6 +24045,7 @@ version: "0.1"
 思考	lnft	18
 国情教育	lnfy	16
 国民教育	lnfy	16
+翈	lng	200
 国民政府	lngo	16
 辅导班	lngy	17
 思虑	lnha	18
@@ -23433,6 +24072,7 @@ version: "0.1"
 国民总产值	lnuw	15
 国情咨文	lnuy	16
 回忆录	lnvi	17
+疁	lnwe	200
 罹	lnwy	200
 思念	lnwy	18
 国民经济计划	lnxa	14
@@ -23650,6 +24290,7 @@ version: "0.1"
 鸭	lqy	200
 鸭	lqyg	200
 国外市场	lqyf	16
+罶	lqyl	200
 连锁商店	lqyo	16
 转危为安	lqyp	16
 斩	lr	3000
@@ -23658,6 +24299,7 @@ version: "0.1"
 团的工作	lraw	16
 畈	lrc	200
 畈	lrcy	200
+畖	lrcy	200
 暂不	lrdh	18
 连年不断	lrdo	16
 暂且	lreg	18
@@ -23761,6 +24403,7 @@ version: "0.1"
 四处奔波	ltdi	16
 暂行办法	ltei	16
 略加	ltek	18
+辀	ltey	200
 田径运动	ltff	16
 暂行规定	ltfp	16
 图形	ltga	18
@@ -23772,6 +24415,7 @@ version: "0.1"
 输入速度	ltgo	16
 四千万	ltgq	17
 置身事外	ltgq	16
+囷	lti	200
 四处活动	ltif	16
 软科学	ltip	17
 国务活动家	ltip	15
@@ -23869,6 +24513,7 @@ version: "0.1"
 轮台	lwck	18
 软件预装	lwcu	16
 四体不勤	lwda	16
+圙	lwdd	200
 界面	lwdm	18
 因人而异	lwdn	16
 四化大业	lwdo	16
@@ -24000,6 +24645,7 @@ version: "0.1"
 较量	lyjg	18
 较晚	lyjq	18
 较易	lyjq	18
+辌	lyki	200
 较轻	lylc	18
 较快	lynn	18
 国计民生	lynt	16
@@ -24040,6 +24686,7 @@ version: "0.1"
 嵌套	madd	18
 内蒙古	madg	17
 见世面	madm	17
+嵁	madn	200
 同工不同酬	mads	15
 贼	madt	200
 典故	madt	18
@@ -24052,17 +24699,20 @@ version: "0.1"
 曲周	mamf	18
 崂山	mamm	18
 同工同酬	mams	16
+岠	mang	200
 同工异曲	manm	16
 周期性	mant	17
 嵘	map	200
 嵘	maps	200
 崂	mape	200
+㠓	mape	200
 典礼	mapy	18
 曲解	maqe	18
 岖	mar	200
 岖	mary	200
 曲折	marr	18
 典籍	matd	18
+峣	matq	200
 由东向西	mats	16
 迪斯科	matu	17
 嵌入	maty	18
@@ -24077,6 +24727,7 @@ version: "0.1"
 邮码	mbdc	18
 邮政	mbgh	18
 同出一辙	mbgl	16
+崡	mbib	200
 骨子里	mbjf	17
 邮电	mbjn	18
 邮路	mbkh	18
@@ -24122,6 +24773,7 @@ version: "0.1"
 岵	mdg	200
 央求	mdgi	18
 崴	mdgy	200
+嵅	mdgy	200
 酆	mdhb	200
 岸上	mdhg	18
 岂有此理	mdhg	16
@@ -24131,6 +24783,7 @@ version: "0.1"
 盎	mdl	200
 盎	mdlf	200
 崎岖	mdma	18
+耑	mdmj	200
 颛	mdmm	200
 遄	mdmp	200
 贿赂	mdmt	18
@@ -24168,12 +24821,15 @@ version: "0.1"
 胄	mef	200
 骨干	mefg	18
 崩塌	mefj	18
+岨	megg	200
 崩溃	meik	18
 髁	mejs	200
+髃	mejy	200
 髑	melj	200
 骨髓	meme	18
 骨骼	meme	18
 骨肉	memw	18
+髎	mene	200
 髅	meo	200
 髅	meov	200
 髋	mep	200
@@ -24208,6 +24864,7 @@ version: "0.1"
 周边	mfep	18
 峙	mff	200
 峙	mffy	200
+崶	mfff	200
 赌博	mffg	18
 周刊	mffj	18
 赌场	mffn	18
@@ -24233,9 +24890,11 @@ version: "0.1"
 巅峰	mfmt	18
 赎	mfn	200
 赎	mfnd	200
+䎃	mfng	200
 财富	mfpg	18
 周密	mfpn	18
 财神	mfpy	18
+崁	mfqw	200
 财贸	mfqy	18
 周报	mfrb	18
 周年	mfrh	18
@@ -24260,6 +24919,7 @@ version: "0.1"
 骨干企业	mfwo	16
 雕像	mfwq	18
 山雨欲来风满楼	mfws	13
+崚	mfwt	200
 同志们	mfwu	17
 贱	mfx	200
 贱	mfxy	200
@@ -24310,8 +24970,10 @@ version: "0.1"
 赇	mgiy	200
 同盟	mgje	18
 同时	mgjf	18
+峘	mgjg	200
 财政监督	mgjh	16
 同日	mgjj	18
+峿	mgkg	200
 财政困难	mglc	16
 屿	mgn	200
 屿	mgng	200
@@ -24332,7 +24994,9 @@ version: "0.1"
 同安	mgpv	18
 同窗	mgpw	18
 财政金融	mgqg	16
+峛	mgqj	200
 同名	mgqk	18
+屼	mgqn	200
 财政负担	mgqr	16
 财政包干体制	mgqr	14
 财政危机	mgqs	16
@@ -24377,6 +25041,8 @@ version: "0.1"
 典型调查	mgys	16
 由	mh	3000
 由	mhng	1
+巇	mhaa	200
+幪	mhae	200
 帷幕	mhaj	18
 网上营销	mhaq	16
 贴切	mhav	18
@@ -24442,6 +25108,7 @@ version: "0.1"
 帙	mhrw	200
 由此可以看出	mhsb	14
 帐本	mhsg	18
+幖	mhsi	200
 由此可见	mhsm	16
 帐	mht	200
 帐	mhty	200
@@ -24454,8 +25121,10 @@ version: "0.1"
 帐篷	mhtt	18
 幢	mhu	200
 幢	mhuf	200
+帡	mhua	200
 幛	mhuf	200
 帐单	mhul	18
+帨	mhuq	200
 帆	mhw	200
 帆	mhwy	200
 同龄人	mhww	17
@@ -24488,8 +25157,10 @@ version: "0.1"
 同日而语	mjdy	16
 由易到难	mjgc	16
 同归于尽	mjgn	16
+赗	mjhg	200
 雕虫小技	mjir	16
 山盟海誓	mjir	16
+嵎	mjmy	200
 邮电局	mjnn	17
 邮电业	mjog	17
 同盟军	mjpl	17
@@ -24506,6 +25177,7 @@ version: "0.1"
 幅员辽阔	mkbu	16
 山呼海啸	mkik	16
 同呼吸	mkkb	17
+崿	mkkn	200
 迥	mkpd	200
 贶	mkqn	200
 贼喊捉贼	mkrm	16
@@ -24542,6 +25214,7 @@ version: "0.1"
 山城	mmfd	18
 刚刚过去	mmff	16
 山坡	mmfh	18
+赒	mmfk	200
 山南	mmfm	18
 见财起心	mmfn	16
 山坳	mmfx	18
@@ -24552,6 +25225,7 @@ version: "0.1"
 删	mmgj	200
 峒	mmgk	200
 刚刚开始	mmgv	16
+屾	mmh	200
 山上	mmhg	18
 山洪	mmia	18
 山水	mmii	18
@@ -24568,6 +25242,7 @@ version: "0.1"
 骨肉同胞	mmme	16
 崇山峻岭	mmmm	16
 山峰	mmmt	18
+赑	mmmu	200
 山岭	mmmw	18
 山由骨头贝框几	mmmw	13
 删改	mmnt	18
@@ -24611,10 +25286,12 @@ version: "0.1"
 崛	mnbm	200
 岂能	mnce	18
 贼心不死	mndg	16
+崌	mndg	200
 见怪不怪	mndn	16
 购买力	mnen	17
 同心协力	mnfe	16
 崛起	mnfh	18
+㟃	mngk	200
 赎买政策	mngt	16
 嵋	mnh	200
 嵋	mnhg	200
@@ -24632,6 +25309,7 @@ version: "0.1"
 同情心	mnny	17
 岂料	mnou	18
 内忧外患	mnqk	16
+嶍	mnrg	200
 凯歌	mnsk	18
 刚愎自用	mnte	16
 凯	mnw	200
@@ -24669,6 +25347,7 @@ version: "0.1"
 崇尚	mpim	18
 山穷水尽	mpin	16
 崇明	mpje	18
+辿	mpk	200
 迪庆	mpod	18
 周密安排	mppr	16
 同室操戈	mpra	16
@@ -24687,16 +25366,20 @@ version: "0.1"
 崇文	mpyy	18
 见	mq	3000
 见	mqb	1
+觃	mqbd	200
 购	mqc	200
 购	mqcy	200
 赡	mqd	200
 赡	mqdy	200
+峗	mqdb	200
 岿然不动	mqdf	16
 内外有别	mqdk	16
 见面	mqdm	18
 迥然不同	mqdm	16
 见多不怪	mqdn	16
+嶦	mqdy	200
 岁月	mqee	18
+崟	mqf	200
 见地	mqfb	18
 见到	mqgc	18
 购销两旺	mqgj	16
@@ -24705,14 +25388,17 @@ version: "0.1"
 峋	mqjg	200
 刿	mqjh	200
 岣	mqkg	200
+巉	mqky	200
 购置	mqlf	18
 峥嵘	mqma	18
 巍然屹立	mqmu	16
+翙	mqng	200
 购买	mqnu	18
 见习	mqnu	18
 岁数	mqov	18
 见解	mqqe	18
 购销	mqqi	18
+嵚	mqqw	200
 内外勾结	mqqx	16
 见报	mqrb	18
 见长	mqta	18
@@ -24782,6 +25468,7 @@ version: "0.1"
 刚强	mrxk	18
 网络	mrxt	18
 山西省	msit	17
+嵖	msjg	200
 岢	mskf	200
 内查外调	msqy	16
 同样的	msrq	17
@@ -24804,7 +25491,9 @@ version: "0.1"
 败坏	mtfd	18
 败露	mtfk	18
 败者	mtft	18
+岞	mthf	200
 账目	mthh	18
+嵲	mths	200
 同等学历	mtid	16
 同往常一样	mtis	15
 财务监督	mtjh	16
@@ -24818,6 +25507,7 @@ version: "0.1"
 财务收支	mtnf	16
 败局	mtnn	18
 同行业	mtog	17
+嶓	mtol	200
 贬	mtp	200
 贬	mtpy	200
 巍然	mtqd	18
@@ -24837,6 +25527,7 @@ version: "0.1"
 屹立	mtuu	18
 嵊	mtux	200
 败北	mtux	18
+峂	mtuy	200
 巍	mtv	200
 巍	mtvc	200
 贬值	mtwf	18
@@ -24870,6 +25561,7 @@ version: "0.1"
 赔	muk	200
 赔	mukg	200
 邮递员	mukm	17
+嶒	mulj	200
 财产转移	mult	16
 邮资已付	munw	16
 雕塑家	mupg	17
@@ -24878,6 +25570,7 @@ version: "0.1"
 崭新的	murq	17
 财产损失	murr	16
 财产权	musc	17
+嶟	musf	200
 赔本	musg	18
 同病相怜	musn	16
 由北向南	mutf	16
@@ -24912,6 +25605,7 @@ version: "0.1"
 赊	mwfi	200
 内地	mwfb	18
 岗位培训	mwfy	16
+崄	mwgg	200
 内政	mwgh	18
 嵛	mwgj	200
 岗位责任制	mwgr	15
@@ -24925,6 +25619,7 @@ version: "0.1"
 内河	mwis	18
 内海	mwit	18
 见分晓	mwja	17
+冏	mwkd	200
 内中	mwkh	18
 肉食品	mwkk	17
 内因	mwld	18
@@ -24967,8 +25662,10 @@ version: "0.1"
 内乡	mwxt	18
 岭	mwy	200
 岭	mwyc	200
+酅	mwyb	200
 内衣	mwye	18
 崔	mwyf	200
+嶲	mwym	200
 岑	mwyn	200
 内设	mwyw	18
 幽	mx	3000
@@ -25019,6 +25716,7 @@ version: "0.1"
 嵩	mykk	200
 崞	mykb	200
 崇高品质	mykr	16
+㠇	myky	200
 嵩山	mymm	18
 赅	myn	200
 赅	mynw	200
@@ -25029,7 +25727,10 @@ version: "0.1"
 崇高的敬意	myru	15
 见诸报端	myru	16
 见诸行动	mytf	16
+崀	myve	200
 丹凤	mywc	18
+崒	mywf	200
+峧	mywr	200
 见证人	myww	17
 同义词	myyn	17
 民	n	4000
@@ -25039,6 +25740,7 @@ version: "0.1"
 展	naei	1
 民工	naaa	18
 展期	naad	18
+悈	naah	200
 民革	naak	18
 民勤	naak	18
 民营	naap	18
@@ -25087,6 +25789,7 @@ version: "0.1"
 改邪归正	najg	16
 展览	najt	18
 异味	nakf	18
+慬	nakg	200
 展品	nakk	18
 民品	nakk	18
 民革中央	nakm	16
@@ -25200,6 +25903,7 @@ version: "0.1"
 怪	nc	3000
 怪	ncf	1
 怪	ncfg	1
+惙	nccc	200
 惨	ncd	200
 惨	ncde	200
 以柔克刚	ncdm	16
@@ -25277,6 +25981,7 @@ version: "0.1"
 发达国家	ndlp	16
 怖	ndm	200
 怖	ndmh	200
+愐	ndmd	200
 以太网	ndmr	17
 忧	ndn	200
 忧	ndny	200
@@ -25309,6 +26014,7 @@ version: "0.1"
 情不自禁	ndts	16
 剧痛	nduc	18
 怀着	ndug	18
+憭	ndui	200
 心灰意懒	ndun	16
 心灰意冷	nduu	16
 惨不忍睹	ndvh	16
@@ -25326,6 +26032,7 @@ version: "0.1"
 民用工业	neao	16
 以貌取人	nebw	16
 尽力而为	nedy	16
+慆	neeg	200
 民办教师	nefj	16
 必须增强	nefx	16
 屈服于	negf	17
@@ -25371,6 +26078,7 @@ version: "0.1"
 层	nfc	200
 层	nfci	200
 恸	nfce	200
+厾	nfci	200
 怯	nfcy	200
 忮	nfcy	200
 买卖双方	nfcy	16
@@ -25392,6 +26100,7 @@ version: "0.1"
 慰	nfi	200
 慰	nfin	200
 尉	nfif	200
+螱	nfij	200
 熨	nfio	200
 导演	nfip	18
 导游	nfiy	18
@@ -25423,6 +26132,7 @@ version: "0.1"
 屠	nftj	200
 导航	nfte	18
 慎重	nftg	18
+愭	nftj	200
 导向	nftm	18
 导管	nftp	18
 改过自新	nftu	16
@@ -25438,6 +26148,7 @@ version: "0.1"
 发动群众	nfvw	16
 展示会	nfwf	17
 导体	nfws	18
+㥄	nfwt	200
 惨无人道	nfwu	16
 发起人	nfww	17
 改进作风	nfww	16
@@ -25459,6 +26170,7 @@ version: "0.1"
 发表了	ngbn	17
 收到了	ngbn	17
 展现了	ngbn	17
+忳	ngbn	200
 敢死队	ngbw	17
 发表了讲话	ngby	15
 发表了重要讲话	ngby	13
@@ -25594,12 +26306,15 @@ version: "0.1"
 收获	nhaq	18
 收取	nhbc	18
 丑陋	nhbg	18
+郿	nhbh	200
 疏通	nhce	18
 眉	nhd	200
 戕	nhda	200
 奘	nhdd	200
 悱	nhdd	200
 爿	nhde	200
+牂	nhdg	200
+牁	nhdk	200
 收成	nhdn	18
 胥	nhe	200
 胥	nhef	200
@@ -25607,6 +26322,7 @@ version: "0.1"
 丑	nhf	200
 丑	nhfd	200
 收支	nhfc	18
+叚	nhfc	200
 收款	nhff	18
 收起	nhfh	18
 收场	nhfn	18
@@ -25623,6 +26339,7 @@ version: "0.1"
 蛋	nhj	200
 蛋	nhju	200
 悼	nhjf	200
+疍	nhjg	200
 心目中	nhkh	17
 收听	nhkr	18
 收转	nhlf	18
@@ -25784,6 +26501,7 @@ version: "0.1"
 壁画	nkgl	18
 忡	nkh	200
 忡	nkhh	200
+翀	nkhh	200
 愦	nkhm	200
 忙中添乱	nkit	16
 避暑	nkjf	18
@@ -25797,6 +26515,7 @@ version: "0.1"
 臂	nkue	200
 襞	nkue	200
 辟	nkuf	200
+䴙	nkug	200
 鐾	nkuq	200
 擘	nkur	200
 檗	nkus	200
@@ -25836,6 +26555,7 @@ version: "0.1"
 恫	nmgk	200
 刷	nmh	200
 刷	nmhj	200
+屃	nmi	200
 届满	nmia	18
 恻	nmj	200
 恻	nmjh	200
@@ -26049,6 +26769,7 @@ version: "0.1"
 慵懒	nong	18
 屡屡	nono	18
 慷慨	nonv	18
+惔	nooy	200
 屡次	nouq	18
 心烦意乱	nout	16
 慷	nov	200
@@ -26064,12 +26785,15 @@ version: "0.1"
 心神不定	npdp	16
 心神不安	npdp	16
 发祥地	npfb	17
+悰	npfi	200
 买空卖空	npfp	16
+愃	npgg	200
 发家致富	npgp	16
 心安理得	npgt	16
 悔之晚矣	npjc	16
 恽	npl	200
 恽	nplh	200
+翚	nplj	200
 居安思危	nplq	16
 司空见惯	npmn	16
 惋惜	npna	18
@@ -26086,12 +26810,14 @@ version: "0.1"
 懈	nq	3000
 懈	nqe	1
 懈	nqeg	1
+惛	nqaj	200
 懈怠	nqck	18
 愤然而起	nqdf	16
 恍然大悟	nqdn	16
 刁钻古怪	nqdn	16
 恨铁不成钢	nqdq	15
 疏忽大意	nqdu	16
+憺	nqdy	200
 必然趋势	nqfr	16
 必然规律	nqft	16
 飞针走线	nqfx	16
@@ -26114,11 +26840,14 @@ version: "0.1"
 心狠手辣	nqru	16
 以逸待劳	nqta	16
 心猿意马	nquc	16
+㤘	nqvg	200
 心急如焚	nqvs	16
 必然会	nqwf	17
 展销会	nqwf	17
 局外人	nqww	17
+忺	nqwy	200
 必然结果	nqxj	16
+鸤	nqyg	200
 怕	nr	3000
 怕	nrg	1
 惶惑	nrak	18
@@ -26168,6 +26897,7 @@ version: "0.1"
 屡禁不绝	nsdx	16
 飞机场	nsfn	17
 飞檐走壁	nsfn	16
+恓	nsg	200
 异想天开	nsgg	16
 敢想敢干	nsnf	16
 必要性	nsnt	17
@@ -26193,6 +26923,7 @@ version: "0.1"
 履行职能	ntbc	16
 尾随	ntbd	18
 履行职责	ntbg	16
+邲	ntbh	200
 发函	ntbi	18
 导航卫星	ntbj	16
 发出	ntbm	18
@@ -26244,6 +26975,7 @@ version: "0.1"
 发声	ntfn	18
 发生过	ntfp	17
 改过	ntfp	18
+慥	ntfp	200
 发霉	ntft	18
 性	ntg	200
 性	ntgg	200
@@ -26472,6 +27204,7 @@ version: "0.1"
 飞涨	nuix	18
 憧	nujf	200
 习题	nujg	18
+愔	nujg	200
 翌日	nujj	18
 慰问电	nujn	17
 飞临	nujt	18
@@ -26573,6 +27306,7 @@ version: "0.1"
 居住面积	nwdt	16
 戮	nwe	200
 戮	nwea	200
+勠	nwee	200
 鹨	nweg	200
 尽全力	nwen	17
 飞禽走兽	nwfu	16
@@ -26581,6 +27315,8 @@ version: "0.1"
 居住环境	nwgf	16
 愉	nwgj	200
 慌作一团	nwgl	16
+憕	nwgu	200
+夬	nwi	200
 避风港	nwia	17
 发人深省	nwii	16
 发人深思	nwil	16
@@ -26608,6 +27344,7 @@ version: "0.1"
 居领先地位	nwtw	15
 司令部	nwuk	17
 恰好	nwvb	18
+翂	nwvt	200
 慢悠悠	nwwh	17
 司售人员	nwwk	16
 恰似	nwwn	18
@@ -26758,10 +27495,12 @@ version: "0.1"
 那就是说	nyjy	16
 惊	nyk	200
 惊	nyki	200
+惇	nykb	200
 惊叹	nykc	18
 惊吓	nykg	18
 心中	nykh	18
 心跳	nykh	18
+翯	nykk	200
 书记员	nykm	17
 惊呼	nykt	18
 改良品种	nykt	16
@@ -26865,6 +27604,7 @@ version: "0.1"
 心疼	nyut	18
 民族关系	nyut	16
 以北	nyux	18
+悢	nyve	200
 心灵	nyvo	18
 民主建国会	nyvw	15
 民主建设	nyvy	16
@@ -26876,6 +27616,7 @@ version: "0.1"
 以便	nywg	18
 民主集中	nywk	16
 民主集中制	nywr	15
+恔	nywr	200
 民族风格	nyws	16
 惊人	nyww	18
 发言人	nyww	17
@@ -26921,6 +27662,7 @@ version: "0.1"
 遮蔽	oaau	18
 炎黄子孙	oabb	16
 煤耗	oadi	18
+煁	oadn	200
 煤矿	oado	18
 迷惑不解	oadq	16
 烧毁	oaea	18
@@ -26941,6 +27683,7 @@ version: "0.1"
 度日	oajj	18
 火药味	oakf	17
 廑	oakg	200
+爟	oaky	200
 煤田	oall	18
 席	oam	200
 席	oamh	200
@@ -26955,6 +27698,7 @@ version: "0.1"
 烘烤	oaof	18
 鹧	oaog	200
 庶	oaoi	200
+䗪	oaoj	200
 煤烟	oaol	18
 度数	oaov	18
 精英赛	oapa	17
@@ -26969,6 +27713,7 @@ version: "0.1"
 烘托	oart	18
 烧	oat	200
 烧	oatq	200
+糒	oath	200
 烧香	oatj	18
 席卷	oaud	18
 遮盖	oaug	18
@@ -26996,11 +27741,14 @@ version: "0.1"
 烃	ocag	200
 序幕	ocaj	18
 糁	ocde	200
+熥	ocep	200
 序列	ocgq	18
 序号	ockg	18
 序曲	ocma	18
 粑	ocn	200
+燏	ocnk	200
 糅	ocns	200
+焌	ocwt	200
 序言	ocyy	18
 类	od	3000
 类	odu	1
@@ -27012,9 +27760,11 @@ version: "0.1"
 糊	ode	200
 糊	odeg	200
 煳	odeg	200
+烠	odeg	200
 庆贺	odek	18
 数不胜数	odeo	16
 庆云	odfc	18
+煃	odff	200
 庆元	odfq	18
 广大干部	odfu	16
 庆幸	odfu	18
@@ -27074,6 +27824,8 @@ version: "0.1"
 应用研究	oedp	16
 火腿肠	oeen	17
 应用于	oegf	17
+廋	oehc	200
+㶲	oehh	200
 粗浅	oeif	18
 粗暴	oeja	18
 爝	oelf	200
@@ -27102,6 +27854,7 @@ version: "0.1"
 糯	ofdj	200
 应运而生	ofdt	16
 席地而坐	ofdw	16
+庤	offi	200
 灶	ofg	200
 断垣残壁	ofgn	16
 庄严	ofgo	18
@@ -27118,7 +27871,9 @@ version: "0.1"
 烤	oftn	200
 庄重	oftg	18
 庄稼	oftp	18
+庱	ofwt	200
 广域信息服务系统	ofwx	12
+㸌	ofwy	200
 烟雾弥漫	ofxi	16
 业	og	3000
 业	ogd	1
@@ -27145,6 +27900,7 @@ version: "0.1"
 粳	ogj	200
 粳	ogjr	200
 精明	ogje	18
+烜	ogjg	200
 焐	ogkg	200
 糟蹋	ogkh	18
 精品	ogkk	18
@@ -27287,24 +28043,30 @@ version: "0.1"
 焊	ojfh	200
 廛	ojff	200
 粗暴干涉	ojfi	16
+炟	ojgg	200
 爆裂	ojgq	18
 爆满	ojia	18
 烛光	ojig	18
 熳	ojlc	200
+煴	ojlg	200
 爆发	ojnt	18
 糊里糊涂	ojoi	16
 火里业头四点米	ojoo	13
 爆炸	ojot	18
 焊接	ojru	18
+粿	ojsy	200
+煋	ojtg	200
 爆竹	ojth	18
 煜	ojug	200
 火电站	ojuh	17
 度日如年	ojvr	16
 精明强干	ojxf	16
+焜	ojxx	200
 燥	ok	3000
 燥	okk	1
 燥	okks	1
 火中取栗	okbs	16
+焆	okeg	200
 燥动	okfc	18
 炽烈	okgq	18
 废品收购	oknm	16
@@ -27318,8 +28080,10 @@ version: "0.1"
 烟	oldy	1
 烟草	olaj	18
 烟花	olaw	18
+廙	olaw	200
 烟台	olck	18
 库存	oldh	18
+煟	oleg	200
 烟雾	olft	18
 煨	olge	200
 烟尘	olif	18
@@ -27339,8 +28103,10 @@ version: "0.1"
 庙	om	3000
 庙	omd	1
 煤炭工业	omao	16
+煓	omdj	200
 火山灰	omdo	17
 腐败无能	omfc	16
+烔	omgk	200
 腐败现象	omgq	16
 灿	omh	200
 籼	omh	200
@@ -27379,19 +28145,24 @@ version: "0.1"
 废液	oniy	18
 鹿	onj	200
 鹿	onjx	200
+鄜	onjb	200
 麝	onjf	200
 麈	onjg	200
 麟	onjh	200
+麖	onji	200
 断电	onjn	18
 麋	onjo	200
 精心照料	onjo	16
 鏖	onjq	200
+麑	onjq	200
 麇	onjt	200
 麂	onjw	200
 麒	onjw	200
+麀	onjx	200
 断路	onkh	18
 废品	onkk	18
 断层	onnf	18
+焗	onnk	200
 炒买炒卖	onof	16
 麒麟	onon	18
 废料	onou	18
@@ -27467,12 +28238,15 @@ version: "0.1"
 火烧	oooa	18
 火爆	oooj	18
 火烧火燎	oooo	16
+燚	oooo	200
 火焰	oooq	18
 火炮	oooq	18
+燊	ooos	200
 焱	ooou	200
 火炉	oooy	18
 火灾	oopo	18
 靡靡之音	oopu	16
+欻	ooqw	200
 火把	oorc	18
 灿烂的	oorq	17
 火热	oorv	18
@@ -27574,6 +28348,7 @@ version: "0.1"
 底	oqay	1
 粼	oqab	200
 库尔勒	oqak	17
+翷	oqan	200
 遴	oqap	200
 底子	oqbb	18
 燃	oqd	200
@@ -27647,6 +28422,7 @@ version: "0.1"
 粕	org	200
 数据更新	orgu	16
 应邀来访	orgy	16
+炘	orh	200
 粗制滥造	orit	16
 广播电台	orjc	16
 广播电视	orjp	16
@@ -27658,6 +28434,7 @@ version: "0.1"
 广播剧	ornd	17
 数据库	orol	17
 数据库系统	orox	15
+廆	orqc	200
 庳	ortf	200
 数据处理	ortg	16
 数据管理	ortg	16
@@ -27677,6 +28454,7 @@ version: "0.1"
 床边	osep	18
 灯塔	osfa	18
 麻城	osfd	18
+熛	osfi	200
 粞	osg	200
 磨灭	osgo	18
 灯具	oshw	18
@@ -27684,6 +28462,7 @@ version: "0.1"
 灯光	osig	18
 灯泡	osiq	18
 麻雀	osiw	18
+炣	oskg	200
 腐朽思想	osls	16
 麻烦	osod	18
 灯火	osoo	18
@@ -27733,6 +28512,8 @@ version: "0.1"
 炸毁	otea	18
 糙	otf	200
 糙	otfp	200
+㸆	otfd	200
+烶	otfp	200
 熄灭	otgo	18
 炸死	otgq	18
 业务素质	otgr	16
@@ -27742,6 +28523,7 @@ version: "0.1"
 炸	othf	200
 糌	othj	200
 熄	othn	200
+烻	othp	200
 糗	othy	200
 庄稼汉	otic	17
 业务水平	otig	16
@@ -27750,6 +28532,7 @@ version: "0.1"
 烙	otkg	200
 业务员	otkm	17
 庭园	otlf	18
+熜	otln	200
 燠	otmd	200
 烁	otn	200
 烁	otni	200
@@ -27795,6 +28578,7 @@ version: "0.1"
 糕	ougo	200
 精益求精	ougo	16
 席卷一空	ougp	16
+爔	ougy	200
 糕点	ouhk	18
 廉洁	ouif	18
 烂漫	ouij	18
@@ -27826,6 +28610,7 @@ version: "0.1"
 数百	ovdj	18
 庸	ove	200
 庸	oveh	200
+鄘	oveb	200
 数月	ovee	18
 唐县	oveg	18
 煺	ovep	200
@@ -27834,6 +28619,7 @@ version: "0.1"
 数万	ovgq	18
 唐	ovh	200
 唐	ovhk	200
+鄌	ovhb	200
 数目	ovhh	18
 康	ovi	200
 康	ovii	200
@@ -27859,6 +28645,7 @@ version: "0.1"
 庚	ovw	200
 庚	ovwi	200
 数值	ovwf	18
+鹒	ovwg	200
 数个	ovwh	18
 赓	ovwm	200
 数亿	ovwn	18
@@ -27878,11 +28665,14 @@ version: "0.1"
 腐	owfw	200
 烩	owfc	200
 业余教育	owfy	16
+爚	owga	200
+熻	owgn	200
 粉末	owgs	18
 煽风点火	owho	16
 粉尘	owif	18
 迷信活动	owif	16
 鹰潭	owis	18
+炌	owjh	200
 业余时间	owju	16
 座车	owlg	18
 腐败	owmt	18
@@ -27928,9 +28718,11 @@ version: "0.1"
 粘合剂	owyj	17
 粉剂	owyj	18
 座谈	owyo	18
+燋	owyo	200
 庇	ox	3000
 庇	oxx	1
 庇	oxxv	1
+庼	oxdm	200
 灯红酒绿	oxix	16
 糨	oxk	200
 糨	oxkj	200
@@ -27966,6 +28758,8 @@ version: "0.1"
 应该是	oyjg	17
 廓	oyk	200
 廓	oykb	200
+焞	oykb	200
+熇	oykk	200
 廪	oyl	200
 廪	oyli	200
 粮田	oyll	18
@@ -28002,6 +28796,7 @@ version: "0.1"
 粮	oyv	200
 粮	oyve	200
 廊	oyvb	200
+烺	oyve	200
 粹	oyw	200
 粹	oywf	200
 粮仓	oywb	18
@@ -28012,6 +28807,7 @@ version: "0.1"
 粮食	oywy	18
 炫	oyx	200
 炫	oyxy	200
+炆	oyy	200
 广袤	oyyc	18
 广州市	oyym	17
 广义	oyyr	18
@@ -28045,6 +28841,7 @@ version: "0.1"
 宦	pah	200
 宦	pahh	200
 塞上	pahg	18
+宧	pahh	200
 塞满	paia	18
 寒潮	paif	18
 宽敞	paim	18
@@ -28218,6 +29015,7 @@ version: "0.1"
 害己	pdnn	18
 害怕	pdnr	18
 突破性	pdnt	17
+宬	pdny	200
 割断	pdon	18
 完成祖国统一大业	pdpo	12
 寄宿	pdpw	18
@@ -28484,6 +29282,7 @@ version: "0.1"
 寅	pgm	200
 寅	pgmw	200
 宝典	pgma	18
+戭	pgma	200
 家财	pgmf	18
 宝贝	pgmh	18
 军事同盟	pgmj	16
@@ -28569,6 +29368,7 @@ version: "0.1"
 军事装备	pgut	16
 裙带关系	pgut	16
 家门	pguy	18
+寁	pgvh	200
 视死如归	pgvj	16
 宾至如归	pgvj	16
 家公	pgwc	18
@@ -29228,6 +30028,7 @@ version: "0.1"
 初三	pudg	18
 实在	pudh	18
 初夏	pudh	18
+襫	pudj	200
 初春	pudw	18
 衫	pue	200
 衫	puet	200
@@ -29240,11 +30041,13 @@ version: "0.1"
 实地	pufb	18
 被动	pufc	18
 被劫	pufc	18
+袪	pufc	200
 空前未有	pufd	16
 实干	pufg	18
 初二	pufg	18
 初十	pufg	18
 褂	pufh	200
+袆	pufh	200
 宰	pufj	200
 褚	pufj	200
 襦	pufj	200
@@ -29282,6 +30085,7 @@ version: "0.1"
 袒	pujg	200
 褴	pujl	200
 褐	pujn	200
+褟	pujn	200
 裼	pujr	200
 裎	pukg	200
 实践	pukh	18
@@ -29313,15 +30117,18 @@ version: "0.1"
 补习	punu	18
 袂	punw	200
 实心	puny	18
+袯	puny	200
 裤	puo	200
 裤	puol	200
 褐煤	puoa	18
 实业	puog	18
+褯	puoh	200
 审判庭	puot	17
 褛	puov	200
 被害	pupd	18
 寝室	pupg	18
 初审	pupj	18
+裈	pupl	200
 衬衫	pupu	18
 被褥	pupu	18
 襁褓	pupu	18
@@ -29331,6 +30138,7 @@ version: "0.1"
 褪色	puqc	18
 补钙	puqg	18
 实名	puqk	18
+襜	puqy	200
 裨	pur	200
 裨	purf	200
 实质	purf	18
@@ -29379,8 +30187,10 @@ version: "0.1"
 褙	puue	200
 袢	puug	200
 空间站	puuh	17
+襕	puui	200
 裥	puuj	200
 实况	puuk	18
+襚	puup	200
 被盗	puuq	18
 初次	puuq	18
 补益	puuw	18
@@ -29397,9 +30207,11 @@ version: "0.1"
 裕	puwk	200
 初创	puwb	18
 被俘	puwe	18
+袗	puwe	200
 裣	puwg	200
 实例	puwg	18
 补偿	puwi	18
+褕	puwj	200
 袷	puwk	200
 衿	puwn	200
 安装公司	puwn	16
@@ -29587,6 +30399,7 @@ version: "0.1"
 安全理事会	pwgw	15
 社会整合	pwgw	16
 空虚	pwha	18
+窅	pwhf	200
 社会上	pwhg	17
 穿上	pwhg	18
 窝点	pwhk	18
@@ -29668,6 +30481,7 @@ version: "0.1"
 窕	pwqi	200
 容错	pwqa	18
 突然	pwqd	18
+窎	pwqg	200
 补偿贸易	pwqj	16
 冤假错案	pwqp	16
 社会危机	pwqs	16
@@ -29688,6 +30502,7 @@ version: "0.1"
 安全操作	pwrw	16
 窳	pwry	200
 安全措施	pwry	16
+窊	pwry	200
 穿梭	pwsc	18
 完全可能	pwsc	16
 空想	pwsh	18
@@ -29718,6 +30533,7 @@ version: "0.1"
 安全行车	pwtl	16
 完全赞同	pwtm	16
 社会各阶层	pwtn	15
+窸	pwtn	200
 社会秩序	pwto	16
 安全系数	pwto	16
 窆	pwtp	200
@@ -29789,7 +30605,9 @@ version: "0.1"
 鹤	pwy	200
 鹤	pwyg	200
 社会变革	pwya	16
+隺	pwyd	200
 穿衣	pwye	18
+窣	pwyf	200
 社会主义市场经济	pwyi	12
 社会主义经济	pwyi	14
 社会主义民主政治	pwyi	12
@@ -29858,6 +30676,7 @@ version: "0.1"
 神通	pyce	18
 神圣	pycf	18
 审议通过	pycf	16
+祃	pycg	200
 察言观色	pycq	16
 宾主双方	pycy	16
 祷	pyd	200
@@ -29865,6 +30684,8 @@ version: "0.1"
 禊	pydd	200
 神州大地	pydf	16
 祜	pydg	200
+祏	pydg	200
+祐	pydk	200
 祝愿	pydr	18
 神奇	pyds	18
 祝寿	pydt	18
@@ -29882,9 +30703,12 @@ version: "0.1"
 神采	pyes	18
 祛	pyfc	200
 祥云	pyfc	18
+祎	pyfh	200
 禧	pyfk	200
 补充规定	pyfp	16
 礼教	pyft	18
+祾	pyft	200
+禛	pyfw	200
 福	pyg	200
 福	pygl	200
 祆	pygd	200
@@ -29905,7 +30729,9 @@ version: "0.1"
 神	pyj	200
 神	pyjh	200
 视野	pyjf	18
+禔	pyjh	200
 礼遇	pyjm	18
+祼	pyjs	200
 祝	pyk	200
 祝	pykq	200
 礼品	pykk	18
@@ -29915,6 +30741,7 @@ version: "0.1"
 社团	pylf	18
 审计署	pylf	17
 祖国	pylg	18
+禤	pyln	200
 祁连	pylp	18
 视图	pylt	18
 空话连篇	pylt	16
@@ -29929,6 +30756,7 @@ version: "0.1"
 祠	pynk	200
 祀	pynn	200
 审计局	pynn	17
+祕	pynt	200
 实施情况	pynu	16
 辶	pyny	200
 神庙	pyom	18
@@ -29942,6 +30770,7 @@ version: "0.1"
 实话实说	pypy	16
 祗	pyq	200
 祗	pyqy	200
+祇	pyqa	200
 神色	pyqc	18
 视角	pyqe	18
 祧	pyqi	200
@@ -29953,6 +30782,7 @@ version: "0.1"
 神气	pyrn	18
 福气	pyrn	18
 审计报告	pyrt	16
+禋	pysf	200
 神木	pyss	18
 实言相告	pyst	16
 祸根	pysv	18
@@ -29979,8 +30809,10 @@ version: "0.1"
 字词兼容	pyup	16
 禄	pyv	200
 禄	pyvi	200
+祲	pyvc	200
 福建	pyvg	18
 神灵	pyvo	18
+祋	pywc	200
 社会	pywf	18
 祖传	pywf	18
 社保	pywk	18
@@ -29990,12 +30822,14 @@ version: "0.1"
 神化	pywx	18
 礼仪	pywy	18
 神经	pyxc	18
+禒	pyxe	200
 视线	pyxf	18
 客户经理	pyxg	16
 审议结果	pyxj	16
 实施细则	pyxm	16
 祖母	pyxn	18
 禳	pyye	200
+禘	pyyh	200
 福州市	pyym	17
 宀	pyyn	200
 祝词	pyyn	18
@@ -30006,6 +30840,7 @@ version: "0.1"
 神话	pyyt	18
 神州	pyyt	18
 社旗	pyyt	18
+祊	pyyt	200
 社论	pyyw	18
 社交	pyyw	18
 礻	pyyy	200
@@ -30024,6 +30859,7 @@ version: "0.1"
 钳	qaf	200
 钳	qafg	200
 急切地	qafb	17
+䦃	qafj	200
 错过	qafp	18
 急切需要	qafs	16
 钱其琛	qagp	17
@@ -30040,6 +30876,7 @@ version: "0.1"
 错鄂	qakk	18
 锚	qal	200
 锚	qalg	200
+锳	qamd	200
 钜	qan	200
 钜	qang	200
 铽	qany	200
@@ -30088,6 +30925,7 @@ version: "0.1"
 铒	qbg	200
 迎来	qbgo	18
 钌	qbh	200
+卬	qbh	200
 眢	qbhf	200
 迎战	qbhk	18
 狼子野心	qbjn	16
@@ -30197,6 +31035,7 @@ version: "0.1"
 饥不择食	qdrw	16
 急不可耐	qdsd	16
 锐不可当	qdsi	16
+锜	qdsk	200
 急不可待	qdst	16
 危机	qdsw	18
 铸	qdt	200
@@ -30252,9 +31091,12 @@ version: "0.1"
 角	qehj	200
 锼	qehc	200
 斛	qehf	200
+觟	qehf	200
 觫	qehi	200
 触	qehj	200
 蟹	qehj	200
+觭	qehk	200
+觿	qehk	200
 觯	qehl	200
 邂	qehp	200
 觥	qehq	200
@@ -30274,6 +31116,7 @@ version: "0.1"
 角色	qeqc	18
 狐朋狗友	qeqd	16
 触角	qeqe	18
+鹐	qeqg	200
 多边贸易	qeqj	16
 触犯	qeqt	18
 触摸	qera	18
@@ -30348,32 +31191,43 @@ version: "0.1"
 针剂	qfyj	18
 印	qg	3000
 印	qgbh	1
+鳠	qgac	200
 鲁莽	qgad	18
 鳓	qgae	200
+钘	qgah	200
+铏	qgaj	200
 鱼苗	qgal	18
 名副其实	qgap	16
 鲽	qgas	200
 鲜花	qgaw	18
 印花	qgaw	18
+鲯	qgaw	200
 钝	qgb	200
 钝	qgbn	200
 鲰	qgbc	200
 留下了	qgbn	17
 迎来了	qgbn	17
+鲹	qgce	200
+铚	qgcf	200
+鲬	qgch	200
 鳋	qgcj	200
 鲐	qgck	200
 鱼台	qgck	18
+鲃	qgcn	200
 鱿	qgd	200
 鱿	qgdy	200
 鲔	qgde	200
 鲜艳	qgdh	18
 鲕	qgdj	200
+䲠	qgdj	200
 铺面	qgdm	18
+鳡	qgdn	200
 鳜	qgdw	200
 怨天尤人	qgdw	16
 鲅	qgdy	200
 铺	qge	200
 铺	qgey	200
+镈	qgef	200
 锖	qgeg	200
 鳐	qgem	200
 鲵	qgeq	200
@@ -30394,17 +31248,21 @@ version: "0.1"
 鲭	qgge	200
 鲆	qggf	200
 猛击一掌	qggi	16
+鲾	qggl	200
+鲀	qggn	200
 鲠	qggr	200
 铺平	qggu	18
 鲡	qggy	200
 钙	qgh	200
 钙	qghn	200
+鲏	qghc	200
 鲱	qghd	200
 钲	qghg	200
 鲇	qghk	200
 狼吞虎咽	qghk	16
 鲈	qghn	200
 铺满	qgia	18
+鲿	qgic	200
 外事活动	qgif	16
 金碧辉煌	qgio	16
 印染	qgiv	18
@@ -30416,7 +31274,9 @@ version: "0.1"
 鲥	qgjf	200
 鲣	qgjf	200
 鱼虾	qgjg	18
+鳀	qgjh	200
 鲳	qgjj	200
+鳁	qgjl	200
 鳎	qgjn	200
 金融日报	qgjr	16
 鲜果	qgjs	18
@@ -30424,6 +31284,7 @@ version: "0.1"
 鲲	qgjx	200
 鳄	qgk	200
 鳄	qgkn	200
+铻	qgkg	200
 镉	qgkh	200
 铺路	qgkh	18
 匐	qgkl	200
@@ -30431,17 +31292,24 @@ version: "0.1"
 鳃	qgl	200
 鳃	qgln	200
 鲴	qgld	200
+鳂	qgle	200
 鳏	qgli	200
 鲢	qglp	200
 铺轨	qglv	18
 金融界	qglw	17
 负责同志	qgmf	16
+鲉	qgmg	200
+鲗	qgmj	200
 鲷	qgmk	200
+鲖	qgmk	200
 鳢	qgmu	200
 鱼肉	qgmw	18
 铺展	qgna	18
+鳚	qgnf	200
 鲺	qgnj	200
 印刷	qgnm	18
+鱾	qgnn	200
+鳛	qgnr	200
 印发	qgnt	18
 印尼	qgnx	18
 钺	qgny	200
@@ -30458,6 +31326,7 @@ version: "0.1"
 独到之处	qgpt	16
 鲍	qgq	200
 鲍	qgqn	200
+䲟	qgqb	200
 怨天怨地	qgqf	16
 鳄鱼	qgqg	18
 鲸鱼	qgqg	18
@@ -30470,6 +31339,9 @@ version: "0.1"
 金融危机	qgqs	16
 兔死狗烹	qgqy	16
 鳇	qgrg	200
+鲌	qgrg	200
+鳈	qgri	200
+鲘	qgrk	200
 负责制	qgrm	17
 留下的	qgrq	17
 铺垫	qgrv	18
@@ -30479,9 +31351,11 @@ version: "0.1"
 金融机构	qgss	16
 名列榜首	qgsu	16
 镇静自若	qgta	16
+鲊	qgtf	200
 名列第一	qgtg	16
 鲧	qgti	200
 鲜血	qgtl	18
+鳤	qgtn	200
 鳅	qgto	200
 鲦	qgts	200
 鳆	qgtt	200
@@ -30493,11 +31367,13 @@ version: "0.1"
 铗	qgud	200
 鳟	qguf	200
 铺天盖地	qguf	16
+鳉	qguf	200
 鲜美	qgug	18
 铺盖	qgug	18
 印章	qguj	18
 鳝	qguk	200
 铺平道路	qguk	16
+鳒	qguo	200
 金融资本	qgus	16
 迎来送往	qgut	16
 名列首位	qguw	16
@@ -30505,12 +31381,15 @@ version: "0.1"
 鲫	qgvb	200
 鲟	qgvf	200
 鲜嫩	qgvg	18
+鲪	qgvk	200
 鲻	qgvl	200
 鱼群	qgvt	18
+鱽	qgvt	200
 锦囊妙计	qgvy	16
 鲋	qgw	200
 鲋	qgwf	200
 金融体制改革	qgwa	14
+鲙	qgwc	200
 鲸吞公款	qgwf	16
 外来人口	qgwk	16
 外来人员	qgwk	16
@@ -30526,6 +31405,7 @@ version: "0.1"
 鳊	qgya	200
 金融市场	qgyf	16
 印证	qgyg	18
+鳣	qgyg	200
 鲚	qgyj	200
 名正言顺	qgyk	16
 象形文字	qgyp	16
@@ -30533,6 +31413,7 @@ version: "0.1"
 鲂	qgyt	200
 铺设	qgyw	18
 钰	qgyy	200
+鳑	qgyy	200
 外	qh	3000
 外	qhy	1
 独具匠心	qhan	16
@@ -30663,6 +31544,7 @@ version: "0.1"
 饱学之士	qipf	16
 锁定	qipg	18
 迩	qipi	200
+镋	qipq	200
 留党察看	qipr	16
 逃窜	qipw	18
 逃逸	qiqk	18
@@ -30841,6 +31723,7 @@ version: "0.1"
 铁路分局	qkwn	16
 名作	qkwt	18
 名人	qkww	18
+雊	qkwy	200
 铁路线	qkxf	17
 免费	qkxj	18
 勉强	qkxk	18
@@ -30858,6 +31741,7 @@ version: "0.1"
 锣鼓	qlfk	18
 外国专家	qlfp	16
 钿	qlg	200
+镮	qlge	200
 犯罪事实	qlgp	16
 包罗万象	qlgq	16
 钾	qlh	200
@@ -30904,6 +31788,7 @@ version: "0.1"
 负面	qmdm	18
 铜矿	qmdo	18
 奂	qmdu	200
+镚	qmee	200
 钢坯	qmfd	18
 负起	qmfh	18
 负载	qmfl	18
@@ -30940,6 +31825,7 @@ version: "0.1"
 负债	qmwg	18
 铜像	qmwq	18
 负伤	qmwt	18
+夐	qmwt	200
 钡	qmy	200
 饭	qn	3000
 饭	qnr	1
@@ -30958,6 +31844,7 @@ version: "0.1"
 饺子	qnbb	18
 包子	qnbb	18
 饵	qnbg	200
+饳	qnbm	200
 饴	qnc	200
 饴	qnck	200
 锯	qnd	200
@@ -30980,6 +31867,7 @@ version: "0.1"
 包干	qnfg	18
 饼干	qnfg	18
 金属元素	qnfg	16
+馌	qnfl	200
 包教	qnft	18
 乌	qng	200
 乌	qngd	200
@@ -31004,6 +31892,7 @@ version: "0.1"
 馒	qnjc	200
 刨	qnjh	200
 印刷电路	qnjk	16
+馃	qnjs	200
 馄	qnjx	200
 馈	qnk	200
 馈	qnkm	200
@@ -31013,6 +31902,7 @@ version: "0.1"
 独辟蹊径	qnkt	16
 包围	qnlf	18
 乌黑	qnlf	18
+馉	qnme	200
 馈赠	qnmu	18
 馆内	qnmw	18
 钇	qnn	200
@@ -31051,6 +31941,7 @@ version: "0.1"
 急剧的	qnrq	17
 包括	qnrt	18
 印刷排版	qnrt	16
+钖	qnrt	200
 馇	qnsg	200
 包机	qnsw	18
 饰	qnt	200
@@ -31061,10 +31952,12 @@ version: "0.1"
 饪	qntf	200
 饷	qntk	200
 饱和	qntk	18
+饹	qntk	200
 欠收自补	qntp	16
 饰物	qntq	18
 铋	qntt	200
 饿	qnty	200
+䥽	qnty	200
 饼	qnu	200
 饼	qnua	200
 包头	qnud	18
@@ -31083,7 +31976,9 @@ version: "0.1"
 饥	qnw	200
 饥	qnwn	200
 包公	qnwc	18
+镠	qnwe	200
 饭盒	qnwg	18
+饸	qnwk	200
 馀	qnws	200
 急性传染病	qnwu	15
 包含	qnwy	18
@@ -31092,6 +31987,7 @@ version: "0.1"
 铌	qnxn	200
 饺	qny	200
 饺	qnyr	200
+饻	qnye	200
 包裹	qnyj	18
 铭心刻骨	qnym	16
 多民族	qnyt	17
@@ -31144,6 +32040,7 @@ version: "0.1"
 铁案如山	qpvm	16
 镩	qpwh	200
 镲	qpwi	200
+镕	qpwk	200
 外祖父	qpwr	17
 独家经营	qpxa	16
 铊	qpxn	200
@@ -31217,6 +32114,7 @@ version: "0.1"
 狗急跳墙	qqkf	16
 金川	qqkt	18
 外贸顺差	qqku	16
+镵	qqky	200
 多国	qqlg	18
 多则	qqmj	18
 金山	qqmm	18
@@ -31335,8 +32233,10 @@ version: "0.1"
 争执不休	qrdw	16
 勿	qre	200
 乌拉圭	qrff	17
+锧	qrfm	200
 负担过重	qrft	16
 铂	qrg	200
+锽	qrgg	200
 多年来	qrgo	17
 锦涛	qrid	18
 铢	qriy	200
@@ -31418,6 +32318,7 @@ version: "0.1"
 猎	qtaj	200
 狨	qtad	200
 狼藉	qtad	18
+獴	qtae	200
 猫	qtal	200
 争先恐后	qtar	16
 金税工程	qtat	16
@@ -31449,10 +32350,12 @@ version: "0.1"
 狻	qtct	200
 锋	qtd	200
 锋	qtdh	200
+猰	qtdd	200
 猢	qtde	200
 独有	qtde	18
 犯有	qtde	18
 狂奔	qtdf	18
+狉	qtdg	200
 獠	qtdi	200
 猗	qtdk	200
 獗	qtdw	200
@@ -31461,6 +32364,7 @@ version: "0.1"
 犹	qtdy	200
 狙	qte	200
 狙	qteg	200
+猺	qtem	200
 猊	qteq	200
 猪	qtf	200
 猪	qtfj	200
@@ -31498,9 +32402,11 @@ version: "0.1"
 镍	qth	200
 镍	qths	200
 猛虎	qtha	18
+玃	qthc	200
 银行卡	qthg	17
 独占	qthk	18
 独具	qthw	18
+猇	qthw	200
 钢筋混凝土	qtif	15
 犯法	qtif	18
 狂潮	qtif	18
@@ -31532,6 +32438,7 @@ version: "0.1"
 猡	qtlq	200
 猾	qtm	200
 猾	qtme	200
+猯	qtmj	200
 银行帐号	qtmk	16
 银行账号	qtmk	16
 独山	qtmm	18
@@ -31541,6 +32448,7 @@ version: "0.1"
 狃	qtnf	200
 猸	qtnh	200
 铄	qtni	200
+峱	qtnm	200
 象征性	qtnt	17
 夕	qtny	200
 狠心	qtny	18
@@ -31563,6 +32471,7 @@ version: "0.1"
 獬	qtqg	200
 狰	qtqh	200
 钻牛角尖	qtqi	16
+狝	qtqi	200
 狍	qtqn	200
 锈蚀	qtqn	18
 多种多样	qtqs	16
@@ -31624,6 +32533,7 @@ version: "0.1"
 独创	qtwb	18
 狯	qtwc	200
 猃	qtwg	200
+㺄	qtwj	200
 猞	qtwk	200
 狂风	qtwr	18
 狳	qtws	200
@@ -31642,6 +32552,7 @@ version: "0.1"
 狼	qtye	200
 猝	qtyf	200
 狺	qtyg	200
+猄	qtyi	200
 狂妄	qtyn	18
 狡	qtyr	200
 狭义	qtyr	18
@@ -31729,6 +32640,7 @@ version: "0.1"
 锑	quxt	200
 独立经营	quxa	16
 包装费	quxj	17
+镃	quxx	200
 解决方案	quyp	16
 争	qv	3000
 争	qvh	1
@@ -31771,6 +32683,7 @@ version: "0.1"
 银团	qvlf	18
 急转	qvlf	18
 锱	qvlg	200
+镴	qvln	200
 争购	qvmq	18
 急	qvn	200
 急	qvnu	200
@@ -32011,6 +32924,7 @@ version: "0.1"
 留	qyv	200
 留	qyvl	200
 锒	qyve	200
+鹠	qyvg	200
 贸	qyvm	200
 铁证如山	qyvm	16
 遛	qyvp	200
@@ -32063,6 +32977,7 @@ version: "0.1"
 失落感	radg	17
 兵工厂	radg	17
 拒不	radh	18
+揕	radn	200
 撒	rae	200
 撒	raet	200
 撕毁	raea	18
@@ -32279,6 +33194,7 @@ version: "0.1"
 反对	rccf	18
 反驳	rccg	18
 搡	rccs	200
+㧐	rccy	200
 掺	rcd	200
 掺	rcde	200
 反感	rcdg	18
@@ -32437,8 +33353,10 @@ version: "0.1"
 势不两立	rdgu	16
 拧成一股绳	rdgx	15
 扩大开放	rdgy	16
+揳	rdhd	200
 看不上眼	rdhh	16
 看在眼里	rdhj	16
+抔	rdhy	200
 拔尖	rdid	18
 打破常规	rdif	16
 振兴	rdig	18
@@ -32462,6 +33380,7 @@ version: "0.1"
 看不见	rdmq	17
 欷	rdmw	200
 颀	rdmy	200
+瓻	rdmy	200
 扰	rdn	200
 扰	rdny	200
 拓展	rdna	18
@@ -32527,6 +33446,7 @@ version: "0.1"
 捧	rdw	200
 捧	rdwg	200
 揍	rdwd	200
+摏	rdwe	200
 拜会	rdwf	18
 扩大会	rdwf	17
 抱有偏见	rdwm	16
@@ -32585,6 +33505,7 @@ version: "0.1"
 摇晃	reji	18
 授勋	rekm	18
 摆脱困境	relf	16
+皭	relf	200
 搜罗	relq	18
 授精	reog	18
 授粉	reow	18
@@ -32662,6 +33583,7 @@ version: "0.1"
 扭亏增盈	rffb	16
 质地	rffb	18
 挂	rffg	200
+摴	rffn	200
 手无寸铁	rffq	16
 年均增长	rfft	16
 投井下石	rfgd	16
@@ -32674,6 +33596,7 @@ version: "0.1"
 反过来说	rfgy	16
 盾	rfh	200
 盾	rfhd	200
+扞	rfh	200
 遁	rfhp	200
 技法	rfif	18
 扶沟	rfiq	18
@@ -32787,12 +33710,14 @@ version: "0.1"
 打下了	rgbn	17
 提到了	rgbn	17
 接到了	rgbn	17
+扽	rgbn	200
 后院	rgbp	18
 探囊取物	rgbt	16
 卮	rgbv	200
 后劲	rgca	18
 执政能力	rgce	16
 兵马	rgcg	18
+捯	rgcj	200
 后台	rgck	18
 热烈欢迎	rgcq	16
 热烈欢送	rgcu	16
@@ -32842,7 +33767,9 @@ version: "0.1"
 执政党	rgip	17
 搬弄是非	rgjh	16
 后果	rgjs	18
+郈	rgkb	200
 攮	rgke	200
+垕	rgkf	200
 捂	rgkg	200
 后路	rgkh	18
 兵器	rgkk	18
@@ -32953,8 +33880,10 @@ version: "0.1"
 掳	rha	200
 掳	rhae	200
 年节	rhab	18
+䴘	rhag	200
 摅	rhan	200
 年薪	rhau	18
+虒	rhaw	200
 卸	rhb	200
 卸	rhbh	200
 攫取	rhbc	18
@@ -32995,6 +33924,7 @@ version: "0.1"
 排球	rhgg	18
 年下	rhgh	18
 卸下	rhgh	18
+拤	rhgh	200
 扑救	rhgi	18
 年来	rhgo	18
 看来	rhgo	18
@@ -33114,6 +34044,7 @@ version: "0.1"
 折旧率	rhyx	17
 朱	ri	3000
 朱	rii	1
+㧟	rian	200
 邾	ribh	200
 热泪盈眶	ribh	16
 换汤不换药	rida	15
@@ -33131,6 +34062,7 @@ version: "0.1"
 拖泥带水	rigi	16
 拙劣表演	rigi	16
 抗洪救灾	rigp	16
+㿠	rigq	200
 扬汤止沸	rihi	16
 搞活流通	riic	16
 泉水	riii	18
@@ -33396,6 +34328,7 @@ version: "0.1"
 扭转局面	rlnd	16
 拈轻怕重	rlnt	16
 按国家有关规定	rlpp	13
+斶	rlqj	200
 押金	rlqq	18
 摆摊	rlrc	18
 捆扎	rlrn	18
@@ -33603,6 +34536,7 @@ version: "0.1"
 扬帆	rnmh	18
 所见	rnmq	18
 扎	rnn	200
+癿	rnn	200
 指导性计划	rnna	15
 气愤	rnnf	18
 所属	rnnt	18
@@ -33740,6 +34674,7 @@ version: "0.1"
 找麻烦	rood	17
 推广应用	rooe	16
 白炽灯	roos	17
+掞	rooy	200
 搪塞	ropa	18
 扩容	ropw	18
 年度审议	ropy	16
@@ -33852,6 +34787,7 @@ version: "0.1"
 拧	rpsh	200
 探查	rpsj	18
 打字机	rpsw	17
+挓	rpta	200
 控告	rptf	18
 近处	rpth	18
 扩军备战	rpth	16
@@ -33902,8 +34838,10 @@ version: "0.1"
 换	rqmd	1
 抵	rqa	200
 抵	rqay	200
+朱镕基	rqad	17
 抑或	rqak	18
 白色恐怖	rqan	16
+扺	rqan	200
 抑	rqb	200
 抑	rqbh	200
 鬼子	rqbb	18
@@ -33921,6 +34859,8 @@ version: "0.1"
 魍	rqcn	200
 魉	rqcw	200
 魃	rqcy	200
+魆	rqcy	200
+魋	rqcy	200
 抑郁	rqde	18
 拾金不昧	rqdj	16
 换成	rqdn	18
@@ -34067,6 +35007,7 @@ version: "0.1"
 气势磅礴	rrdd	16
 拥挤不堪	rrdf	16
 按兵不动	rrdf	16
+皞	rrdf	200
 打抱不平	rrdg	16
 白面	rrdm	18
 捉摸不定	rrdp	16
@@ -34129,6 +35070,7 @@ version: "0.1"
 蜇	rrju	200
 抓紧	rrjc	18
 手持电脑	rrje	16
+晢	rrjf	200
 白日	rrjj	18
 摇摇晃晃	rrjj	16
 把握时机	rrjs	16
@@ -34175,6 +35117,7 @@ version: "0.1"
 白搭	rrra	18
 拍摄	rrrb	18
 招摇撞骗	rrrc	16
+皛	rrrf	200
 抓捕	rrrg	18
 拆卸	rrrh	18
 折扣	rrrk	18
@@ -34248,6 +35191,7 @@ version: "0.1"
 白族	rryt	18
 白话	rryt	18
 握手言和	rryt	16
+皦	rryt	200
 挑拨离间	rryu	16
 控制论	rryw	17
 按质论价	rryw	16
@@ -34282,6 +35226,7 @@ version: "0.1"
 打动	rsfc	18
 技术进步	rsfh	16
 打趣	rsfh	18
+摽	rsfi	200
 打进	rsfj	18
 技术支持	rsfr	16
 技术协作	rsfw	16
@@ -34495,6 +35440,7 @@ version: "0.1"
 摇身一变	rtgy	16
 攥	rth	200
 攥	rthi	200
+拃	rthf	200
 手上	rthg	18
 擤	rthj	200
 手法	rtif	18
@@ -34616,6 +35562,7 @@ version: "0.1"
 招待费	rtxj	17
 反复练习	rtxn	16
 反复强调	rtxy	16
+乂	rty	200
 投入市场	rtyf	16
 报告文学	rtyi	16
 反复证明	rtyj	16
@@ -34825,6 +35772,7 @@ version: "0.1"
 扫雷	rvfl	18
 招远	rvfq	18
 招考	rvft	18
+挦	rvfy	200
 扫	rvg	200
 抛开	rvga	18
 招致	rvgc	18
@@ -35243,6 +36191,7 @@ version: "0.1"
 掠夺	rydf	18
 抗原	rydr	18
 护肤	ryef	18
+㧑	ryey	200
 抗震	ryfd	18
 搞垮	ryfd	18
 护士	ryfg	18
@@ -35264,6 +36213,7 @@ version: "0.1"
 擦亮眼睛	ryhh	16
 抗战	ryhk	18
 制高点	ryhk	17
+抃	ryhy	200
 斥	ryi	200
 抗洪	ryia	18
 挤满	ryia	18
@@ -35314,6 +36264,7 @@ version: "0.1"
 撤销	ryqi	18
 抗争	ryqv	18
 抗拒	ryra	18
+摛	ryrc	200
 批评指正	ryrg	16
 摘抄	ryri	18
 提高质量	ryrj	16
@@ -35353,13 +36304,16 @@ version: "0.1"
 提高单位面积产量	ryuj	12
 探讨问题	ryuj	16
 抗癌	ryuk	18
+擿	ryup	200
 打交道	ryut	17
 捐弃前嫌	ryuv	16
+搒	ryuy	200
 搞好	ryvb	18
 撤退	ryve	18
 摘录	ryvi	18
 抗	ryw	200
 抗	rywn	200
+捽	rywf	200
 摔倒	rywg	18
 皎	rywr	200
 抗体	ryws	18
@@ -35395,6 +36349,7 @@ version: "0.1"
 模式	saaa	18
 模范	saai	18
 棋艺	saan	18
+栻	saay	200
 栉	sab	200
 栉	sabh	200
 棋子	sabb	18
@@ -35419,12 +36374,15 @@ version: "0.1"
 栋	saiy	200
 松花江	saia	17
 桃花源	said	17
+欂	saif	200
 横渡	saio	18
 栋梁	saiv	18
 横梁	saiv	18
 横竖	sajc	18
+棤	sajg	200
 横七竖八	sajw	16
 槿	sakg	200
+棫	sakg	200
 横跨	sakh	18
 西欧国家	salp	16
 框图	salt	18
@@ -35435,6 +36393,7 @@ version: "0.1"
 横山	samm	18
 柜	san	200
 柜	sang	200
+楪	sans	200
 模糊	saod	18
 棋类	saod	18
 核工业	saog	17
@@ -35476,6 +36435,7 @@ version: "0.1"
 本世纪	saxn	17
 枢纽	saxn	18
 本世纪初	saxp	16
+杙	sayy	200
 李	sb	3000
 李	sbf	1
 极其	sbad	18
@@ -35541,6 +36501,7 @@ version: "0.1"
 杼	scnh	200
 橘	scnk	200
 懋	scnn	200
+楙	scns	200
 可能性	scnt	17
 可能发生	scnt	16
 相对性	scnt	17
@@ -35617,7 +36578,9 @@ version: "0.1"
 机不可失	sdsr	16
 梆	sdt	200
 梆	sdtb	200
+梼	sdtf	200
 要不得	sdtj	17
+橑	sdui	200
 枯竭	sduj	18
 顶部	sduk	18
 顶端	sdum	18
@@ -35640,6 +36603,7 @@ version: "0.1"
 栊	sdxy	200
 杖	sdy	200
 杖	sdyy	200
+杕	sdy	200
 棚	se	3000
 棚	see	1
 棚	seeg	1
@@ -35656,6 +36620,7 @@ version: "0.1"
 横加指责	serg	16
 权力机关	sesu	16
 杉	set	200
+朸	set	200
 村	sf	3000
 村	sfy	1
 飘散	sfae	18
@@ -35671,6 +36636,7 @@ version: "0.1"
 鄄	sfbh	200
 枝	sfc	200
 枝	sfcy	200
+㭕	sfcy	200
 票友	sfdc	18
 相去不远	sfdf	16
 票面	sfdm	18
@@ -35725,9 +36691,11 @@ version: "0.1"
 椟	sfnd	200
 机动性	sfnt	17
 标尺	sfny	18
+梽	sfny	200
 村庄	sfof	18
 材料	sfou	18
 村寨	sfpa	18
+桲	sfpb	200
 桂冠	sfpf	18
 标定	sfpg	18
 核裁军	sfpl	17
@@ -35740,6 +36708,7 @@ version: "0.1"
 西南角	sfqe	17
 村镇	sfqf	18
 飘逸	sfqk	18
+歅	sfqw	200
 标兵	sfrg	18
 票据	sfrn	18
 飘扬	sfrn	18
@@ -35754,6 +36723,7 @@ version: "0.1"
 材	sftt	200
 村长	sfta	18
 楮	sftj	200
+榰	sftj	200
 栲	sftn	200
 植物	sftq	18
 标签	sftw	18
@@ -35792,6 +36762,7 @@ version: "0.1"
 酣	sgaf	200
 醛	sgag	200
 西班牙	sgah	17
+枅	sgah	200
 西苑	sgaq	18
 西欧	sgar	18
 本区	sgar	18
@@ -35828,10 +36799,12 @@ version: "0.1"
 酹	sgef	200
 西服	sgeb	18
 本月	sgee	18
+榑	sgef	200
 本县	sgeg	18
 酷爱	sgep	18
 西边	sgep	18
 相互爱护	sger	16
+椓	sgey	200
 酵	sgf	200
 酵	sgfb	200
 西域	sgfa	18
@@ -35858,6 +36831,7 @@ version: "0.1"
 相互理解	sggq	16
 西平	sggu	18
 酾	sggy	200
+酺	sggy	200
 丁	sgh	200
 醵	sghe	200
 西	sghg	200
@@ -35884,6 +36858,7 @@ version: "0.1"
 西昌	sgjj	18
 相互影响	sgjk	16
 配电	sgjn	18
+橞	sgjn	200
 梗	sgjr	200
 醌	sgjx	200
 梧	sgk	200
@@ -35913,11 +36888,13 @@ version: "0.1"
 酸性	sgnt	18
 本性	sgnt	18
 配发	sgnt	18
+酦	sgny	200
 醚	sgo	200
 醚	sgop	200
 桠	sgog	200
 本应	sgoi	18
 醣	sgok	200
+醾	sgoo	200
 配料	sgou	18
 醭	sgow	200
 梗塞	sgpa	18
@@ -35991,6 +36968,7 @@ version: "0.1"
 西单	sgul	18
 本次	sguq	18
 相互竞争	sguq	16
+梾	sgus	200
 相互尊重	sgut	16
 相互关系	sgut	16
 西北	sgux	18
@@ -36027,6 +37005,7 @@ version: "0.1"
 醉	sgy	200
 醉	sgyf	200
 醇	sgyb	200
+醨	sgyc	200
 酿	sgye	200
 酬	sgyh	200
 配齐	sgyj	18
@@ -36189,6 +37168,7 @@ version: "0.1"
 查明具报	sjhr	16
 查清	sjig	18
 查明	sjje	18
+榅	sjlg	200
 查帐	sjmh	18
 榻	sjn	200
 榻	sjng	200
@@ -36233,12 +37213,14 @@ version: "0.1"
 歌坛	skff	18
 可喜	skfk	18
 歌声	skfn	18
+桯	skgg	200
 枵	skgn	200
 可恶	skgo	18
 可悲	skhd	18
 歌唱演员	skik	16
 可是	skjg	18
 歌星	skjt	18
+梠	skkg	200
 可贵	skkh	18
 歌唱	skkj	18
 榀	skkk	200
@@ -36256,6 +37238,7 @@ version: "0.1"
 可心	skny	18
 歌迷	skop	18
 歌唱家	skpg	17
+柷	skqn	200
 歌舞	skrl	18
 歌手	skrt	18
 哥	sks	200
@@ -36289,12 +37272,15 @@ version: "0.1"
 楞	slyt	1
 椭圆形	slga	17
 柙	slh	200
+楒	slny	200
+梿	slpy	200
 椤	slqy	200
 相辅相成	slsd	16
 核辐射	sltm	17
 贾	sm	3000
 贾	smu	1
 票贩子	smbb	17
+椆	smfk	200
 柚	smg	200
 可见一斑	smgg	16
 桐	smgk	200
@@ -36306,8 +37292,10 @@ version: "0.1"
 桤	smnn	200
 相同之处	smpt	16
 枧	smqn	200
+㭎	smry	200
 桐柏	smsr	18
 栅栏	smsu	18
+梣	smwn	200
 枘	smwy	200
 桐乡	smxt	18
 杨	sn	3000
@@ -36324,6 +37312,7 @@ version: "0.1"
 可以理解为	sngy	15
 楣	snh	200
 楣	snhg	200
+杻	snhf	200
 樨	sni	200
 樨	snig	200
 榍	snie	200
@@ -36358,6 +37347,7 @@ version: "0.1"
 楼下	sogh	18
 林业局	sonn	17
 可燃性	sont	17
+棪	sooy	200
 楼宇	sopg	18
 相应措施	sory	16
 楼板	sosr	18
@@ -36381,6 +37371,7 @@ version: "0.1"
 枕	spq	1
 枕	spqn	1
 检察院	spbp	17
+迺	spd	200
 顶礼膜拜	sper	16
 棕	spf	200
 棕	spfi	200
@@ -36400,6 +37391,7 @@ version: "0.1"
 档案室	sppg	17
 检察官	spph	17
 权宜之计	sppy	16
+椀	spqb	200
 棕色	spqc	18
 档案馆	spqn	17
 槟	sprw	200
@@ -36430,6 +37422,7 @@ version: "0.1"
 构成	sqdn	18
 檐	sqdy	200
 槲	sqef	200
+檞	sqeg	200
 桷	sqeh	200
 构架	sqek	18
 想象力	sqen	17
@@ -36441,11 +37434,13 @@ version: "0.1"
 桃	sqiy	200
 桃源	sqid	18
 校外活动	sqif	16
+栒	sqjg	200
 橡	sqk	200
 橡	sqke	200
 枸	sqkg	200
 构思	sqln	18
 构图	sqlt	18
+枹	sqnn	200
 杭锦后旗	sqry	16
 桃李	sqsb	18
 柳树	sqsc	18
@@ -36483,6 +37478,7 @@ version: "0.1"
 可接受性	sren	16
 根据地	srfb	17
 根据需要和可能	srfc	13
+楯	srfh	200
 板块	srfn	18
 根据规定	srfp	16
 根据需要	srfs	16
@@ -36506,6 +37502,7 @@ version: "0.1"
 棉袍	srpu	18
 槐	srq	200
 槐	srqc	200
+櫆	srqf	200
 模拟键盘	srqt	16
 格杀勿论	srqy	16
 攀	srr	200
@@ -36519,6 +37516,7 @@ version: "0.1"
 柏林	srss	18
 核技术	srsy	17
 攀升	srta	18
+椑	srtf	200
 歌舞升平	srtg	16
 攀亲	srus	18
 相提并论	sruy	16
@@ -36581,6 +37579,7 @@ version: "0.1"
 植根于	ssgf	17
 林带	ssgk	18
 森严	ssgo	18
+槱	ssgo	200
 模棱两可	ssgs	16
 禁毒	ssgx	18
 根本上	sshg	17
@@ -36596,8 +37595,10 @@ version: "0.1"
 木器	sskk	18
 检查员	sskm	17
 检查团	sslf	17
+榃	sslf	200
 木雕	ssmf	18
 梦见	ssmq	18
+槚	ssmy	200
 楚	ssn	200
 楚	ssnh	200
 机构改革	ssna	16
@@ -36664,6 +37665,7 @@ version: "0.1"
 机顶盒	sswg	17
 木偶	sswj	18
 检查人员	sswk	16
+棽	sswn	200
 根本任务	sswt	16
 棼	sswv	200
 机械化	sswx	17
@@ -36708,6 +37710,7 @@ version: "0.1"
 橇	stfn	200
 棰	stfg	200
 杵	stfh	200
+杄	stfh	200
 梏	stfk	200
 梃	stfp	200
 横行霸道	stfu	16
@@ -36718,6 +37721,7 @@ version: "0.1"
 柞	sth	200
 柞	sthf	200
 想入非非	sthh	16
+梴	sthp	200
 桥涵	stib	18
 植物油	stim	17
 可靠消息	stit	16
@@ -36728,6 +37732,7 @@ version: "0.1"
 覆辙	stly	18
 榭	stm	200
 榭	stmf	200
+栴	stmy	200
 栎	stni	200
 格局	stnn	18
 横向发展	stnn	16
@@ -36743,6 +37748,7 @@ version: "0.1"
 可乘之机	stps	16
 杯盘狼藉	stqa	16
 格外	stqh	18
+㰀	stqi	200
 醉生梦死	stsg	16
 可移植性	stsn	16
 覆	stt	200
@@ -36757,6 +37763,7 @@ version: "0.1"
 覆盖	stug	18
 相得益彰	stuu	16
 核算单位	stuw	16
+柊	stuy	200
 机务段	stwd	17
 村委会	stwf	17
 可靠人士	stwf	16
@@ -36774,6 +37781,7 @@ version: "0.1"
 样	sug	1
 样	sugh	1
 样式	suaa	18
+栟	suah	200
 西装革履	suan	16
 标准工资	suau	16
 机关工作	suaw	16
@@ -36785,6 +37793,7 @@ version: "0.1"
 检阅台	suck	17
 栏	sud	200
 栏	sudg	200
+棬	sudb	200
 覆盖面	sudm	17
 西部大开发	sudn	15
 相差悬殊	sueg	16
@@ -36798,6 +37807,7 @@ version: "0.1"
 梯形	suga	18
 西半球	sugg	17
 标准五笔字型	sugg	14
+柈	sugh	200
 机关事务管理局	sugn	13
 栏目	suhh	18
 顶头上司	suhn	16
@@ -36805,16 +37815,20 @@ version: "0.1"
 樟	suj	200
 樟	sujf	200
 标准时	sujf	17
+橦	sujf	200
 标准时间	suju	16
+棓	sukg	200
 榈	sukk	200
 样品	sukk	18
 林产品	sukk	17
+棁	sukq	200
 极端困难	sulc	16
 样车	sulg	18
 梯田	sull	18
 机关团体	sulw	16
 相关性	sunt	17
 可塑性	sunt	17
+椪	suog	200
 本着实事求是的原则	supm	11
 西北角	suqe	17
 极端负责	suqg	16
@@ -36879,6 +37893,7 @@ version: "0.1"
 棣	sviy	200
 要紧	svjc	18
 要是	svjg	18
+柖	svkg	200
 要员	svkm	18
 要略	svlt	18
 根底	svoq	18
@@ -36946,7 +37961,10 @@ version: "0.1"
 榆	swgj	200
 机理	swgj	18
 要体现	swgm	17
+枍	swgn	200
 可信赖的	swgr	16
+楩	swgr	200
+梌	swgs	200
 橙	swgu	200
 机上	swhg	18
 检点	swhk	18
@@ -37034,6 +38052,8 @@ version: "0.1"
 相信组织	swxx	16
 椎	swy	200
 椎	swyg	200
+朳	swy	200
+槜	swyb	200
 柃	swyc	200
 檎	swyc	200
 榫	swyf	200
@@ -37116,6 +38136,8 @@ version: "0.1"
 柿	symh	200
 核	syn	200
 核	synw	200
+栐	syni	200
+杧	synn	200
 可读性	synt	17
 核心	syny	18
 本词库版权归	syob	14
@@ -37132,6 +38154,7 @@ version: "0.1"
 榜样	sysu	18
 枋	syt	200
 校长	syta	18
+椸	sytb	200
 核算	syth	18
 标语牌	syth	17
 极为重要	syts	16
@@ -37146,6 +38169,7 @@ version: "0.1"
 校准	syuw	18
 榔	syv	200
 榔	syvb	200
+桹	syve	200
 本该如此	syvh	16
 校	syw	200
 校	sywr	200
@@ -37238,6 +38262,7 @@ version: "0.1"
 升	tak	200
 长叹	takc	18
 长顺	takd	18
+簕	take	200
 笸	takf	200
 长足	takh	18
 长跑	takh	18
@@ -37249,6 +38274,7 @@ version: "0.1"
 短期内	tamw	17
 长岭	tamw	18
 长期以来	tang	16
+秬	tang	200
 长期性	tant	17
 季节性	tant	17
 长发	tant	18
@@ -37390,6 +38416,7 @@ version: "0.1"
 很难预料	tcco	16
 智勇双全	tccw	16
 私有	tcde	18
+䅟	tcde	200
 知难而进	tcdf	16
 知难而上	tcdh	16
 敌对态度	tcdo	16
@@ -37569,6 +38596,7 @@ version: "0.1"
 片面性	tdnt	17
 短发	tdnt	18
 知心	tdny	18
+牻	tdny	200
 适度	tdoa	18
 适应	tdoi	18
 适	tdp	200
@@ -37611,6 +38639,7 @@ version: "0.1"
 赞成票	tdsf	17
 稽查	tdsj	18
 犄	tdsk	200
+徛	tdsk	200
 各不相同	tdsm	16
 科研机构	tdss	16
 乔木	tdss	18
@@ -37645,10 +38674,12 @@ version: "0.1"
 甜头	tdud	18
 辞	tduf	200
 甜美	tdug	18
+簝	tdui	200
 重大问题	tduj	16
 知音	tduj	18
 敌意	tduj	18
 科研新成果	tduj	15
+矰	tduj	200
 第三产业	tduo	16
 筹资	tduq	18
 知道	tdut	18
@@ -37730,6 +38761,7 @@ version: "0.1"
 舰队	tebw	18
 船队	tebw	18
 利用职务之便	tebw	14
+舥	tecn	200
 备受欢迎	tecq	16
 船厂	tedg	18
 盘古	tedg	18
@@ -37755,6 +38787,7 @@ version: "0.1"
 务虚	teha	18
 船上	tehg	18
 盘点	tehk	18
+甪	tehk	200
 舻	tehn	200
 舟	tei	200
 艄	teie	200
@@ -37792,11 +38825,13 @@ version: "0.1"
 航空	tepw	18
 智力密集	tepw	16
 舷窗	tepw	18
+鸼	teqg	200
 租金	teqq	18
 盘锦	teqr	18
 利用外资	tequ	16
 舨	terc	200
 舶	terg	200
+艎	terg	200
 智力年龄	terh	16
 徭	term	200
 适用技术	ters	16
@@ -37833,15 +38868,19 @@ version: "0.1"
 智力竞赛	teup	16
 航次	teuq	18
 航道	teut	18
+舠	tevt	200
 般	tew	200
 般	tewc	200
 租借	tewa	18
 舱	tewb	200
+舲	tewc	200
 磐	tewd	200
 乘胜追击	tewg	16
 船	tewk	200
 我爱你	tewq	17
 船体	tews	18
+槃	tews	200
+艅	tews	200
 租赁	tewt	18
 稻谷	teww	18
 航线	texf	18
@@ -37909,6 +38948,7 @@ version: "0.1"
 特地	tffb	18
 生动地	tffb	17
 毛坯	tffd	18
+筀	tfff	200
 垂直	tffh	18
 长远考虑	tffh	16
 告示	tffi	18
@@ -37946,6 +38986,7 @@ version: "0.1"
 先烈	tfgq	18
 等死	tfgq	18
 先进青年	tfgr	16
+衎	tfgs	200
 先进事迹	tfgy	16
 秆	tfh	200
 毛皮	tfhc	18
@@ -37953,12 +38994,14 @@ version: "0.1"
 街上	tfhg	18
 行动上	tfhg	17
 千卡	tfhg	18
+稙	tfhg	200
 第二步	tfhh	17
 徒步	tfhh	18
 特点	tfhk	18
 午餐	tfhq	18
 第二步战略目标	tfhs	13
 长远目标	tfhs	16
+衠	tfhs	200
 稹	tfhw	200
 特此	tfhx	18
 徒	tfhy	200
@@ -38052,11 +39095,13 @@ version: "0.1"
 午宴	tfpj	18
 迁	tfpk	200
 迕	tfpk	200
+颋	tfpm	200
 待客	tfpt	18
 迁安	tfpv	18
 造福	tfpy	18
 先	tfq	200
 先	tfqb	200
+酂	tfqb	200
 特色	tfqc	18
 垂危	tfqd	18
 等外	tfqh	18
@@ -38186,6 +39231,7 @@ version: "0.1"
 奥运会	tfwf	17
 等值	tfwf	18
 冬运会	tfwf	17
+稑	tfwf	200
 千余	tfwg	18
 先例	tfwg	18
 特使	tfwg	18
@@ -38296,6 +39342,7 @@ version: "0.1"
 征用	tgeh	18
 管理办法	tgei	16
 和平力量	tgej	16
+簠	tgel	200
 重力	tgen	18
 繁殖力	tgen	17
 乐于助人	tgew	16
@@ -38479,6 +39526,7 @@ version: "0.1"
 翻天覆地	tgsf	16
 翻来覆去	tgsf	16
 特殊要求	tgsg	16
+鸻	tgsg	200
 管理机制	tgsr	16
 管理机构	tgss	16
 行政机关	tgsu	16
@@ -38500,6 +39548,8 @@ version: "0.1"
 行政管理	tgtg	16
 重重	tgtg	18
 簌簌	tgtg	18
+犇	tgtg	200
+甡	tgtg	200
 管理处	tgth	17
 惩处	tgth	18
 生息	tgth	18
@@ -38719,11 +39769,14 @@ version: "0.1"
 牌号	thkg	18
 鼻	thl	200
 鼻	thlj	200
+齉	thle	200
 鼾	thlf	200
 处置	thlf	18
 自转	thlf	18
 齄	thlg	200
+齇	thlg	200
 劓	thlj	200
+齁	thlk	200
 版图	thlt	18
 鼽	thlv	200
 处罚	thly	18
@@ -38978,6 +40031,7 @@ version: "0.1"
 稍差	tiug	18
 生活资料	tiuo	16
 稍好	tivb	18
+筜	tivf	200
 血流如注	tivi	16
 生活会	tiwf	17
 稍候	tiwh	18
@@ -39039,6 +40093,7 @@ version: "0.1"
 微电脑	tjey	17
 香	tjf	200
 适时地	tjfb	17
+馞	tjfb	200
 微量元素	tjfg	16
 毛里塔尼亚	tjfg	15
 得志	tjfn	18
@@ -39059,6 +40114,7 @@ version: "0.1"
 复活	tjit	18
 利润	tjiu	18
 得当	tjiv	18
+馧	tjjl	200
 复归	tjjv	18
 香味	tjkf	18
 得逞	tjkg	18
@@ -39071,6 +40127,7 @@ version: "0.1"
 利己	tjnn	18
 复发	tjnt	18
 生日快乐	tjnt	16
+馝	tjnt	200
 复习	tjnu	18
 得以	tjny	18
 透明度	tjoa	17
@@ -39194,6 +40251,7 @@ version: "0.1"
 和煦	tkjq	18
 和顺	tkkd	18
 笑嘻嘻	tkkf	17
+筥	tkkf	200
 稆	tkkg	200
 乐呵呵	tkks	17
 各国	tklg	18
@@ -39203,6 +40261,8 @@ version: "0.1"
 积累	tklx	18
 禹	tkm	200
 禹	tkmy	200
+鄅	tkmb	200
+筼	tkmu	200
 各异	tkna	18
 和局	tknn	18
 各局	tknn	18
@@ -39296,10 +40356,12 @@ version: "0.1"
 血	tld	200
 备有	tlde	18
 血压	tldf	18
+衃	tldh	200
 备耕	tldi	18
 篾	tldy	200
 备用	tleh	18
 血腥	tlej	18
+盉	tlf	200
 睾	tlff	200
 乱罚款	tlff	17
 血型	tlga	18
@@ -39616,6 +40678,7 @@ version: "0.1"
 翻开	toga	18
 秋天	togd	18
 待业青年	togr	16
+穙	togw	200
 彻底清除	toib	16
 循序渐进	toif	16
 彻底清算	toit	16
@@ -39644,6 +40707,7 @@ version: "0.1"
 秋粮	tooy	18
 翻案	topv	18
 秋色	toqc	18
+鹙	toqg	200
 彻底解决	toqu	16
 秋后	torg	18
 翻看	torh	18
@@ -39682,8 +40746,10 @@ version: "0.1"
 处之泰然	tpdq	16
 行之有效	tpdy	16
 管用	tpeh	18
+秾	tpey	200
 先富起来	tpfg	16
 航空运输	tpfl	16
+筦	tpfq	200
 稳定增长	tpft	16
 管教	tpft	18
 特定场合	tpfw	16
@@ -39771,6 +40837,7 @@ version: "0.1"
 移栽	tqfs	18
 自然规律	tqft	16
 自然增长率	tqfy	15
+篯	tqfy	200
 衔	tqg	200
 衔	tqgs	200
 移开	tqga	18
@@ -40139,6 +41206,7 @@ version: "0.1"
 重要标志	tssf	16
 和林格尔	tssq	16
 篥	tssu	200
+箖	tssu	200
 积极稳妥	tste	16
 积极稳妥地	tstf	15
 积极行动	tstf	16
@@ -40224,9 +41292,11 @@ version: "0.1"
 笔直	ttfh	18
 牿	ttfk	200
 生物武器	ttfk	16
+筶	ttfk	200
 牦	ttfn	200
 牧场	ttfn	18
 笑声	ttfn	18
+簉	ttfp	200
 筅	ttfq	200
 籍籍无名	ttfq	16
 各种规格	ttfs	16
@@ -40253,6 +41323,7 @@ version: "0.1"
 千秋万代	ttgw	16
 攵	ttgy	200
 笮	tthf	200
+簰	tthf	200
 称得上	tthg	17
 筵	tthp	200
 各条战线	tthx	16
@@ -40307,6 +41378,7 @@ version: "0.1"
 笑容	ttpw	18
 笔触	ttqe	18
 笔名	ttqk	18
+簃	ttqq	200
 和盘托出	ttrb	16
 生物制品	ttrk	16
 税务所	ttrn	17
@@ -40415,6 +41487,7 @@ version: "0.1"
 箭	tuej	200
 生产力	tuen	17
 筋疲力尽	tuen	16
+穟	tuep	200
 街道办事处	tuet	15
 笠	tuf	200
 科协	tufe	18
@@ -40455,6 +41528,7 @@ version: "0.1"
 简	tuj	200
 简	tujf	200
 简明	tuje	18
+穜	tujf	200
 等问题	tujg	17
 生产量	tujg	17
 螽	tujj	200
@@ -40582,6 +41656,7 @@ version: "0.1"
 很	tvey	1
 很苦	tvad	18
 复杂劳动	tvaf	16
+笯	tvcu	200
 很难	tvcw	18
 很大	tvdd	18
 稳如泰山	tvdm	16
@@ -40599,6 +41674,7 @@ version: "0.1"
 很沉	tvip	18
 委派	tvir	18
 很少	tvit	18
+箓	tviu	200
 很早	tvjf	18
 自即日起	tvjf	16
 律师	tvjg	18
@@ -40683,6 +41759,8 @@ version: "0.1"
 符	twfu	200
 各个地区	twfa	16
 科伦坡	twfh	17
+稌	twfi	200
+穄	twfi	200
 长途运输	twfl	16
 短途运输	twfl	16
 千亿元	twfq	17
@@ -40690,6 +41768,7 @@ version: "0.1"
 各个地方	twfy	16
 徐	twg	200
 徐	twgs	200
+籥	twga	200
 签到	twgc	18
 我代表	twge	17
 筌	twgf	200
@@ -40698,6 +41777,7 @@ version: "0.1"
 签	twgg	200
 条件下	twgh	17
 签下	twgh	18
+劄	twgj	200
 乱作一团	twgl	16
 各位来宾	twgp	16
 物价政策	twgt	16
@@ -41018,6 +42098,7 @@ version: "0.1"
 篇	tyn	200
 篇	tyna	200
 犏	tyna	200
+牤	tynn	200
 知识性	tynt	17
 自主性	tynt	17
 籴	tyo	200
@@ -41047,6 +42128,7 @@ version: "0.1"
 稿酬	tysg	18
 往西	tysg	18
 彷	tyt	200
+牥	tyt	200
 篱笆	tytc	18
 簇	tytd	200
 自高自大	tytd	16
@@ -41074,6 +42156,7 @@ version: "0.1"
 往北	tyux	18
 入门	tyuy	18
 稂	tyve	200
+筤	tyve	200
 备忘录	tyvi	17
 各族群众	tyvw	16
 知识分子	tywb	16
@@ -41096,6 +42179,7 @@ version: "0.1"
 稿费	tyxj	18
 稿纸	tyxq	18
 知识结构	tyxs	16
+衒	tyxs	200
 牛郎织女	tyxv	16
 利率调整	tyyg	16
 知识就是力量	tyyj	14
@@ -41122,6 +42206,7 @@ version: "0.1"
 奠基石	uadg	17
 并不	uadh	18
 并存	uadh	18
+凘	uadr	200
 亲切友好	uadv	16
 立功受奖者	uaef	15
 并且	uaeg	18
@@ -41139,6 +42224,7 @@ version: "0.1"
 立功喜报	uafr	16
 瓶	uag	200
 瓶	uagy	200
+冮	uag	200
 并到	uagc	18
 疟	uagd	200
 并于	uagf	18
@@ -41265,6 +42351,7 @@ version: "0.1"
 普通劳动者	ucaf	15
 闯荡	ucai	18
 新台阶	ucbw	17
+瘆	ucde	200
 痛感	ucdg	18
 普通百姓	ucdv	16
 美观大方	ucdy	16
@@ -41325,6 +42412,7 @@ version: "0.1"
 并不能	udce	17
 闳	udci	200
 并不矛盾	udcr	16
+竑	udcy	200
 闫	udd	200
 减压	uddf	18
 头盔	uddo	18
@@ -41674,6 +42762,7 @@ version: "0.1"
 养路	ufkh	18
 闭路	ufkh	18
 总动员	ufkm	17
+癗	ufld	200
 装置	uflf	18
 装车	uflg	18
 装甲	uflh	18
@@ -41716,6 +42805,7 @@ version: "0.1"
 养生	uftg	18
 卷土重来	uftg	16
 斗牛	uftg	18
+阇	uftj	200
 装备	uftl	18
 新动向	uftm	17
 装箱	ufts	18
@@ -41763,7 +42853,9 @@ version: "0.1"
 羞耻	ugbh	18
 羟	ugca	200
 前来参加	ugce	16
+痓	ugcf	200
 美观	ugcm	18
+羓	ugcn	200
 羧	ugct	200
 闰	ugd	200
 闩	ugd	200
@@ -41772,6 +42864,7 @@ version: "0.1"
 立于不败之地	ugdf	14
 美感	ugdg	18
 半死不活	ugdi	16
+羱	ugdi	200
 病原	ugdr	18
 病故	ugdt	18
 养殖面积	ugdt	16
@@ -41905,11 +42998,13 @@ version: "0.1"
 着色	ugqc	18
 病危	ugqd	18
 疠	ugqe	200
+鲝	ugqg	200
 美名	ugqk	18
 美金	ugqq	18
 着急	ugqv	18
 羝	ugqy	200
 半岛	ugqy	18
+羑	ugqy	200
 叛	ugr	200
 叛	ugrc	200
 新形势下	ugrg	16
@@ -41973,6 +43068,7 @@ version: "0.1"
 羚	ugw	200
 羚	ugwc	200
 新一代	ugwa	17
+羖	ugwc	200
 前一段	ugwd	17
 病例	ugwg	18
 病倒	ugwg	18
@@ -41992,6 +43088,7 @@ version: "0.1"
 痍	ugxw	200
 美育	ugyc	18
 癍	ugyg	200
+羕	ugyi	200
 病房	ugyn	18
 病变	ugyo	18
 半旗	ugyt	18
@@ -42154,6 +43251,7 @@ version: "0.1"
 意见	ujmq	18
 意	ujn	200
 意	ujnu	200
+阘	ujnd	200
 间歇性	ujnt	17
 童心	ujny	18
 竭尽	ujny	18
@@ -42394,7 +43492,9 @@ version: "0.1"
 单一	ulgg	18
 痹	ulgj	200
 美国政府	ulgo	16
+鄫	uljb	200
 曾	uljf	200
+䎖	uljn	200
 北回归线	uljx	16
 甑	uljy	200
 闸	ulk	200
@@ -42471,6 +43571,7 @@ version: "0.1"
 瘿	ummv	200
 并网发电	umnj	16
 意见书	umnn	17
+闿	umnv	200
 端庄	umof	18
 意见和要求	umtg	15
 意见箱	umts	17
@@ -42571,6 +43672,7 @@ version: "0.1"
 北煤南运	uoff	16
 产业政策	uogt	16
 产业现状	uogu	16
+疢	uoi	200
 普法	uoif	18
 资料显示	uojf	16
 普照	uojv	18
@@ -42687,6 +43789,7 @@ version: "0.1"
 将帅	uqjm	18
 阄	uqjn	200
 关键时刻	uqjy	16
+竘	uqkg	200
 奖品	uqkk	18
 瓷器	uqkk	18
 装饰品	uqkk	17
@@ -42757,6 +43860,7 @@ version: "0.1"
 资产	uqut	18
 净	uqv	200
 净	uqvh	200
+竫	uqvh	200
 资	uqw	200
 资	uqwm	200
 关键作用	uqwe	16
@@ -42947,6 +44051,7 @@ version: "0.1"
 亲热	usrv	18
 新村	ussf	18
 半机械化	ussw	16
+凓	ussy	200
 新秀	ustb	18
 尊重	ustg	18
 新生	ustg	18
@@ -43444,6 +44549,7 @@ version: "0.1"
 病从口入	uwkt	16
 益	uwl	200
 益	uwlf	200
+鹢	uwlg	200
 奖优罚劣	uwli	16
 蠲	uwlj	200
 冷轧	uwln	18
@@ -43505,6 +44611,7 @@ version: "0.1"
 总价值	uwwf	17
 音信全无	uwwf	16
 痊愈	uwwg	18
+疭	uwwi	200
 曾几何时	uwwj	16
 冷风	uwwr	18
 准绳	uwxk	18
@@ -43639,6 +44746,7 @@ version: "0.1"
 凉茶	uyaw	18
 北京卫戍区	uyba	15
 门卫	uybg	18
+訚	uyd	200
 普遍存在	uydd	16
 总计有	uyde	17
 半夜三更	uydg	16
@@ -43781,16 +44889,21 @@ version: "0.1"
 媒	va	3000
 媒	vaf	1
 媒	vafs	1
+婼	vadk	200
+娀	vadt	200
 如获至宝	vagp	16
 姬	vah	200
 姬	vahh	200
 嫫	vajd	200
+嬿	vako	200
 媾	vam	200
 媾	vamf	200
+媖	vamd	200
 如期实现	vapg	16
 群芳争妍	vaqv	16
 妪	var	200
 妪	vary	200
+嫕	vatn	200
 娆	vatq	200
 建功立业	vauo	16
 杂七杂八	vavw	16
@@ -43803,6 +44916,7 @@ version: "0.1"
 女孩子	vbbb	17
 好孩子	vbbb	17
 好戏	vbca	18
+娵	vbcy	200
 好友	vbdc	18
 好感	vbdg	18
 好在	vbdh	18
@@ -43870,11 +44984,14 @@ version: "0.1"
 既	vcaq	200
 暨	vcag	200
 孥	vcbf	200
+堲	vcbf	200
 既能	vcce	18
 驽	vccg	200
 既有	vcde	18
+砮	vcdf	200
 努	vce	200
 努	vcer	200
+㛚	vceh	200
 努力	vcen	18
 妈	vcg	200
 妈	vcgg	200
@@ -43918,28 +45035,34 @@ version: "0.1"
 怒放	vcyt	18
 姑	vd	3000
 姑	vdg	1
+妭	vdcy	200
 姑且	vdeg	18
 娠	vdf	200
 娠	vdfe	200
 好大喜功	vdfa	16
+姱	vdfn	200
 群龙无首	vdfu	16
 既成事实	vdgp	16
 九百万	vdgq	17
 剥夺政治权利终身	vdgt	12
 剥夺政治权利	vdgt	14
 九三学社	vdip	16
+媆	vdmd	200
 如愿以偿	vdnw	16
 好奇心	vdny	17
 刀耕火种	vdot	16
 好不容易	vdpj	16
 忍辱负重	vdqt	16
+嫄	vdri	200
 既有的	vdrq	17
 好帮手	vdrt	17
 恕不接待	vdrt	16
 建成投产	vdru	16
 怒不可遏	vdsj	16
+婍	vdsk	200
 妙不可言	vdsy	16
 姑息	vdth	18
+嫽	vdui	200
 姑姑	vdvd	18
 姑娘	vdvy	18
 娇艳欲滴	vdwi	16
@@ -43987,6 +45110,7 @@ version: "0.1"
 努力推动	verf	16
 退后	verg	18
 退掉	verh	18
+媱	verm	200
 退换	verq	18
 努力提高	very	16
 退票	vesf	18
@@ -44011,11 +45135,14 @@ version: "0.1"
 努力方向	veyt	16
 寻	vf	3000
 寻	vfu	1
+彟	vfac	200
 九十七	vfag	17
 妹子	vfbb	18
 妓	vfc	200
 妓	vfcy	200
+妘	vfcy	200
 九十三	vfdg	17
+嬬	vfdj	200
 群起而攻之	vfdp	15
 好坏不分	vfdw	16
 寻觅	vfem	18
@@ -44033,12 +45160,15 @@ version: "0.1"
 寻常	vfip	18
 嬉	vfk	200
 嬉	vfkk	200
+姞	vfkg	200
 寻呼	vfkt	18
 九十四	vflh	17
 寻思	vfln	18
+婻	vfmf	200
 杂志社	vfpy	17
 妩	vfq	200
 妩	vfqn	200
+妧	vfqn	200
 寻找	vfra	18
 好运气	vfrn	17
 九十年代	vfrw	16
@@ -44048,6 +45178,7 @@ version: "0.1"
 忍无可忍	vfsv	16
 姥	vft	200
 姥	vftx	200
+婞	vfuf	200
 嫱	vfuk	200
 女干部	vfuk	17
 娃娃	vfvf	18
@@ -44087,9 +45218,11 @@ version: "0.1"
 建湖	vgid	18
 建水	vgii	18
 建党	vgip	18
+姮	vgjg	200
 建昌	vgjj	18
 聿	vgk	200
 嫩	vgkt	200
+婳	vglb	200
 建国	vglg	18
 建账	vgmt	18
 娅	vgo	200
@@ -44122,7 +45255,10 @@ version: "0.1"
 建设	vgyw	18
 建交	vgyw	18
 建议	vgyy	18
+嫭	vhaf	200
+虓	vhaw	200
 如此而已	vhdn	16
+婌	vhgc	200
 如虎添翼	vhin	16
 肀	vhk	200
 如上所述	vhrs	16
@@ -44147,6 +45283,7 @@ version: "0.1"
 娇滴滴	viiy	17
 肃	vij	200
 肃	vijk	200
+鹔	vijg	200
 剥	vijh	200
 女演员	vikm	17
 隶书	vinn	18
@@ -44184,17 +45321,20 @@ version: "0.1"
 娌	vjfg	200
 妲	vjgg	200
 群星璀璨	vjgg	16
+媞	vjgh	200
 如果没有	vjid	16
 巢湖	vjid	18
 娼	vjj	200
 娼	vjjg	200
 录影唱片	vjkt	16
+嫚	vjlc	200
 媪	vjlg	200
 巢	vjs	200
 巢	vjsu	200
 剿	vjsj	200
 嫉贤妒能	vjvc	16
 妒贤嫉能	vjvc	16
+婫	vjxx	200
 如果说	vjyu	17
 如是说	vjyu	17
 如	vk	3000
@@ -44254,6 +45394,7 @@ version: "0.1"
 姻	vldy	1
 巡回医疗	vlau	16
 甾	vlf	200
+嬛	vlge	200
 巡回演出	vlib	16
 巡回展示	vlnf	16
 建国以来	vlng	16
@@ -44261,6 +45402,7 @@ version: "0.1"
 邋	vlrp	200
 嫘	vlxi	200
 姻缘	vlxx	18
+婤	vmfk	200
 女同志	vmfn	17
 妯	vmg	200
 娉	vmgn	200
@@ -44296,7 +45438,9 @@ version: "0.1"
 好心好意	vnvu	16
 刀刃	vnvy	18
 九届全国人大	vnwd	14
+嫪	vnwe	200
 好心人	vnww	17
+嬥	vnwy	200
 妮	vnx	200
 妮	vnxn	200
 姒	vnyw	200
@@ -44325,6 +45469,7 @@ version: "0.1"
 建军节	vpab	17
 巡警	vpaq	18
 嫁祸于人	vpgw	16
+婠	vphn	200
 九寨沟	vpiq	17
 婶	vpj	200
 婶	vpjh	200
@@ -44357,6 +45502,7 @@ version: "0.1"
 婚	vqa	1
 婚	vqaj	1
 婚期	vqad	18
+姽	vqdb	200
 肃然起敬	vqfa	16
 好逸恶劳	vqga	16
 婚事	vqgk	18
@@ -44378,6 +45524,8 @@ version: "0.1"
 婚恋	vqyo	18
 妁	vqyy	200
 忍气吞声	vrgf	16
+媓	vrgg	200
+姤	vrgk	200
 逮捕法办	vrie	16
 姝	vriy	200
 妙手回春	vrld	16
@@ -44510,7 +45658,9 @@ version: "0.1"
 妇产医院	vuab	16
 姘	vuah	200
 建立了	vubn	17
+婘	vudb	200
 录音磁带	vudg	16
+媄	vugd	200
 即将到来	vugg	16
 录音带	vugk	17
 即将开始	vugv	16
@@ -44599,6 +45749,8 @@ version: "0.1"
 九八规范王码助记词	vwfy	11
 九八王码	vwgd	16
 录像带	vwgk	17
+姶	vwgk	200
+㛹	vwgr	200
 群众来信	vwgw	16
 群众举报	vwir	16
 即使是	vwjg	17
@@ -44623,11 +45775,13 @@ version: "0.1"
 好人好事	vwvg	16
 如何促进	vwwf	16
 群众代表	vwwg	16
+孅	vwwg	200
 好几个	vwwh	17
 退休人员	vwwk	16
 如何做好	vwwv	16
 召集人	vwww	17
 群众组织	vwxx	16
+姈	vwyc	200
 寻人启事	vwyg	16
 妗	vwyn	200
 群众文化	vwyw	16
@@ -44658,6 +45812,7 @@ version: "0.1"
 建设项目	vyah	16
 妖言惑众	vyaw	16
 好高骛远	vycf	16
+訄	vyd	200
 妨碍	vydj	18
 忍耐	vydm	18
 建设厅	vyds	17
@@ -44692,6 +45847,7 @@ version: "0.1"
 嫡	vyu	200
 嫡	vyud	200
 忍痛	vyuc	18
+媂	vyuh	200
 建设部	vyuk	17
 建设资金	vyuq	16
 建设单位	vyuw	16
@@ -44712,6 +45868,7 @@ version: "0.1"
 储蓄存款	wadf	16
 化工厂	wadg	17
 偌	wadk	200
+偡	wadn	200
 坐卧不安	wadp	16
 坐卧不宁	wadp	16
 供奉	wadw	18
@@ -44826,6 +45983,7 @@ version: "0.1"
 伐	way	200
 公共交通	wayc	16
 袋	waye	200
+垈	wayf	200
 牮	wayg	200
 代课	wayj	18
 贷	waym	200
@@ -44843,6 +46001,7 @@ version: "0.1"
 戗	wbay	200
 仓	wbb	200
 作出了重要贡献	wbbf	13
+倻	wbbh	200
 作出了	wbbn	17
 仍有	wbde	18
 仍不	wbdh	18
@@ -44875,6 +46034,7 @@ version: "0.1"
 保险业务	wbot	16
 保卫祖国	wbpl	16
 仍然	wbqd	18
+鸧	wbqg	200
 保险金	wbqq	17
 创制	wbrm	18
 作出的	wbrq	17
@@ -44922,6 +46082,7 @@ version: "0.1"
 风险评估	wbyw	16
 创设	wbyw	18
 作出评价	wbyw	16
+伋	wbyy	200
 公	wc	3000
 公	wcu	1
 公式	wcaa	18
@@ -44962,6 +46123,7 @@ version: "0.1"
 公海	wcit	18
 公里	wcjf	18
 风驰电掣	wcjr	16
+佁	wckg	200
 公路	wckh	18
 公园	wclf	18
 公署	wclf	18
@@ -44971,6 +46133,7 @@ version: "0.1"
 翁	wcnf	200
 公民	wcna	18
 公司	wcng	18
+鹟	wcng	200
 公尺	wcny	18
 公粮	wcoy	18
 公害	wcpd	18
@@ -45061,7 +46224,9 @@ version: "0.1"
 优胜	wdet	18
 伟大胜利	wdet	16
 全面加强	wdex	16
+倴	wdfa	200
 全面地	wdfb	17
+傉	wdff	200
 优越	wdfh	18
 侉	wdfn	200
 全面封锁	wdfq	16
@@ -45089,6 +46254,8 @@ version: "0.1"
 从古至今	wdgw	16
 从古到今	wdgw	16
 贪大求全	wdgw	16
+偰	wdhd	200
+伾	wdhg	200
 优点	wdhk	18
 颂古非今	wdhw	16
 做法	wdif	18
@@ -45111,6 +46278,7 @@ version: "0.1"
 传感器	wdkk	17
 从历史经验看	wdkr	14
 创历史最高纪录	wdkv	13
+偭	wdmd	200
 八达岭	wdmw	17
 优	wdn	200
 优	wdny	200
@@ -45254,6 +46422,7 @@ version: "0.1"
 伽	wek	200
 伽	wekg	200
 代用品	wekk	17
+偁	wemf	200
 全力以赴	wenf	16
 使用情况	wenu	16
 信用社	wepy	17
@@ -45275,6 +46444,7 @@ version: "0.1"
 使用价值	weww	16
 创办人	weww	17
 八月份	weww	17
+傒	wexd	200
 使用费	wexj	17
 信用证	weyg	17
 使用方法	weyi	16
@@ -45561,6 +46731,7 @@ version: "0.1"
 供求矛盾	wgcr	16
 癸	wgd	200
 癸	wgdu	200
+戣	wgda	200
 从天而降	wgdb	16
 全套	wgdd	18
 全有	wgde	18
@@ -45581,6 +46752,7 @@ version: "0.1"
 合龙	wgdx	18
 傅	wge	200
 傅	wgef	200
+鄃	wgeb	200
 合肥	wgec	18
 倩	wgeg	200
 全县	wgeg	18
@@ -45600,6 +46772,7 @@ version: "0.1"
 合办	wgew	18
 合股	wgew	18
 命脉	wgey	18
+俵	wgey	200
 八五规划	wgfa	16
 余地	wgfb	18
 命运	wgfc	18
@@ -45682,7 +46855,9 @@ version: "0.1"
 合	wgk	200
 合	wgkf	200
 龠	wgka	200
+弇	wgka	200
 命	wgkb	200
+郃	wgkb	200
 鸽	wgkg	200
 途中	wgkh	18
 全路	wgkh	18
@@ -45698,6 +46873,7 @@ version: "0.1"
 拿	wgkr	200
 人到中年	wgkr	16
 合川	wgkt	18
+龢	wgkt	200
 登	wgku	200
 凳	wgkw	200
 歙	wgkw	200
@@ -45723,6 +46899,7 @@ version: "0.1"
 便民	wgna	18
 兮	wgnb	200
 傲慢	wgnj	18
+侴	wgnj	200
 合璧	wgnk	18
 全局	wgnn	18
 全书	wgnn	18
@@ -45799,6 +46976,9 @@ version: "0.1"
 斜	wgsf	200
 全村	wgsf	18
 全票	wgsf	18
+㙦	wgsf	200
+畬	wgsl	200
+悆	wgsn	200
 途	wgsp	200
 登攀	wgsr	18
 合格	wgst	18
@@ -45849,6 +47029,7 @@ version: "0.1"
 合资	wguq	18
 公平竞争	wguq	16
 全新	wgus	18
+俫	wgus	200
 供求关系	wgut	16
 伦理道德	wgut	16
 便道	wgut	18
@@ -45903,6 +47084,7 @@ version: "0.1"
 几天几夜	wgwy	16
 途经	wgxc	18
 全线	wgxf	18
+傃	wgxi	200
 合约	wgxq	18
 全乡	wgxt	18
 八五计划	wgya	16
@@ -45936,6 +47118,7 @@ version: "0.1"
 企	whf	200
 风餐露宿	whfp	16
 悠远	whfq	18
+俶	whgc	200
 从上到下	whgg	16
 佧	whgh	200
 修正	whgh	18
@@ -45980,11 +47163,13 @@ version: "0.1"
 修	whte	200
 修筑	whta	18
 修长	whta	18
+脩	whte	200
 候选	whtf	18
 修造	whtf	18
 修行	whtg	18
 修复	whtj	18
 悠	whtn	200
+翛	whtn	200
 修旧利废	whto	16
 焦点透视	whtp	16
 凡此种种	whtt	16
@@ -46307,6 +47492,7 @@ version: "0.1"
 儡	wll	200
 儡	wlll	200
 全国性	wlnt	17
+偲	wlny	200
 集思广益	wlou	16
 候车室	wlpg	17
 集团军	wlpl	17
@@ -46378,6 +47564,7 @@ version: "0.1"
 做贼心虚	wmnh	16
 合同书	wmnn	17
 他山之石	wmpd	16
+伣	wmqn	200
 合同制	wmrm	17
 贪赃枉法	wmsi	16
 仙桃	wmsq	18
@@ -46457,6 +47644,7 @@ version: "0.1"
 僻静	wnge	18
 人民政协	wngf	16
 从属于	wngf	17
+偓	wngf	200
 领导下	wngh	17
 追求	wngi	18
 人民政府	wngo	16
@@ -46506,6 +47694,7 @@ version: "0.1"
 全局性	wnnt	17
 假发	wnnt	18
 全民性	wnnt	17
+僎	wnnw	200
 人民民主	wnny	16
 阜康	wnov	18
 人民军队	wnpb	16
@@ -46551,6 +47740,7 @@ version: "0.1"
 假币	wntm	18
 公民自由	wntm	16
 假释	wnto	18
+佖	wntt	200
 似乎	wntu	18
 人民利益	wntu	16
 人心向背	wntu	16
@@ -46571,6 +47761,7 @@ version: "0.1"
 人民群众	wnvw	16
 假借	wnwa	18
 领导作用	wnwe	16
+僇	wnwe	200
 追悼会	wnwf	17
 信心倍增	wnwf	16
 倒买倒卖	wnwf	16
@@ -46596,6 +47787,7 @@ version: "0.1"
 追缴	wnxr	18
 似	wny	200
 似	wnyw	200
+伈	wny	200
 领导方式	wnya	16
 信以为真	wnyf	16
 领导方法	wnyi	16
@@ -46633,8 +47825,10 @@ version: "0.1"
 企业界	wolw	17
 伙同	womg	18
 健康发展	wonn	16
+儦	wono	200
 人类已经迈入	wont	14
 健康情况	wonu	16
+倓	wooy	200
 企业家	wopg	17
 人类社会	wopw	16
 俯视	wopy	18
@@ -46644,6 +47838,7 @@ version: "0.1"
 健康的	worq	17
 低廉的	worq	17
 企业策划	wota	16
+侂	wota	200
 健康长寿	wotd	16
 人类智慧	wotd	16
 企业管理	wotg	16
@@ -46692,6 +47887,7 @@ version: "0.1"
 侬	wpey	200
 人定胜天	wpeg	16
 公安干警	wpfa	16
+倧	wpfi	200
 伫	wpgg	200
 付之一炬	wpgo	16
 付之一笑	wpgt	16
@@ -46721,6 +47917,7 @@ version: "0.1"
 住宅楼	wpso	17
 保守机密	wpsp	16
 公安机关	wpsu	16
+侘	wpta	200
 从宽处理	wptg	16
 食宿自理	wptg	16
 候补委员	wptk	16
@@ -46739,6 +47936,7 @@ version: "0.1"
 仿宋体	wpws	17
 领袖人物	wpwt	16
 全家人	wpww	17
+傕	wpwy	200
 全神贯注	wpxi	16
 食宿费	wpxj	17
 佗	wpxn	200
@@ -46791,6 +47989,7 @@ version: "0.1"
 像	wqke	200
 佝	wqkg	200
 人多嘴杂	wqkv	16
+儳	wqky	200
 低层	wqnf	18
 偶然性	wqnt	17
 低度	wqoa	18
@@ -46826,6 +48025,7 @@ version: "0.1"
 你好	wqvb	18
 您好	wqvb	18
 依然如故	wqvd	16
+㑇	wqvg	200
 低估	wqwd	18
 仰仗	wqwd	18
 供销合作社	wqwp	15
@@ -46868,6 +48068,7 @@ version: "0.1"
 爸	wrcb	200
 风骚	wrcg	18
 僵持不下	wrdg	16
+俙	wrdh	200
 伊拉克	wrdq	17
 保持克制	wrdr	16
 保持原状	wrdu	16
@@ -46903,6 +48104,7 @@ version: "0.1"
 优势互补	wrgp	16
 依据事实	wrgp	16
 父辈	wrhd	18
+飐	wrhk	200
 飓	wrhw	200
 风潮	wrif	18
 风尘	wrif	18
@@ -46927,6 +48129,7 @@ version: "0.1"
 保持中立	wrku	16
 保护国	wrlg	17
 风车	wrlg	18
+飔	wrln	200
 釜山	wrmm	18
 保护网	wrmr	17
 众所周知	wrmt	16
@@ -46934,6 +48137,7 @@ version: "0.1"
 保护层	wrnf	17
 今年以来	wrng	16
 风情	wrng	18
+飏	wrnr	200
 风度	wroa	18
 飚	wroo	200
 风靡	wros	18
@@ -46944,6 +48148,7 @@ version: "0.1"
 爹	wrqq	200
 傀	wrqc	200
 八爪鱼	wrqg	17
+飗	wrql	200
 飑	wrqn	200
 风蚀	wrqn	18
 人质危机	wrqs	16
@@ -47166,6 +48371,7 @@ version: "0.1"
 任重而道远	wtdf	15
 侮辱	wtdf	18
 伤感	wtdg	18
+佸	wtdg	200
 几百	wtdj	18
 八百	wtdj	18
 优秀成果	wtdj	16
@@ -47195,6 +48401,7 @@ version: "0.1"
 耸入云霄	wtff	16
 几十	wtfg	18
 八十	wtfg	18
+倕	wtfg	200
 仟	wtfh	200
 仵	wtfh	200
 优先考虑	wtfh	16
@@ -47203,6 +48410,8 @@ version: "0.1"
 赁	wtfm	200
 恁	wtfn	200
 信得过	wtfp	17
+侹	wtfp	200
+侁	wtfq	200
 从长远看	wtfr	16
 从长远来看	wtfr	15
 作者	wtft	18
@@ -47530,11 +48739,13 @@ version: "0.1"
 焦头烂额	wuop	16
 倍数	wuov	18
 公益金	wuqq	17
+佽	wuqw	200
 健美操	wurk	17
 传闻失实	wurp	16
 分道扬镳	wurq	16
 从总的情况	wuru	15
 登门拜访	wury	16
+僔	wusf	200
 坐冷板凳	wusw	16
 从北向南	wutf	16
 集装箱	wuts	17
@@ -47576,6 +48787,7 @@ version: "0.1"
 分子	wvbb	18
 倾巢出动	wvbf	16
 分隔	wvbg	18
+邠	wvbh	200
 分院	wvbp	18
 分队	wvbw	18
 众怒难犯	wvcq	16
@@ -47687,6 +48899,7 @@ version: "0.1"
 贫乏	wvtp	18
 分科	wvtu	18
 侵入	wvty	18
+攽	wvty	200
 分辨	wvud	18
 分头	wvud	18
 分送	wvud	18
@@ -47802,6 +49015,7 @@ version: "0.1"
 风华正茂	wwga	16
 从今天起	wwgf	16
 俭	wwgg	200
+佺	wwgg	200
 佩	wwgh	200
 从政	wwgh	18
 坐下	wwgh	18
@@ -47852,6 +49066,7 @@ version: "0.1"
 人影	wwjy	18
 谷	wwk	200
 谷	wwkf	200
+郤	wwkb	200
 鹆	wwkg	200
 从中	wwkh	18
 他们中	wwkh	17
@@ -47864,6 +49079,7 @@ version: "0.1"
 耸人听闻	wwku	16
 任人唯亲	wwku	16
 欲	wwkw	200
+谼	wwkw	200
 从轻	wwlc	18
 价值连城	wwlf	16
 任何国家	wwlp	16
@@ -48231,6 +49447,7 @@ version: "0.1"
 令	wyc	200
 令	wycu	200
 邻	wycb	200
+鸰	wycg	200
 领	wycm	200
 翎	wycn	200
 住房难	wycw	17
@@ -48351,11 +49568,13 @@ version: "0.1"
 仿照	wyjv	18
 停	wyk	200
 停	wyks	200
+儴	wyke	200
 售	wykf	200
 信号	wykg	18
 集中	wykh	18
 焦躁	wykh	18
 领路	wykh	18
+倞	wyki	200
 食品	wykk	18
 仪器	wykk	18
 众议员	wykm	17
@@ -48383,6 +49602,7 @@ version: "0.1"
 领导	wynf	18
 领悟	wyng	18
 含	wynk	200
+盦	wynl	200
 贪	wynm	200
 颔	wynm	200
 念	wynn	200
@@ -48407,6 +49627,7 @@ version: "0.1"
 会议精神	wyop	16
 焦灼	wyoq	18
 食粮	wyoy	18
+㑊	wyoy	200
 信守	wypf	18
 住家	wypg	18
 会议室	wypg	17
@@ -48522,6 +49743,7 @@ version: "0.1"
 传为美谈	wyuy	16
 食	wyv	200
 食	wyve	200
+俍	wyve	200
 全文如下	wyvg	16
 停建	wyvg	18
 信贷	wywa	18
@@ -48532,6 +49754,7 @@ version: "0.1"
 集合	wywg	18
 会议代表	wywg	16
 信使	wywg	18
+犨	wywg	200
 从这个意义上	wywh	14
 从这个角度上	wywh	14
 会计人员	wywk	16
@@ -48581,6 +49804,7 @@ version: "0.1"
 会谈纪要	wyxs	16
 众说纷纭	wyxx	16
 会议强调	wyxy	16
+伭	wyxy	200
 伪证	wyyg	18
 偏高	wyyk	18
 集训	wyyk	18
@@ -48680,6 +49904,7 @@ version: "0.1"
 级	xbyy	1
 继承者	xbft	17
 弭	xbg	200
+弢	xbhc	200
 级别	xbke	18
 绌	xbm	200
 绌	xbmh	200
@@ -48750,6 +49975,7 @@ version: "0.1"
 皆大欢喜	xdcf	16
 绂	xdcy	200
 绝不允许	xdcy	16
+纮	xdcy	200
 毋	xdd	200
 引而不发	xddn	16
 强硬态度	xddo	16
@@ -48802,6 +50028,7 @@ version: "0.1"
 组成	xedn	18
 绷	xee	200
 绷	xeeg	200
+弸	xeeg	200
 经受考验	xefc	16
 缓刑	xega	18
 缓	xegc	200
@@ -48848,6 +50075,7 @@ version: "0.1"
 结巴	xfcn	18
 乡土观念	xfcw	16
 纭	xfcy	200
+毌	xfd	200
 结石	xfdg	18
 结成	xfdn	18
 疆域	xffa	18
@@ -48927,6 +50155,7 @@ version: "0.1"
 纯	xgb	1
 纯	xgbn	1
 结束了	xgbn	17
+绖	xgcf	200
 编列预算	xgct	16
 纯碱	xgdd	18
 强烈不满	xgdi	16
@@ -49186,6 +50415,7 @@ version: "0.1"
 弗	xjk	200
 缦	xjlc	200
 缆车	xjlg	18
+缊	xjlg	200
 费尽	xjny	18
 费心	xjny	18
 艴	xjqc	200
@@ -49312,6 +50542,7 @@ version: "0.1"
 绸	xmf	200
 绸	xmfk	200
 纲目	xmhh	18
+䌹	xmkg	200
 缨	xmm	200
 缨	xmmv	200
 红彤彤	xmmy	17
@@ -49395,6 +50626,7 @@ version: "0.1"
 继	xonn	1
 继承	xobd	18
 继而	xodm	18
+颎	xodm	200
 毕业考试	xofy	16
 毕业班	xogy	17
 缠	xoj	200
@@ -49440,6 +50672,7 @@ version: "0.1"
 绽	xpg	200
 绽	xpgh	200
 绽开	xpga	18
+纻	xpgg	200
 经审理后	xpgr	16
 绾	xphn	200
 张家港	xpia	17
@@ -49510,6 +50743,7 @@ version: "0.1"
 弦外之音	xqpu	16
 弥留	xqqy	18
 绝技	xqrf	18
+绹	xqrm	200
 绝招	xqrv	18
 绝热	xqrv	18
 绝顶	xqsd	18
@@ -49558,6 +50792,7 @@ version: "0.1"
 弧形	xrga	18
 弘扬正气	xrgr	16
 维持现状	xrgu	16
+缐	xriy	200
 经年累月	xrle	16
 绵	xrm	200
 绵	xrmh	200
@@ -49619,6 +50854,7 @@ version: "0.1"
 统筹规划	xtfa	16
 乡土	xtff	18
 缍	xtfg	200
+纴	xtfg	200
 经得起	xtfh	17
 缵	xtfm	200
 终场	xtfn	18
@@ -49756,6 +50992,7 @@ version: "0.1"
 绍	xvk	200
 绍	xvkg	200
 绿叶	xvkf	18
+弨	xvkg	200
 缁	xvlg	200
 强奸民意	xvnu	16
 绿灯	xvos	18
@@ -49864,6 +51101,7 @@ version: "0.1"
 纪念会	xwwf	17
 给付	xwwf	18
 维修	xwwh	18
+绤	xwwk	200
 综合体	xwws	17
 维修保养	xwwu	16
 绝代佳人	xwww	16
@@ -49910,6 +51148,7 @@ version: "0.1"
 毕	xxf	200
 毕	xxfj	200
 经费支出	xxfb	16
+坒	xxff	200
 组织起来	xxfg	16
 比武	xxfh	18
 毕露	xxfk	18
@@ -49927,6 +51166,7 @@ version: "0.1"
 毙	xxgx	200
 绞丝互幺弓和匕	xxgx	13
 组织上	xxhg	17
+纼	xxhh	200
 组织活动	xxif	16
 继续深入开展	xxin	14
 纷纷举行	xxit	16
@@ -50034,7 +51274,9 @@ version: "0.1"
 统战	xyhk	18
 统治	xyic	18
 统帅	xyjm	18
+缞	xyke	200
 编号	xykg	18
+弶	xyki	200
 缟	xykk	200
 编辑	xylk	18
 统购	xymq	18
@@ -50433,6 +51675,7 @@ version: "0.1"
 诅咒	yekk	18
 裔	yem	200
 裔	yemk	200
+亹	yemg	200
 衣冠	yepf	18
 主力军	yepl	17
 衣襟	yepu	18
@@ -50498,6 +51741,7 @@ version: "0.1"
 毫无事实根据	yfgr	14
 记者来信	yfgw	16
 讦	yfh	200
+赟	yfhm	200
 斌	yfhy	200
 市场占有率	yfhy	15
 讲法	yfif	18
@@ -50800,6 +52044,7 @@ version: "0.1"
 谑	yhag	200
 放眼世界	yhal	16
 这辈子	yhbb	17
+诐	yhcy	200
 诽	yhd	200
 诽	yhdd	200
 就此而言	yhdy	16
@@ -50997,6 +52242,7 @@ version: "0.1"
 襄阳	ykbj	18
 高阳	ykbj	18
 就职	ykbk	18
+亸	ykbl	200
 高出	ykbm	18
 亮出	ykbm	18
 憝	ykbn	200
@@ -51007,6 +52253,7 @@ version: "0.1"
 孰	ykby	200
 就能	ykce	18
 高能	ykce	18
+裛	ykce	200
 高台	ykck	18
 高雄	ykdc	18
 识别码	ykdc	17
@@ -51064,6 +52311,7 @@ version: "0.1"
 京	yki	200
 京	ykiu	200
 商品流通	ykic	16
+勍	ykie	200
 高潮	ykif	18
 鹫	ykig	200
 高兴	ykig	18
@@ -51100,6 +52348,7 @@ version: "0.1"
 高	ykmk	200
 交响曲	ykma	17
 高邮	ykmb	18
+鄗	ykmb	200
 敲	ykmc	200
 高山	ykmm	18
 京山	ykmm	18
@@ -51256,6 +52505,8 @@ version: "0.1"
 颤动	ylfc	18
 颤	ylk	200
 颤	ylkm	200
+亶	ylkg	200
+鹯	ylkg	200
 禀	ylki	200
 为国争光	ylqi	16
 忘恩负义	ylqy	16
@@ -51291,6 +52542,7 @@ version: "0.1"
 调频	ymhh	18
 市内电话	ymjy	16
 调味	ymkf	18
+诇	ymkg	200
 调遣	ymkh	18
 调车	ymlg	18
 调回	ymlk	18
@@ -51421,9 +52673,11 @@ version: "0.1"
 盲	ynh	200
 盲	ynhf	200
 扉	ynhd	200
+谞	ynhe	200
 肩上	ynhg	18
 盲目	ynhh	18
 词频	ynhh	18
+扂	ynhk	200
 永	yni	200
 永	ynii	200
 词汇	ynia	18
@@ -51477,6 +52731,7 @@ version: "0.1"
 忘	ynnu	200
 刻度	ynoa	18
 肇庆	ynod	18
+扊	ynoo	200
 永康	ynov	18
 刻字	ynpb	18
 衷心祝愿	ynpd	16
@@ -51490,6 +52745,7 @@ version: "0.1"
 为避免	ynqk	17
 词句	ynqk	18
 肩负	ynqm	18
+扅	ynqq	200
 记忆犹新	ynqu	16
 永久	ynqy	18
 忘掉	ynrh	18
@@ -51525,9 +52781,11 @@ version: "0.1"
 颏	yntm	200
 为慎重起见	yntm	15
 忘我	yntr	18
+棨	ynts	200
 亥	yntw	200
 房屋租赁	yntw	16
 读书笔记	ynty	16
+忞	ynu	200
 肩头	ynud	18
 户头	ynud	18
 戽	ynuf	200
@@ -51568,6 +52826,7 @@ version: "0.1"
 房	ynye	200
 诚惶诚恐	ynya	16
 谈情说爱	ynye	16
+扆	ynye	200
 词语	ynyg	18
 雇主	ynyg	18
 户主	ynyg	18
@@ -51825,6 +53084,7 @@ version: "0.1"
 离	yrb	200
 离	yrbc	200
 离子	yrbb	18
+讻	yrbh	200
 离职	yrbk	18
 交换了意见	yrbm	15
 证据确凿	yrdo	16
@@ -51837,6 +53097,7 @@ version: "0.1"
 离开	yrga	18
 诟	yrgk	200
 主持正义	yrgy	16
+䜣	yrh	200
 亵渎	yrif	18
 义举	yrig	18
 义演	yrip	18
@@ -52124,6 +53385,7 @@ version: "0.1"
 旅客	ytpt	18
 旅行社	ytpy	17
 旅社	ytpy	18
+旐	ytqi	200
 为名	ytqk	18
 旅馆	ytqn	18
 诱饵	ytqn	18
@@ -52188,6 +53450,7 @@ version: "0.1"
 谢意	ytuj	18
 言简意赅	ytum	16
 旁系亲属	ytun	16
+旞	ytup	200
 为首	ytut	18
 试生产	ytut	17
 说长道短	ytut	16
@@ -52310,6 +53573,7 @@ version: "0.1"
 谱写	yupg	18
 啻	yupk	200
 亡羊补牢	yupp	16
+遆	yupp	200
 详实	yupu	18
 说穿	yupw	18
 旁	yupy	200
@@ -52379,6 +53643,8 @@ version: "0.1"
 朗	yvc	200
 朗	yvce	200
 郎	yvcb	200
+塱	yvcf	200
+㮾	yvcs	200
 记录在案	yvdp	16
 诚恳地	yvfb	17
 良好形象	yvgq	16
@@ -52411,6 +53677,7 @@ version: "0.1"
 朗读	yvyf	18
 朗朗	yvyv	18
 良方	yvyy	18
+讱	yvyy	200
 六	yw	3000
 六	ywu	1
 交工	ywaa	18
@@ -52576,6 +53843,7 @@ version: "0.1"
 交	ywru	200
 郊	ywrb	200
 这几年来	ywrg	16
+䴔	ywrg	200
 这几年	ywrh	17
 充分反映	ywrj	16
 议会制	ywrm	17
@@ -52782,6 +54050,7 @@ version: "0.1"
 方城	yyfd	18
 诉诸武力	yyfe	16
 文坛	yyff	18
+堃	yyff	200
 方寸	yyfg	18
 文献	yyfm	18
 方块	yyfn	18
