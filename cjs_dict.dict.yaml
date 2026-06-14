@@ -1,5 +1,5 @@
 ---
-name: cjs_dict                 #必须与文件名相同，此处不加文件后缀
+name: cjs_dict #必须与文件名相同，此处不加文件后缀
 version: "0.1"
 sort: by_weight
 encoder:
@@ -16,6 +16,4 @@ encoder:
 import_tables:
   - private_cjs_phrase
   - cjs_wbxsj
-
-
 ...
