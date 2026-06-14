@@ -1,0 +1,14 @@
+customization:
+  distribution_code_name: Weasel
+  distribution_version: 0.15.0.0
+  generator: "Weasel::UIStyleSettings"
+  modified_time: "Sun Jul 16 22:36:23 2023"
+  rime_version: 1.8.5
+patch:
+  "style/color_scheme": google
+  "style/horizontal": true
+  "style/inline_preedit": true
+  "style/layout/candidate_spacing": 20
+  "style/layout/hilite_padding": 8
+  "style/layout/margin_x": 8
+  "style/layout/margin_y": 8

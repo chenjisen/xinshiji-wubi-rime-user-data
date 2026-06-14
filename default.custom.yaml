@@ -1,0 +1,42 @@
+customization:
+  distribution_code_name: Weasel
+  distribution_version: 0.14.3
+  generator: "Rime::SwitcherSettings"
+  modified_time: "Mon May 10 22:20:39 2021"
+  rime_version: 1.5.3
+patch:
+  schema_list:
+    - { schema: wubixinshiji }
+  ascii_composer:
+    switch_key:
+      Shift_L: commit_code
+      Shift_R: commit_code
+  key_binder/bindings:
+    - { when: has_menu, accept: semicolon, send: 2 } # Second and Third Candidate
+    - { when: has_menu, accept: apostrophe, send: 3 }
+  "menu/page_size": 4
+  app_options:
+    gnome-terminal:
+      ascii_mode: true
+    WindowsTerminal.exe:
+      ascii_mode: true
+    wsl.exe:
+      ascii_mode: true
+    conhost.exe:
+      ascii_mode: true
+    wslhost.exe:
+      ascii_mode: true
+    OpenConsole.exe:
+      ascii_mode: true
+    wle.exe:
+      ascii_mode: true
+    powershell.exe:
+      ascii_mode: true
+    cmd.exe:
+      ascii_mode: true
+    Code.exe:
+      ascii_mode: true
+    code.exe:
+      ascii_mode: true
+    终端:
+      ascii_mode: true
