@@ -58,12 +58,12 @@ engine:
 
 speller:
   delimiter: " ;'"
-  max_code_length: 4 #
+  max_code_length: 4 # 新增
   auto_select: true # 新增 顶字上屏
   auto_select_unique_candidate: true # 新增 无重码自动上屏
 
 translator:
-  dictionary: cjs_dict
+  dictionary: cjs_dict # 更改
   enable_charset_filter: true
   enable_sentence: true
   enable_encoder: true
